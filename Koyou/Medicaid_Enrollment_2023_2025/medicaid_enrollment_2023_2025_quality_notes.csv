@@ -1,0 +1,191 @@
+﻿state,state_name,reporting_period,footnote,raw_medicaid_enrollment,quality_flag
+AK,Alaska,202309,Does Not Include All Full-Benefit Non-MAGI enrollees,233372.0,Valid
+AK,Alaska,202310,Does Not Include All Full-Benefit Non-MAGI enrollees,232584.0,Valid
+AK,Alaska,202311,Does Not Include All Full-Benefit Non-MAGI enrollees,230760.0,Valid
+AK,Alaska,202312,Does Not Include All Full-Benefit Non-MAGI enrollees,229034.0,Valid
+AK,Alaska,202401,Does Not Include All Full-Benefit Non-MAGI enrollees,232162.0,Valid
+AK,Alaska,202402,Does Not Include All Full-Benefit Non-MAGI enrollees,232876.0,Valid
+CA,California,202301,Includes Limited-Benefit Enrollees,12880690.0,Valid
+CA,California,202302,Includes Limited-Benefit Enrollees,12922748.0,Valid
+CA,California,202303,Includes Limited-Benefit Enrollees,12987086.0,Valid
+CA,California,202304,Includes Limited-Benefit Enrollees,13039978.0,Valid
+CA,California,202305,Includes Limited-Benefit Enrollees,13099619.0,Valid
+CA,California,202306,Includes Limited-Benefit Enrollees,13160563.0,Valid
+CA,California,202307,Includes Limited-Benefit Enrollees,13104161.0,Valid
+CA,California,202308,Includes Limited-Benefit Enrollees,13097920.0,Valid
+CA,California,202309,Includes Limited-Benefit Enrollees,12929618.0,Valid
+CA,California,202310,Includes Limited-Benefit Enrollees,12800850.0,Valid
+CA,California,202311,Includes Limited-Benefit Enrollees,12695246.0,Valid
+CA,California,202312,Includes Limited-Benefit Enrollees,12529315.0,Valid
+CA,California,202401,Includes Limited-Benefit Enrollees,12570996.0,Valid
+CA,California,202402,Includes Limited-Benefit Enrollees,12575627.0,Valid
+CA,California,202403,Includes Limited-Benefit Enrollees,12531082.0,Valid
+CA,California,202404,Includes Limited-Benefit Enrollees,12466599.0,Valid
+CA,California,202405,Includes Limited-Benefit Enrollees,12413515.0,Valid
+CA,California,202406,Includes Limited-Benefit Enrollees,12327797.0,Valid
+CA,California,202407,Includes Limited-Benefit Enrollees,12314258.0,Valid
+CA,California,202408,Includes Limited-Benefit Enrollees,12326102.0,Valid
+CA,California,202409,Includes Limited-Benefit Enrollees,12298348.0,Valid
+CA,California,202410,Includes Limited-Benefit Enrollees,12291055.0,Valid
+CA,California,202411,Includes Limited-Benefit Enrollees,12264045.0,Valid
+CA,California,202412,Includes Limited-Benefit Enrollees,12254163.0,Valid
+CA,California,202501,Includes Limited-Benefit Enrollees,12268267.0,Valid
+CA,California,202502,Includes Limited-Benefit Enrollees,12262804.0,Valid
+CA,California,202503,Includes Limited-Benefit Enrollees,12241886.0,Valid
+CA,California,202504,Includes Limited-Benefit Enrollees,12199798.0,Valid
+CA,California,202505,Includes Limited-Benefit Enrollees,12183309.0,Valid
+CA,California,202506,Includes Limited-Benefit Enrollees,12156059.0,Valid
+CA,California,202507,Includes Limited-Benefit Enrollees,12165425.0,Valid
+CA,California,202508,Includes Limited-Benefit Enrollees,12061800.0,Valid
+CA,California,202509,Includes Limited-Benefit Enrollees,11978256.0,Valid
+CA,California,202510,Includes Limited-Benefit Enrollees,11944258.0,Valid
+CO,Colorado,202509,Includes Retroactive Enrollments,1057804.0,Valid
+HI,Hawaii,202502,Includes Retroactive Enrollments,379959.0,Valid
+HI,Hawaii,202503,Includes Retroactive Enrollments,377995.0,Valid
+HI,Hawaii,202504,Includes Retroactive Enrollments,375712.0,Valid
+HI,Hawaii,202505,Includes Retroactive Enrollments,372190.0,Valid
+HI,Hawaii,202506,Includes Retroactive Enrollments,370469.0,Valid
+HI,Hawaii,202507,Includes Retroactive Enrollments,369385.0,Valid
+HI,Hawaii,202508,Includes Retroactive Enrollments,367988.0,Valid
+HI,Hawaii,202509,Includes Retroactive Enrollments,366401.0,Valid
+HI,Hawaii,202510,Includes Retroactive Enrollments,365969.0,Valid
+HI,Hawaii,202511,Includes Retroactive Enrollments,364787.0,Valid
+HI,Hawaii,202512,Includes Retroactive Enrollments,363466.0,Valid
+MT,Montana,202502,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),193632.0,Valid
+MT,Montana,202503,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),194674.0,Valid
+MT,Montana,202504,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),196817.0,Valid
+MT,Montana,202505,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),197553.0,Valid
+MT,Montana,202506,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),197661.0,Valid
+MT,Montana,202507,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),196605.0,Valid
+MT,Montana,202508,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),194504.0,Valid
+MT,Montana,202509,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),193524.0,Valid
+MT,Montana,202510,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),192428.0,Valid
+MT,Montana,202511,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),192806.0,Valid
+MT,Montana,202512,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),193114.0,Valid
+NH,New Hampshire,202412,Includes Retroactive Enrollments,168870.0,Valid
+NH,New Hampshire,202501,Includes Retroactive Enrollments,169413.0,Valid
+NH,New Hampshire,202502,Includes Retroactive Enrollments,169349.0,Valid
+NH,New Hampshire,202503,Includes Retroactive Enrollments,168922.0,Valid
+NH,New Hampshire,202504,Includes Retroactive Enrollments,168488.0,Valid
+NH,New Hampshire,202505,Includes Retroactive Enrollments,167632.0,Valid
+NH,New Hampshire,202506,Includes Retroactive Enrollments,166937.0,Valid
+NH,New Hampshire,202507,Includes Retroactive Enrollments,166903.0,Valid
+NH,New Hampshire,202508,Includes Retroactive Enrollments,164820.0,Valid
+NH,New Hampshire,202509,Includes Retroactive Enrollments,162604.0,Valid
+NH,New Hampshire,202510,Includes Retroactive Enrollments,160893.0,Valid
+NH,New Hampshire,202511,Includes Retroactive Enrollments,159398.0,Valid
+NH,New Hampshire,202512,Includes Retroactive Enrollments,158237.0,Valid
+OH,Ohio,202301,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),3134287.0,Valid
+OH,Ohio,202302,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),3147752.0,Valid
+OH,Ohio,202303,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),3167340.0,Valid
+OH,Ohio,202304,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),3192670.0,Valid
+OH,Ohio,202305,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),3155383.0,Valid
+OH,Ohio,202306,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),3114808.0,Valid
+OH,Ohio,202307,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),3054616.0,Valid
+OH,Ohio,202308,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),2999080.0,Valid
+OH,Ohio,202309,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),2948123.0,Valid
+OH,Ohio,202310,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),2916227.0,Valid
+OH,Ohio,202311,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),2874057.0,Valid
+OH,Ohio,202312,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),2827506.0,Valid
+OH,Ohio,202401,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),2798776.0,Valid
+OH,Ohio,202402,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),2775199.0,Valid
+OH,Ohio,202403,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),2747657.0,Valid
+OH,Ohio,202404,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),2705889.0,Valid
+OH,Ohio,202405,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),2680906.0,Valid
+OH,Ohio,202406,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),2661974.0,Valid
+OH,Ohio,202407,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),2650284.0,Valid
+OH,Ohio,202408,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),2643258.0,Valid
+OH,Ohio,202409,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),2636354.0,Valid
+OH,Ohio,202410,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),2637875.0,Valid
+OH,Ohio,202411,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),2606956.0,Valid
+OH,Ohio,202412,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),2596879.0,Valid
+OH,Ohio,202501,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),2579924.0,Valid
+OH,Ohio,202502,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),2573593.0,Valid
+OH,Ohio,202503,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),2571272.0,Valid
+OH,Ohio,202504,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),2561911.0,Valid
+OH,Ohio,202505,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),2557516.0,Valid
+OH,Ohio,202506,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),2550678.0,Valid
+OH,Ohio,202507,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),2538501.0,Valid
+OH,Ohio,202508,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),2541724.0,Valid
+OH,Ohio,202509,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),2534444.0,Valid
+OH,Ohio,202510,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),2525747.0,Valid
+OH,Ohio,202511,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),2508352.0,Valid
+OH,Ohio,202512,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),2486762.0,Valid
+RI,Rhode Island,202412,Unable to Provide Data due to System Limitations,0.0,Missing or nonpositive source enrollment
+SC,South Carolina,202301,Includes Retroactive Enrollments,1197790.0,Valid
+SC,South Carolina,202302,Includes Retroactive Enrollments,1203614.0,Valid
+SC,South Carolina,202303,Includes Retroactive Enrollments,1211431.0,Valid
+SC,South Carolina,202304,Includes Retroactive Enrollments,1216687.0,Valid
+SC,South Carolina,202305,Includes Retroactive Enrollments,1222915.0,Valid
+SC,South Carolina,202306,Includes Retroactive Enrollments,1165030.0,Valid
+SC,South Carolina,202307,Includes Retroactive Enrollments,1166656.0,Valid
+SC,South Carolina,202308,Includes Retroactive Enrollments,1164885.0,Valid
+SC,South Carolina,202309,Includes Retroactive Enrollments,1164659.0,Valid
+SC,South Carolina,202310,Includes Retroactive Enrollments,1145095.0,Valid
+SC,South Carolina,202311,Includes Retroactive Enrollments,1113680.0,Valid
+SC,South Carolina,202312,Includes Retroactive Enrollments,1107511.0,Valid
+SC,South Carolina,202401,Includes Retroactive Enrollments,1102671.0,Valid
+SC,South Carolina,202402,Includes Retroactive Enrollments,1088865.0,Valid
+SC,South Carolina,202403,Includes Retroactive Enrollments,1077481.0,Valid
+SC,South Carolina,202404,Includes Retroactive Enrollments,1068048.0,Valid
+SC,South Carolina,202405,Includes Retroactive Enrollments,1046543.0,Valid
+SC,South Carolina,202406,Includes Retroactive Enrollments,1021062.0,Valid
+SC,South Carolina,202407,Includes Retroactive Enrollments,992635.0,Valid
+SC,South Carolina,202408,Includes Retroactive Enrollments,974297.0,Valid
+SC,South Carolina,202409,Includes Retroactive Enrollments,969414.0,Valid
+SC,South Carolina,202410,Includes Retroactive Enrollments,962600.0,Valid
+SC,South Carolina,202411,Includes Retroactive Enrollments,961376.0,Valid
+SC,South Carolina,202412,Includes Retroactive Enrollments,958795.0,Valid
+SC,South Carolina,202501,Includes Retroactive Enrollments,957276.0,Valid
+SC,South Carolina,202502,Includes Retroactive Enrollments,955566.0,Valid
+SC,South Carolina,202503,Includes Retroactive Enrollments,951171.0,Valid
+SC,South Carolina,202504,Includes Retroactive Enrollments,949739.0,Valid
+SC,South Carolina,202505,Includes Retroactive Enrollments,934119.0,Valid
+SC,South Carolina,202506,Includes Retroactive Enrollments,927687.0,Valid
+SC,South Carolina,202507,Includes Retroactive Enrollments,924280.0,Valid
+SC,South Carolina,202508,Includes Retroactive Enrollments,918535.0,Valid
+SC,South Carolina,202509,Includes Retroactive Enrollments,909458.0,Valid
+SC,South Carolina,202510,Includes Retroactive Enrollments,901217.0,Valid
+SC,South Carolina,202511,Includes Retroactive Enrollments,894171.0,Valid
+SC,South Carolina,202512,Includes Retroactive Enrollments,886368.0,Valid
+UT,Utah,202301,Includes Enrollees in Other Financial Assistance Programs Not Enrolled in Medicaid or CHIP,448412.0,Valid
+UT,Utah,202302,Includes Enrollees in Other Financial Assistance Programs Not Enrolled in Medicaid or CHIP,452451.0,Valid
+UT,Utah,202303,Includes Enrollees in Other Financial Assistance Programs Not Enrolled in Medicaid or CHIP,448327.0,Valid
+UT,Utah,202304,Includes Enrollees in Other Financial Assistance Programs Not Enrolled in Medicaid or CHIP,450946.0,Valid
+UT,Utah,202305,Includes Enrollees in Other Financial Assistance Programs Not Enrolled in Medicaid or CHIP,432303.0,Valid
+WV,West Virginia,202301,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),618629.0,Valid
+WV,West Virginia,202302,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),620805.0,Valid
+WV,West Virginia,202303,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),622863.0,Valid
+WV,West Virginia,202304,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),628159.0,Valid
+WV,West Virginia,202305,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),607908.0,Valid
+WV,West Virginia,202306,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),583765.0,Valid
+WV,West Virginia,202307,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),569248.0,Valid
+WV,West Virginia,202308,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),555232.0,Valid
+WV,West Virginia,202309,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),539663.0,Valid
+WV,West Virginia,202310,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),528303.0,Valid
+WV,West Virginia,202311,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),515901.0,Valid
+WV,West Virginia,202312,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),503120.0,Valid
+WV,West Virginia,202401,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),495518.0,Valid
+WV,West Virginia,202402,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),487736.0,Valid
+WV,West Virginia,202403,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),482338.0,Valid
+WV,West Virginia,202404,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),481587.0,Valid
+WV,West Virginia,202405,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),480113.0,Valid
+WV,West Virginia,202406,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),478869.0,Valid
+WV,West Virginia,202407,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),479452.0,Valid
+WV,West Virginia,202408,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),478843.0,Valid
+WV,West Virginia,202409,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),477191.0,Valid
+WV,West Virginia,202410,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),475152.0,Valid
+WV,West Virginia,202411,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),472647.0,Valid
+WV,West Virginia,202412,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),471636.0,Valid
+WV,West Virginia,202501,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),471010.0,Valid
+WV,West Virginia,202502,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),469963.0,Valid
+WV,West Virginia,202503,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),468941.0,Valid
+WV,West Virginia,202504,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),463666.0,Valid
+WV,West Virginia,202505,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),462965.0,Valid
+WV,West Virginia,202506,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),461629.0,Valid
+WV,West Virginia,202507,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),461142.0,Valid
+WV,West Virginia,202508,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),459501.0,Valid
+WV,West Virginia,202509,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),458947.0,Valid
+WV,West Virginia,202510,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),458072.0,Valid
+WV,West Virginia,202511,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),451904.0,Valid
+WV,West Virginia,202512,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),450475.0,Valid

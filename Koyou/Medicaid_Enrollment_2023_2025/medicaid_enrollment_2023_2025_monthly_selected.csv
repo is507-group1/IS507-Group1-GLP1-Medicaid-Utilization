@@ -1,0 +1,1837 @@
+﻿state,state_name,year,month,quarter,medicaid_enrollment,source_report_type,final_report,enrollment_footnote,raw_medicaid_enrollment,quality_flag
+AK,Alaska,2023,1,Q1,253531.0,Updated,Y,,253531.0,Valid
+AK,Alaska,2023,2,Q1,254124.0,Updated,Y,,254124.0,Valid
+AK,Alaska,2023,3,Q1,254947.0,Updated,Y,,254947.0,Valid
+AK,Alaska,2023,4,Q2,255688.0,Updated,Y,,255688.0,Valid
+AK,Alaska,2023,5,Q2,254439.0,Updated,Y,,254439.0,Valid
+AK,Alaska,2023,6,Q2,252977.0,Updated,Y,,252977.0,Valid
+AK,Alaska,2023,7,Q3,249808.0,Updated,Y,,249808.0,Valid
+AK,Alaska,2023,8,Q3,243445.0,Updated,Y,,243445.0,Valid
+AK,Alaska,2023,9,Q3,233372.0,Updated,Y,Does Not Include All Full-Benefit Non-MAGI enrollees,233372.0,Valid
+AK,Alaska,2023,10,Q4,232584.0,Updated,Y,Does Not Include All Full-Benefit Non-MAGI enrollees,232584.0,Valid
+AK,Alaska,2023,11,Q4,230760.0,Updated,Y,Does Not Include All Full-Benefit Non-MAGI enrollees,230760.0,Valid
+AK,Alaska,2023,12,Q4,229034.0,Updated,Y,Does Not Include All Full-Benefit Non-MAGI enrollees,229034.0,Valid
+AK,Alaska,2024,1,Q1,232162.0,Updated,Y,Does Not Include All Full-Benefit Non-MAGI enrollees,232162.0,Valid
+AK,Alaska,2024,2,Q1,232876.0,Updated,Y,Does Not Include All Full-Benefit Non-MAGI enrollees,232876.0,Valid
+AK,Alaska,2024,3,Q1,234082.0,Updated,Y,,234082.0,Valid
+AK,Alaska,2024,4,Q2,234883.0,Updated,Y,,234883.0,Valid
+AK,Alaska,2024,5,Q2,236543.0,Updated,Y,,236543.0,Valid
+AK,Alaska,2024,6,Q2,236933.0,Updated,Y,,236933.0,Valid
+AK,Alaska,2024,7,Q3,237658.0,Updated,Y,,237658.0,Valid
+AK,Alaska,2024,8,Q3,237623.0,Updated,Y,,237623.0,Valid
+AK,Alaska,2024,9,Q3,238239.0,Updated,Y,,238239.0,Valid
+AK,Alaska,2024,10,Q4,237710.0,Updated,Y,,237710.0,Valid
+AK,Alaska,2024,11,Q4,235374.0,Updated,Y,,235374.0,Valid
+AK,Alaska,2024,12,Q4,232106.0,Updated,Y,,232106.0,Valid
+AK,Alaska,2025,1,Q1,231448.0,Updated,Y,,231448.0,Valid
+AK,Alaska,2025,2,Q1,229186.0,Updated,Y,,229186.0,Valid
+AK,Alaska,2025,3,Q1,228508.0,Updated,Y,,228508.0,Valid
+AK,Alaska,2025,4,Q2,224131.0,Updated,Y,,224131.0,Valid
+AK,Alaska,2025,5,Q2,211333.0,Updated,Y,,211333.0,Valid
+AK,Alaska,2025,6,Q2,211659.0,Updated,Y,,211659.0,Valid
+AK,Alaska,2025,7,Q3,207221.0,Updated,Y,,207221.0,Valid
+AK,Alaska,2025,8,Q3,205768.0,Updated,Y,,205768.0,Valid
+AK,Alaska,2025,9,Q3,202632.0,Updated,Y,,202632.0,Valid
+AK,Alaska,2025,10,Q4,201848.0,Updated,Y,,201848.0,Valid
+AK,Alaska,2025,11,Q4,199460.0,Updated,Y,,199460.0,Valid
+AK,Alaska,2025,12,Q4,199113.0,Updated,Y,,199113.0,Valid
+AL,Alabama,2023,1,Q1,971368.0,Updated,Y,,971368.0,Valid
+AL,Alabama,2023,2,Q1,985219.0,Updated,Y,,985219.0,Valid
+AL,Alabama,2023,3,Q1,991468.0,Updated,Y,,991468.0,Valid
+AL,Alabama,2023,4,Q2,995789.0,Updated,Y,,995789.0,Valid
+AL,Alabama,2023,5,Q2,999970.0,Updated,Y,,999970.0,Valid
+AL,Alabama,2023,6,Q2,1004521.0,Updated,Y,,1004521.0,Valid
+AL,Alabama,2023,7,Q3,987621.0,Updated,Y,,987621.0,Valid
+AL,Alabama,2023,8,Q3,968465.0,Updated,Y,,968465.0,Valid
+AL,Alabama,2023,9,Q3,949244.0,Updated,Y,,949244.0,Valid
+AL,Alabama,2023,10,Q4,933428.0,Updated,Y,,933428.0,Valid
+AL,Alabama,2023,11,Q4,917225.0,Updated,Y,,917225.0,Valid
+AL,Alabama,2023,12,Q4,900709.0,Updated,Y,,900709.0,Valid
+AL,Alabama,2024,1,Q1,884754.0,Updated,Y,,884754.0,Valid
+AL,Alabama,2024,2,Q1,871580.0,Updated,Y,,871580.0,Valid
+AL,Alabama,2024,3,Q1,856809.0,Updated,Y,,856809.0,Valid
+AL,Alabama,2024,4,Q2,832740.0,Updated,Y,,832740.0,Valid
+AL,Alabama,2024,5,Q2,815198.0,Updated,Y,,815198.0,Valid
+AL,Alabama,2024,6,Q2,794917.0,Updated,Y,,794917.0,Valid
+AL,Alabama,2024,7,Q3,794429.0,Updated,Y,,794429.0,Valid
+AL,Alabama,2024,8,Q3,780061.0,Updated,Y,,780061.0,Valid
+AL,Alabama,2024,9,Q3,779805.0,Updated,Y,,779805.0,Valid
+AL,Alabama,2024,10,Q4,779266.0,Updated,Y,,779266.0,Valid
+AL,Alabama,2024,11,Q4,776859.0,Updated,Y,,776859.0,Valid
+AL,Alabama,2024,12,Q4,772748.0,Updated,Y,,772748.0,Valid
+AL,Alabama,2025,1,Q1,771806.0,Updated,Y,,771806.0,Valid
+AL,Alabama,2025,2,Q1,769769.0,Updated,Y,,769769.0,Valid
+AL,Alabama,2025,3,Q1,767428.0,Updated,Y,,767428.0,Valid
+AL,Alabama,2025,4,Q2,775147.0,Updated,Y,,775147.0,Valid
+AL,Alabama,2025,5,Q2,761378.0,Updated,Y,,761378.0,Valid
+AL,Alabama,2025,6,Q2,759359.0,Updated,Y,,759359.0,Valid
+AL,Alabama,2025,7,Q3,760049.0,Updated,Y,,760049.0,Valid
+AL,Alabama,2025,8,Q3,758080.0,Updated,Y,,758080.0,Valid
+AL,Alabama,2025,9,Q3,756883.0,Updated,Y,,756883.0,Valid
+AL,Alabama,2025,10,Q4,754925.0,Updated,Y,,754925.0,Valid
+AL,Alabama,2025,11,Q4,752535.0,Updated,Y,,752535.0,Valid
+AL,Alabama,2025,12,Q4,750744.0,Updated,Y,,750744.0,Valid
+AR,Arkansas,2023,1,Q1,1011607.0,Updated,Y,,1011607.0,Valid
+AR,Arkansas,2023,2,Q1,1010932.0,Updated,Y,,1010932.0,Valid
+AR,Arkansas,2023,3,Q1,1012818.0,Updated,Y,,1012818.0,Valid
+AR,Arkansas,2023,4,Q2,1004180.0,Updated,Y,,1004180.0,Valid
+AR,Arkansas,2023,5,Q2,954683.0,Updated,Y,,954683.0,Valid
+AR,Arkansas,2023,6,Q2,909972.0,Updated,Y,,909972.0,Valid
+AR,Arkansas,2023,7,Q3,861512.0,Updated,Y,,861512.0,Valid
+AR,Arkansas,2023,8,Q3,814530.0,Updated,Y,,814530.0,Valid
+AR,Arkansas,2023,9,Q3,794159.0,Updated,Y,,794159.0,Valid
+AR,Arkansas,2023,10,Q4,773786.0,Updated,Y,,773786.0,Valid
+AR,Arkansas,2023,11,Q4,770984.0,Updated,Y,,770984.0,Valid
+AR,Arkansas,2023,12,Q4,744638.0,Updated,Y,,744638.0,Valid
+AR,Arkansas,2024,1,Q1,747605.0,Updated,Y,,747605.0,Valid
+AR,Arkansas,2024,2,Q1,746405.0,Updated,Y,,746405.0,Valid
+AR,Arkansas,2024,3,Q1,748978.0,Updated,Y,,748978.0,Valid
+AR,Arkansas,2024,4,Q2,753700.0,Updated,Y,,753700.0,Valid
+AR,Arkansas,2024,5,Q2,753413.0,Updated,Y,,753413.0,Valid
+AR,Arkansas,2024,6,Q2,751645.0,Updated,Y,,751645.0,Valid
+AR,Arkansas,2024,7,Q3,752678.0,Updated,Y,,752678.0,Valid
+AR,Arkansas,2024,8,Q3,752164.0,Updated,Y,,752164.0,Valid
+AR,Arkansas,2024,9,Q3,747442.0,Updated,Y,,747442.0,Valid
+AR,Arkansas,2024,10,Q4,745045.0,Updated,Y,,745045.0,Valid
+AR,Arkansas,2024,11,Q4,742849.0,Updated,Y,,742849.0,Valid
+AR,Arkansas,2024,12,Q4,741143.0,Updated,Y,,741143.0,Valid
+AR,Arkansas,2025,1,Q1,742682.0,Updated,Y,,742682.0,Valid
+AR,Arkansas,2025,2,Q1,741361.0,Updated,Y,,741361.0,Valid
+AR,Arkansas,2025,3,Q1,744815.0,Updated,Y,,744815.0,Valid
+AR,Arkansas,2025,4,Q2,746164.0,Updated,Y,,746164.0,Valid
+AR,Arkansas,2025,5,Q2,741988.0,Updated,Y,,741988.0,Valid
+AR,Arkansas,2025,6,Q2,741050.0,Updated,Y,,741050.0,Valid
+AR,Arkansas,2025,7,Q3,738379.0,Updated,Y,,738379.0,Valid
+AR,Arkansas,2025,8,Q3,733824.0,Updated,Y,,733824.0,Valid
+AR,Arkansas,2025,9,Q3,732961.0,Updated,Y,,732961.0,Valid
+AR,Arkansas,2025,10,Q4,729524.0,Updated,Y,,729524.0,Valid
+AR,Arkansas,2025,11,Q4,723536.0,Updated,Y,,723536.0,Valid
+AR,Arkansas,2025,12,Q4,723941.0,Updated,Y,,723941.0,Valid
+AZ,Arizona,2023,1,Q1,2162826.0,Updated,Y,,2162826.0,Valid
+AZ,Arizona,2023,2,Q1,2172058.0,Updated,Y,,2172058.0,Valid
+AZ,Arizona,2023,3,Q1,2184898.0,Updated,Y,,2184898.0,Valid
+AZ,Arizona,2023,4,Q2,2158929.0,Updated,Y,,2158929.0,Valid
+AZ,Arizona,2023,5,Q2,2141319.0,Updated,Y,,2141319.0,Valid
+AZ,Arizona,2023,6,Q2,2048651.0,Updated,Y,,2048651.0,Valid
+AZ,Arizona,2023,7,Q3,2007607.0,Updated,Y,,2007607.0,Valid
+AZ,Arizona,2023,8,Q3,1984537.0,Updated,Y,,1984537.0,Valid
+AZ,Arizona,2023,9,Q3,1894814.0,Updated,Y,,1894814.0,Valid
+AZ,Arizona,2023,10,Q4,1931065.0,Updated,Y,,1931065.0,Valid
+AZ,Arizona,2023,11,Q4,1917798.0,Updated,Y,,1917798.0,Valid
+AZ,Arizona,2023,12,Q4,1913793.0,Updated,Y,,1913793.0,Valid
+AZ,Arizona,2024,1,Q1,1908284.0,Updated,Y,,1908284.0,Valid
+AZ,Arizona,2024,2,Q1,1915533.0,Updated,Y,,1915533.0,Valid
+AZ,Arizona,2024,3,Q1,1923176.0,Updated,Y,,1923176.0,Valid
+AZ,Arizona,2024,4,Q2,1906198.0,Updated,Y,,1906198.0,Valid
+AZ,Arizona,2024,5,Q2,1896946.0,Updated,Y,,1896946.0,Valid
+AZ,Arizona,2024,6,Q2,1890596.0,Updated,Y,,1890596.0,Valid
+AZ,Arizona,2024,7,Q3,1877216.0,Updated,Y,,1877216.0,Valid
+AZ,Arizona,2024,8,Q3,1869385.0,Updated,Y,,1869385.0,Valid
+AZ,Arizona,2024,9,Q3,1848285.0,Updated,Y,,1848285.0,Valid
+AZ,Arizona,2024,10,Q4,1837274.0,Updated,Y,,1837274.0,Valid
+AZ,Arizona,2024,11,Q4,1810967.0,Updated,Y,,1810967.0,Valid
+AZ,Arizona,2024,12,Q4,1778734.0,Updated,Y,,1778734.0,Valid
+AZ,Arizona,2025,1,Q1,1754999.0,Updated,Y,,1754999.0,Valid
+AZ,Arizona,2025,2,Q1,1741232.0,Updated,Y,,1741232.0,Valid
+AZ,Arizona,2025,3,Q1,1731858.0,Updated,Y,,1731858.0,Valid
+AZ,Arizona,2025,4,Q2,1713183.0,Updated,Y,,1713183.0,Valid
+AZ,Arizona,2025,5,Q2,1702775.0,Updated,Y,,1702775.0,Valid
+AZ,Arizona,2025,6,Q2,1678419.0,Updated,Y,,1678419.0,Valid
+AZ,Arizona,2025,7,Q3,1674282.0,Updated,Y,,1674282.0,Valid
+AZ,Arizona,2025,8,Q3,1646143.0,Updated,Y,,1646143.0,Valid
+AZ,Arizona,2025,9,Q3,1628913.0,Updated,Y,,1628913.0,Valid
+AZ,Arizona,2025,10,Q4,1605769.0,Updated,Y,,1605769.0,Valid
+AZ,Arizona,2025,11,Q4,1579905.0,Updated,Y,,1579905.0,Valid
+AZ,Arizona,2025,12,Q4,1565458.0,Updated,Y,,1565458.0,Valid
+CA,California,2023,1,Q1,12880690.0,Updated,Y,Includes Limited-Benefit Enrollees,12880690.0,Valid
+CA,California,2023,2,Q1,12922748.0,Updated,Y,Includes Limited-Benefit Enrollees,12922748.0,Valid
+CA,California,2023,3,Q1,12987086.0,Updated,Y,Includes Limited-Benefit Enrollees,12987086.0,Valid
+CA,California,2023,4,Q2,13039978.0,Updated,Y,Includes Limited-Benefit Enrollees,13039978.0,Valid
+CA,California,2023,5,Q2,13099619.0,Updated,Y,Includes Limited-Benefit Enrollees,13099619.0,Valid
+CA,California,2023,6,Q2,13160563.0,Updated,Y,Includes Limited-Benefit Enrollees,13160563.0,Valid
+CA,California,2023,7,Q3,13104161.0,Updated,Y,Includes Limited-Benefit Enrollees,13104161.0,Valid
+CA,California,2023,8,Q3,13097920.0,Updated,Y,Includes Limited-Benefit Enrollees,13097920.0,Valid
+CA,California,2023,9,Q3,12929618.0,Updated,Y,Includes Limited-Benefit Enrollees,12929618.0,Valid
+CA,California,2023,10,Q4,12800850.0,Updated,Y,Includes Limited-Benefit Enrollees,12800850.0,Valid
+CA,California,2023,11,Q4,12695246.0,Updated,Y,Includes Limited-Benefit Enrollees,12695246.0,Valid
+CA,California,2023,12,Q4,12529315.0,Updated,Y,Includes Limited-Benefit Enrollees,12529315.0,Valid
+CA,California,2024,1,Q1,12570996.0,Updated,Y,Includes Limited-Benefit Enrollees,12570996.0,Valid
+CA,California,2024,2,Q1,12575627.0,Updated,Y,Includes Limited-Benefit Enrollees,12575627.0,Valid
+CA,California,2024,3,Q1,12531082.0,Updated,Y,Includes Limited-Benefit Enrollees,12531082.0,Valid
+CA,California,2024,4,Q2,12466599.0,Updated,Y,Includes Limited-Benefit Enrollees,12466599.0,Valid
+CA,California,2024,5,Q2,12413515.0,Updated,Y,Includes Limited-Benefit Enrollees,12413515.0,Valid
+CA,California,2024,6,Q2,12327797.0,Updated,Y,Includes Limited-Benefit Enrollees,12327797.0,Valid
+CA,California,2024,7,Q3,12314258.0,Updated,Y,Includes Limited-Benefit Enrollees,12314258.0,Valid
+CA,California,2024,8,Q3,12326102.0,Updated,Y,Includes Limited-Benefit Enrollees,12326102.0,Valid
+CA,California,2024,9,Q3,12298348.0,Updated,Y,Includes Limited-Benefit Enrollees,12298348.0,Valid
+CA,California,2024,10,Q4,12291055.0,Updated,Y,Includes Limited-Benefit Enrollees,12291055.0,Valid
+CA,California,2024,11,Q4,12264045.0,Updated,Y,Includes Limited-Benefit Enrollees,12264045.0,Valid
+CA,California,2024,12,Q4,12254163.0,Updated,Y,Includes Limited-Benefit Enrollees,12254163.0,Valid
+CA,California,2025,1,Q1,12268267.0,Updated,Y,Includes Limited-Benefit Enrollees,12268267.0,Valid
+CA,California,2025,2,Q1,12262804.0,Updated,Y,Includes Limited-Benefit Enrollees,12262804.0,Valid
+CA,California,2025,3,Q1,12241886.0,Updated,Y,Includes Limited-Benefit Enrollees,12241886.0,Valid
+CA,California,2025,4,Q2,12199798.0,Updated,Y,Includes Limited-Benefit Enrollees,12199798.0,Valid
+CA,California,2025,5,Q2,12183309.0,Updated,Y,Includes Limited-Benefit Enrollees,12183309.0,Valid
+CA,California,2025,6,Q2,12156059.0,Updated,Y,Includes Limited-Benefit Enrollees,12156059.0,Valid
+CA,California,2025,7,Q3,12165425.0,Updated,Y,Includes Limited-Benefit Enrollees,12165425.0,Valid
+CA,California,2025,8,Q3,12061800.0,Updated,Y,Includes Limited-Benefit Enrollees,12061800.0,Valid
+CA,California,2025,9,Q3,11978256.0,Updated,Y,Includes Limited-Benefit Enrollees,11978256.0,Valid
+CA,California,2025,10,Q4,11944258.0,Updated,Y,Includes Limited-Benefit Enrollees,11944258.0,Valid
+CA,California,2025,11,Q4,11554412.0,Updated,Y,,11554412.0,Valid
+CA,California,2025,12,Q4,11498458.0,Updated,Y,,11498458.0,Valid
+CO,Colorado,2023,1,Q1,1574402.0,Updated,Y,,1574402.0,Valid
+CO,Colorado,2023,2,Q1,1581702.0,Updated,Y,,1581702.0,Valid
+CO,Colorado,2023,3,Q1,1591111.0,Updated,Y,,1591111.0,Valid
+CO,Colorado,2023,4,Q2,1603884.0,Updated,Y,,1603884.0,Valid
+CO,Colorado,2023,5,Q2,1612157.0,Updated,Y,,1612157.0,Valid
+CO,Colorado,2023,6,Q2,1580948.0,Updated,Y,,1580948.0,Valid
+CO,Colorado,2023,7,Q3,1542108.0,Updated,Y,,1542108.0,Valid
+CO,Colorado,2023,8,Q3,1496688.0,Updated,Y,,1496688.0,Valid
+CO,Colorado,2023,9,Q3,1449214.0,Updated,Y,,1449214.0,Valid
+CO,Colorado,2023,10,Q4,1434314.0,Updated,Y,,1434314.0,Valid
+CO,Colorado,2023,11,Q4,1349534.0,Updated,Y,,1349534.0,Valid
+CO,Colorado,2023,12,Q4,1297621.0,Updated,Y,,1297621.0,Valid
+CO,Colorado,2024,1,Q1,1248544.0,Updated,Y,,1248544.0,Valid
+CO,Colorado,2024,2,Q1,1198022.0,Updated,Y,,1198022.0,Valid
+CO,Colorado,2024,3,Q1,1104301.0,Updated,Y,,1104301.0,Valid
+CO,Colorado,2024,4,Q2,1064013.0,Updated,Y,,1064013.0,Valid
+CO,Colorado,2024,5,Q2,1030785.0,Updated,Y,,1030785.0,Valid
+CO,Colorado,2024,6,Q2,1029843.0,Updated,Y,,1029843.0,Valid
+CO,Colorado,2024,7,Q3,1039150.0,Updated,Y,,1039150.0,Valid
+CO,Colorado,2024,8,Q3,1049917.0,Updated,Y,,1049917.0,Valid
+CO,Colorado,2024,9,Q3,1049905.0,Updated,Y,,1049905.0,Valid
+CO,Colorado,2024,10,Q4,1057956.0,Updated,Y,,1057956.0,Valid
+CO,Colorado,2024,11,Q4,1063934.0,Updated,Y,,1063934.0,Valid
+CO,Colorado,2024,12,Q4,1067531.0,Updated,Y,,1067531.0,Valid
+CO,Colorado,2025,1,Q1,1066317.0,Updated,Y,,1066317.0,Valid
+CO,Colorado,2025,2,Q1,1061620.0,Updated,Y,,1061620.0,Valid
+CO,Colorado,2025,3,Q1,1061370.0,Updated,Y,,1061370.0,Valid
+CO,Colorado,2025,4,Q2,1067897.0,Updated,Y,,1067897.0,Valid
+CO,Colorado,2025,5,Q2,1066598.0,Updated,Y,,1066598.0,Valid
+CO,Colorado,2025,6,Q2,1068294.0,Updated,Y,,1068294.0,Valid
+CO,Colorado,2025,7,Q3,1069623.0,Updated,Y,,1069623.0,Valid
+CO,Colorado,2025,8,Q3,1068445.0,Updated,Y,,1068445.0,Valid
+CO,Colorado,2025,9,Q3,1057804.0,Updated,Y,Includes Retroactive Enrollments,1057804.0,Valid
+CO,Colorado,2025,10,Q4,1053380.0,Updated,Y,,1053380.0,Valid
+CO,Colorado,2025,11,Q4,1046707.0,Updated,Y,,1046707.0,Valid
+CO,Colorado,2025,12,Q4,1052954.0,Updated,Y,,1052954.0,Valid
+CT,Connecticut,2023,1,Q1,998077.0,Updated,Y,,998077.0,Valid
+CT,Connecticut,2023,2,Q1,1002177.0,Updated,Y,,1002177.0,Valid
+CT,Connecticut,2023,3,Q1,1006400.0,Updated,Y,,1006400.0,Valid
+CT,Connecticut,2023,4,Q2,1007740.0,Updated,Y,,1007740.0,Valid
+CT,Connecticut,2023,5,Q2,994888.0,Updated,Y,,994888.0,Valid
+CT,Connecticut,2023,6,Q2,986740.0,Updated,Y,,986740.0,Valid
+CT,Connecticut,2023,7,Q3,982286.0,Updated,Y,,982286.0,Valid
+CT,Connecticut,2023,8,Q3,961999.0,Updated,Y,,961999.0,Valid
+CT,Connecticut,2023,9,Q3,947004.0,Updated,Y,,947004.0,Valid
+CT,Connecticut,2023,10,Q4,947900.0,Updated,Y,,947900.0,Valid
+CT,Connecticut,2023,11,Q4,968606.0,Updated,Y,,968606.0,Valid
+CT,Connecticut,2023,12,Q4,964256.0,Updated,Y,,964256.0,Valid
+CT,Connecticut,2024,1,Q1,957663.0,Updated,Y,,957663.0,Valid
+CT,Connecticut,2024,2,Q1,952889.0,Updated,Y,,952889.0,Valid
+CT,Connecticut,2024,3,Q1,944282.0,Updated,Y,,944282.0,Valid
+CT,Connecticut,2024,4,Q2,935513.0,Updated,Y,,935513.0,Valid
+CT,Connecticut,2024,5,Q2,929594.0,Updated,Y,,929594.0,Valid
+CT,Connecticut,2024,6,Q2,923843.0,Updated,Y,,923843.0,Valid
+CT,Connecticut,2024,7,Q3,922078.0,Updated,Y,,922078.0,Valid
+CT,Connecticut,2024,8,Q3,919222.0,Updated,Y,,919222.0,Valid
+CT,Connecticut,2024,9,Q3,915975.0,Updated,Y,,915975.0,Valid
+CT,Connecticut,2024,10,Q4,911648.0,Updated,Y,,911648.0,Valid
+CT,Connecticut,2024,11,Q4,906789.0,Updated,Y,,906789.0,Valid
+CT,Connecticut,2024,12,Q4,905379.0,Updated,Y,,905379.0,Valid
+CT,Connecticut,2025,1,Q1,905866.0,Updated,Y,,905866.0,Valid
+CT,Connecticut,2025,2,Q1,904678.0,Updated,Y,,904678.0,Valid
+CT,Connecticut,2025,3,Q1,903080.0,Updated,Y,,903080.0,Valid
+CT,Connecticut,2025,4,Q2,894937.0,Updated,Y,,894937.0,Valid
+CT,Connecticut,2025,5,Q2,893063.0,Updated,Y,,893063.0,Valid
+CT,Connecticut,2025,6,Q2,891132.0,Updated,Y,,891132.0,Valid
+CT,Connecticut,2025,7,Q3,890819.0,Updated,Y,,890819.0,Valid
+CT,Connecticut,2025,8,Q3,890315.0,Updated,Y,,890315.0,Valid
+CT,Connecticut,2025,9,Q3,889736.0,Updated,Y,,889736.0,Valid
+CT,Connecticut,2025,10,Q4,888296.0,Updated,Y,,888296.0,Valid
+CT,Connecticut,2025,11,Q4,882013.0,Updated,Y,,882013.0,Valid
+CT,Connecticut,2025,12,Q4,881656.0,Updated,Y,,881656.0,Valid
+DC,District of Columbia,2023,1,Q1,277407.0,Updated,Y,,277407.0,Valid
+DC,District of Columbia,2023,2,Q1,278637.0,Updated,Y,,278637.0,Valid
+DC,District of Columbia,2023,3,Q1,280143.0,Updated,Y,,280143.0,Valid
+DC,District of Columbia,2023,4,Q2,281048.0,Updated,Y,,281048.0,Valid
+DC,District of Columbia,2023,5,Q2,281409.0,Updated,Y,,281409.0,Valid
+DC,District of Columbia,2023,6,Q2,279024.0,Updated,Y,,279024.0,Valid
+DC,District of Columbia,2023,7,Q3,276833.0,Updated,Y,,276833.0,Valid
+DC,District of Columbia,2023,8,Q3,274300.0,Updated,Y,,274300.0,Valid
+DC,District of Columbia,2023,9,Q3,270174.0,Updated,Y,,270174.0,Valid
+DC,District of Columbia,2023,10,Q4,268724.0,Updated,Y,,268724.0,Valid
+DC,District of Columbia,2023,11,Q4,264317.0,Updated,Y,,264317.0,Valid
+DC,District of Columbia,2023,12,Q4,260487.0,Updated,Y,,260487.0,Valid
+DC,District of Columbia,2024,1,Q1,259774.0,Updated,Y,,259774.0,Valid
+DC,District of Columbia,2024,2,Q1,252976.0,Updated,Y,,252976.0,Valid
+DC,District of Columbia,2024,3,Q1,251780.0,Updated,Y,,251780.0,Valid
+DC,District of Columbia,2024,4,Q2,251593.0,Updated,Y,,251593.0,Valid
+DC,District of Columbia,2024,5,Q2,248639.0,Updated,Y,,248639.0,Valid
+DC,District of Columbia,2024,6,Q2,245169.0,Updated,Y,,245169.0,Valid
+DC,District of Columbia,2024,7,Q3,243420.0,Updated,Y,,243420.0,Valid
+DC,District of Columbia,2024,8,Q3,241329.0,Updated,Y,,241329.0,Valid
+DC,District of Columbia,2024,9,Q3,239793.0,Updated,Y,,239793.0,Valid
+DC,District of Columbia,2024,10,Q4,241089.0,Updated,Y,,241089.0,Valid
+DC,District of Columbia,2024,11,Q4,241125.0,Updated,Y,,241125.0,Valid
+DC,District of Columbia,2024,12,Q4,242560.0,Updated,Y,,242560.0,Valid
+DC,District of Columbia,2025,1,Q1,241590.0,Updated,Y,,241590.0,Valid
+DC,District of Columbia,2025,2,Q1,242721.0,Updated,Y,,242721.0,Valid
+DC,District of Columbia,2025,3,Q1,243989.0,Updated,Y,,243989.0,Valid
+DC,District of Columbia,2025,4,Q2,244138.0,Updated,Y,,244138.0,Valid
+DC,District of Columbia,2025,5,Q2,243211.0,Updated,Y,,243211.0,Valid
+DC,District of Columbia,2025,6,Q2,242480.0,Updated,Y,,242480.0,Valid
+DC,District of Columbia,2025,7,Q3,242427.0,Updated,Y,,242427.0,Valid
+DC,District of Columbia,2025,8,Q3,241742.0,Updated,Y,,241742.0,Valid
+DC,District of Columbia,2025,9,Q3,242408.0,Updated,Y,,242408.0,Valid
+DC,District of Columbia,2025,10,Q4,242920.0,Updated,Y,,242920.0,Valid
+DC,District of Columbia,2025,11,Q4,242274.0,Updated,Y,,242274.0,Valid
+DC,District of Columbia,2025,12,Q4,242180.0,Updated,Y,,242180.0,Valid
+DE,Delaware,2023,1,Q1,296497.0,Updated,Y,,296497.0,Valid
+DE,Delaware,2023,2,Q1,298567.0,Updated,Y,,298567.0,Valid
+DE,Delaware,2023,3,Q1,300281.0,Updated,Y,,300281.0,Valid
+DE,Delaware,2023,4,Q2,301739.0,Updated,Y,,301739.0,Valid
+DE,Delaware,2023,5,Q2,303471.0,Updated,Y,,303471.0,Valid
+DE,Delaware,2023,6,Q2,303184.0,Updated,Y,,303184.0,Valid
+DE,Delaware,2023,7,Q3,303470.0,Updated,Y,,303470.0,Valid
+DE,Delaware,2023,8,Q3,295629.0,Updated,Y,,295629.0,Valid
+DE,Delaware,2023,9,Q3,288772.0,Updated,Y,,288772.0,Valid
+DE,Delaware,2023,10,Q4,286856.0,Updated,Y,,286856.0,Valid
+DE,Delaware,2023,11,Q4,282276.0,Updated,Y,,282276.0,Valid
+DE,Delaware,2023,12,Q4,278802.0,Updated,Y,,278802.0,Valid
+DE,Delaware,2024,1,Q1,269299.0,Updated,Y,,269299.0,Valid
+DE,Delaware,2024,2,Q1,266251.0,Updated,Y,,266251.0,Valid
+DE,Delaware,2024,3,Q1,263207.0,Updated,Y,,263207.0,Valid
+DE,Delaware,2024,4,Q2,258864.0,Updated,Y,,258864.0,Valid
+DE,Delaware,2024,5,Q2,254217.0,Updated,Y,,254217.0,Valid
+DE,Delaware,2024,6,Q2,240829.0,Updated,Y,,240829.0,Valid
+DE,Delaware,2024,7,Q3,239348.0,Updated,Y,,239348.0,Valid
+DE,Delaware,2024,8,Q3,239770.0,Updated,Y,,239770.0,Valid
+DE,Delaware,2024,9,Q3,240276.0,Updated,Y,,240276.0,Valid
+DE,Delaware,2024,10,Q4,238843.0,Updated,Y,,238843.0,Valid
+DE,Delaware,2024,11,Q4,236760.0,Updated,Y,,236760.0,Valid
+DE,Delaware,2024,12,Q4,236840.0,Updated,Y,,236840.0,Valid
+DE,Delaware,2025,1,Q1,235074.0,Updated,Y,,235074.0,Valid
+DE,Delaware,2025,2,Q1,234793.0,Updated,Y,,234793.0,Valid
+DE,Delaware,2025,3,Q1,234184.0,Updated,Y,,234184.0,Valid
+DE,Delaware,2025,4,Q2,232967.0,Updated,Y,,232967.0,Valid
+DE,Delaware,2025,5,Q2,232080.0,Updated,Y,,232080.0,Valid
+DE,Delaware,2025,6,Q2,231565.0,Updated,Y,,231565.0,Valid
+DE,Delaware,2025,7,Q3,231021.0,Updated,Y,,231021.0,Valid
+DE,Delaware,2025,8,Q3,230525.0,Updated,Y,,230525.0,Valid
+DE,Delaware,2025,9,Q3,230166.0,Updated,Y,,230166.0,Valid
+DE,Delaware,2025,10,Q4,228908.0,Updated,Y,,228908.0,Valid
+DE,Delaware,2025,11,Q4,227234.0,Updated,Y,,227234.0,Valid
+DE,Delaware,2025,12,Q4,226467.0,Updated,Y,,226467.0,Valid
+FL,Florida,2023,1,Q1,4832131.0,Updated,Y,,4832131.0,Valid
+FL,Florida,2023,2,Q1,4859249.0,Updated,Y,,4859249.0,Valid
+FL,Florida,2023,3,Q1,5000278.0,Updated,Y,,5000278.0,Valid
+FL,Florida,2023,4,Q2,5030399.0,Updated,Y,,5030399.0,Valid
+FL,Florida,2023,5,Q2,4776245.0,Updated,Y,,4776245.0,Valid
+FL,Florida,2023,6,Q2,4629613.0,Updated,Y,,4629613.0,Valid
+FL,Florida,2023,7,Q3,4538284.0,Updated,Y,,4538284.0,Valid
+FL,Florida,2023,8,Q3,4404211.0,Updated,Y,,4404211.0,Valid
+FL,Florida,2023,9,Q3,4273207.0,Updated,Y,,4273207.0,Valid
+FL,Florida,2023,10,Q4,4226807.0,Updated,Y,,4226807.0,Valid
+FL,Florida,2023,11,Q4,4100290.0,Updated,Y,,4100290.0,Valid
+FL,Florida,2023,12,Q4,4022988.0,Updated,Y,,4022988.0,Valid
+FL,Florida,2024,1,Q1,3946249.0,Updated,Y,,3946249.0,Valid
+FL,Florida,2024,2,Q1,3960191.0,Updated,Y,,3960191.0,Valid
+FL,Florida,2024,3,Q1,3882679.0,Updated,Y,,3882679.0,Valid
+FL,Florida,2024,4,Q2,3748509.0,Updated,Y,,3748509.0,Valid
+FL,Florida,2024,5,Q2,3708267.0,Updated,Y,,3708267.0,Valid
+FL,Florida,2024,6,Q2,3634386.0,Updated,Y,,3634386.0,Valid
+FL,Florida,2024,7,Q3,3635266.0,Updated,Y,,3635266.0,Valid
+FL,Florida,2024,8,Q3,3645397.0,Updated,Y,,3645397.0,Valid
+FL,Florida,2024,9,Q3,3633341.0,Updated,Y,,3633341.0,Valid
+FL,Florida,2024,10,Q4,3601937.0,Updated,Y,,3601937.0,Valid
+FL,Florida,2024,11,Q4,3624248.0,Updated,Y,,3624248.0,Valid
+FL,Florida,2024,12,Q4,3568648.0,Updated,Y,,3568648.0,Valid
+FL,Florida,2025,1,Q1,3572785.0,Updated,Y,,3572785.0,Valid
+FL,Florida,2025,2,Q1,3570363.0,Updated,Y,,3570363.0,Valid
+FL,Florida,2025,3,Q1,3569105.0,Updated,Y,,3569105.0,Valid
+FL,Florida,2025,4,Q2,3547116.0,Updated,Y,,3547116.0,Valid
+FL,Florida,2025,5,Q2,3532443.0,Updated,Y,,3532443.0,Valid
+FL,Florida,2025,6,Q2,3529355.0,Updated,Y,,3529355.0,Valid
+FL,Florida,2025,7,Q3,3506368.0,Updated,Y,,3506368.0,Valid
+FL,Florida,2025,8,Q3,3509167.0,Updated,Y,,3509167.0,Valid
+FL,Florida,2025,9,Q3,3476089.0,Updated,Y,,3476089.0,Valid
+FL,Florida,2025,10,Q4,3485075.0,Updated,Y,,3485075.0,Valid
+FL,Florida,2025,11,Q4,3447907.0,Updated,Y,,3447907.0,Valid
+FL,Florida,2025,12,Q4,3431155.0,Updated,Y,,3431155.0,Valid
+GA,Georgia,2023,1,Q1,2165047.0,Updated,Y,,2165047.0,Valid
+GA,Georgia,2023,2,Q1,2172818.0,Updated,Y,,2172818.0,Valid
+GA,Georgia,2023,3,Q1,2183410.0,Updated,Y,,2183410.0,Valid
+GA,Georgia,2023,4,Q2,2228997.0,Updated,Y,,2228997.0,Valid
+GA,Georgia,2023,5,Q2,2236476.0,Updated,Y,,2236476.0,Valid
+GA,Georgia,2023,6,Q2,2227392.0,Updated,Y,,2227392.0,Valid
+GA,Georgia,2023,7,Q3,2210943.0,Updated,Y,,2210943.0,Valid
+GA,Georgia,2023,8,Q3,2095223.0,Updated,Y,,2095223.0,Valid
+GA,Georgia,2023,9,Q3,2035337.0,Updated,Y,,2035337.0,Valid
+GA,Georgia,2023,10,Q4,2013664.0,Updated,Y,,2013664.0,Valid
+GA,Georgia,2023,11,Q4,1920824.0,Updated,Y,,1920824.0,Valid
+GA,Georgia,2023,12,Q4,1846767.0,Updated,Y,,1846767.0,Valid
+GA,Georgia,2024,1,Q1,1821831.0,Updated,Y,,1821831.0,Valid
+GA,Georgia,2024,2,Q1,1794351.0,Updated,Y,,1794351.0,Valid
+GA,Georgia,2024,3,Q1,1767490.0,Updated,Y,,1767490.0,Valid
+GA,Georgia,2024,4,Q2,1765345.0,Updated,Y,,1765345.0,Valid
+GA,Georgia,2024,5,Q2,1751555.0,Updated,Y,,1751555.0,Valid
+GA,Georgia,2024,6,Q2,1761972.0,Updated,Y,,1761972.0,Valid
+GA,Georgia,2024,7,Q3,1762079.0,Updated,Y,,1762079.0,Valid
+GA,Georgia,2024,8,Q3,1763780.0,Updated,Y,,1763780.0,Valid
+GA,Georgia,2024,9,Q3,1752145.0,Updated,Y,,1752145.0,Valid
+GA,Georgia,2024,10,Q4,1755956.0,Updated,Y,,1755956.0,Valid
+GA,Georgia,2024,11,Q4,1727515.0,Updated,Y,,1727515.0,Valid
+GA,Georgia,2024,12,Q4,1726551.0,Updated,Y,,1726551.0,Valid
+GA,Georgia,2025,1,Q1,1722003.0,Updated,Y,,1722003.0,Valid
+GA,Georgia,2025,2,Q1,1719287.0,Updated,Y,,1719287.0,Valid
+GA,Georgia,2025,3,Q1,1720148.0,Updated,Y,,1720148.0,Valid
+GA,Georgia,2025,4,Q2,1727644.0,Updated,Y,,1727644.0,Valid
+GA,Georgia,2025,5,Q2,1723236.0,Updated,Y,,1723236.0,Valid
+GA,Georgia,2025,6,Q2,1719814.0,Updated,Y,,1719814.0,Valid
+GA,Georgia,2025,7,Q3,1720189.0,Updated,Y,,1720189.0,Valid
+GA,Georgia,2025,8,Q3,1708613.0,Updated,Y,,1708613.0,Valid
+GA,Georgia,2025,9,Q3,1711876.0,Updated,Y,,1711876.0,Valid
+GA,Georgia,2025,10,Q4,1703918.0,Updated,Y,,1703918.0,Valid
+GA,Georgia,2025,11,Q4,1698374.0,Updated,Y,,1698374.0,Valid
+GA,Georgia,2025,12,Q4,1692481.0,Updated,Y,,1692481.0,Valid
+HI,Hawaii,2023,1,Q1,437951.0,Updated,Y,,437951.0,Valid
+HI,Hawaii,2023,2,Q1,439682.0,Updated,Y,,439682.0,Valid
+HI,Hawaii,2023,3,Q1,441293.0,Updated,Y,,441293.0,Valid
+HI,Hawaii,2023,4,Q2,437427.0,Updated,Y,,437427.0,Valid
+HI,Hawaii,2023,5,Q2,437439.0,Updated,Y,,437439.0,Valid
+HI,Hawaii,2023,6,Q2,420657.0,Updated,Y,,420657.0,Valid
+HI,Hawaii,2023,7,Q3,415259.0,Updated,Y,,415259.0,Valid
+HI,Hawaii,2023,8,Q3,414555.0,Updated,Y,,414555.0,Valid
+HI,Hawaii,2023,9,Q3,430981.0,Updated,Y,,430981.0,Valid
+HI,Hawaii,2023,10,Q4,439468.0,Updated,Y,,439468.0,Valid
+HI,Hawaii,2023,11,Q4,442037.0,Updated,Y,,442037.0,Valid
+HI,Hawaii,2023,12,Q4,445297.0,Updated,Y,,445297.0,Valid
+HI,Hawaii,2024,1,Q1,442603.0,Updated,Y,,442603.0,Valid
+HI,Hawaii,2024,2,Q1,437806.0,Updated,Y,,437806.0,Valid
+HI,Hawaii,2024,3,Q1,431894.0,Updated,Y,,431894.0,Valid
+HI,Hawaii,2024,4,Q2,420603.0,Updated,Y,,420603.0,Valid
+HI,Hawaii,2024,5,Q2,407281.0,Updated,Y,,407281.0,Valid
+HI,Hawaii,2024,6,Q2,397252.0,Updated,Y,,397252.0,Valid
+HI,Hawaii,2024,7,Q3,386276.0,Updated,Y,,386276.0,Valid
+HI,Hawaii,2024,8,Q3,381214.0,Updated,Y,,381214.0,Valid
+HI,Hawaii,2024,9,Q3,381399.0,Updated,Y,,381399.0,Valid
+HI,Hawaii,2024,10,Q4,380902.0,Updated,Y,,380902.0,Valid
+HI,Hawaii,2024,11,Q4,381053.0,Updated,Y,,381053.0,Valid
+HI,Hawaii,2024,12,Q4,376437.0,Updated,Y,,376437.0,Valid
+HI,Hawaii,2025,1,Q1,381302.0,Updated,Y,,381302.0,Valid
+HI,Hawaii,2025,2,Q1,379959.0,Updated,Y,Includes Retroactive Enrollments,379959.0,Valid
+HI,Hawaii,2025,3,Q1,377995.0,Updated,Y,Includes Retroactive Enrollments,377995.0,Valid
+HI,Hawaii,2025,4,Q2,375712.0,Updated,Y,Includes Retroactive Enrollments,375712.0,Valid
+HI,Hawaii,2025,5,Q2,372190.0,Updated,Y,Includes Retroactive Enrollments,372190.0,Valid
+HI,Hawaii,2025,6,Q2,370469.0,Updated,Y,Includes Retroactive Enrollments,370469.0,Valid
+HI,Hawaii,2025,7,Q3,369385.0,Updated,Y,Includes Retroactive Enrollments,369385.0,Valid
+HI,Hawaii,2025,8,Q3,367988.0,Updated,Y,Includes Retroactive Enrollments,367988.0,Valid
+HI,Hawaii,2025,9,Q3,366401.0,Updated,Y,Includes Retroactive Enrollments,366401.0,Valid
+HI,Hawaii,2025,10,Q4,365969.0,Updated,Y,Includes Retroactive Enrollments,365969.0,Valid
+HI,Hawaii,2025,11,Q4,364787.0,Updated,Y,Includes Retroactive Enrollments,364787.0,Valid
+HI,Hawaii,2025,12,Q4,363466.0,Updated,Y,Includes Retroactive Enrollments,363466.0,Valid
+IA,Iowa,2023,1,Q1,784989.0,Updated,Y,,784989.0,Valid
+IA,Iowa,2023,2,Q1,788954.0,Updated,Y,,788954.0,Valid
+IA,Iowa,2023,3,Q1,792716.0,Updated,Y,,792716.0,Valid
+IA,Iowa,2023,4,Q2,796978.0,Updated,Y,,796978.0,Valid
+IA,Iowa,2023,5,Q2,789167.0,Updated,Y,,789167.0,Valid
+IA,Iowa,2023,6,Q2,757677.0,Updated,Y,,757677.0,Valid
+IA,Iowa,2023,7,Q3,729077.0,Updated,Y,,729077.0,Valid
+IA,Iowa,2023,8,Q3,701049.0,Updated,Y,,701049.0,Valid
+IA,Iowa,2023,9,Q3,676932.0,Updated,Y,,676932.0,Valid
+IA,Iowa,2023,10,Q4,659448.0,Updated,Y,,659448.0,Valid
+IA,Iowa,2023,11,Q4,642555.0,Updated,Y,,642555.0,Valid
+IA,Iowa,2023,12,Q4,629270.0,Updated,Y,,629270.0,Valid
+IA,Iowa,2024,1,Q1,626986.0,Updated,Y,,626986.0,Valid
+IA,Iowa,2024,2,Q1,625741.0,Updated,Y,,625741.0,Valid
+IA,Iowa,2024,3,Q1,623486.0,Updated,Y,,623486.0,Valid
+IA,Iowa,2024,4,Q2,602555.0,Updated,Y,,602555.0,Valid
+IA,Iowa,2024,5,Q2,600293.0,Updated,Y,,600293.0,Valid
+IA,Iowa,2024,6,Q2,598431.0,Updated,Y,,598431.0,Valid
+IA,Iowa,2024,7,Q3,597059.0,Updated,Y,,597059.0,Valid
+IA,Iowa,2024,8,Q3,596291.0,Updated,Y,,596291.0,Valid
+IA,Iowa,2024,9,Q3,595739.0,Updated,Y,,595739.0,Valid
+IA,Iowa,2024,10,Q4,594986.0,Updated,Y,,594986.0,Valid
+IA,Iowa,2024,11,Q4,595046.0,Updated,Y,,595046.0,Valid
+IA,Iowa,2024,12,Q4,596144.0,Updated,Y,,596144.0,Valid
+IA,Iowa,2025,1,Q1,596380.0,Updated,Y,,596380.0,Valid
+IA,Iowa,2025,2,Q1,595865.0,Updated,Y,,595865.0,Valid
+IA,Iowa,2025,3,Q1,591157.0,Updated,Y,,591157.0,Valid
+IA,Iowa,2025,4,Q2,589030.0,Updated,Y,,589030.0,Valid
+IA,Iowa,2025,5,Q2,587212.0,Updated,Y,,587212.0,Valid
+IA,Iowa,2025,6,Q2,585095.0,Updated,Y,,585095.0,Valid
+IA,Iowa,2025,7,Q3,585421.0,Updated,Y,,585421.0,Valid
+IA,Iowa,2025,8,Q3,584895.0,Updated,Y,,584895.0,Valid
+IA,Iowa,2025,9,Q3,586619.0,Updated,Y,,586619.0,Valid
+IA,Iowa,2025,10,Q4,585871.0,Updated,Y,,585871.0,Valid
+IA,Iowa,2025,11,Q4,585282.0,Updated,Y,,585282.0,Valid
+IA,Iowa,2025,12,Q4,586048.0,Updated,Y,,586048.0,Valid
+ID,Idaho,2023,1,Q1,416219.0,Updated,Y,,416219.0,Valid
+ID,Idaho,2023,2,Q1,418002.0,Updated,Y,,418002.0,Valid
+ID,Idaho,2023,3,Q1,420638.0,Updated,Y,,420638.0,Valid
+ID,Idaho,2023,4,Q2,407002.0,Updated,Y,,407002.0,Valid
+ID,Idaho,2023,5,Q2,398924.0,Updated,Y,,398924.0,Valid
+ID,Idaho,2023,6,Q2,357575.0,Updated,Y,,357575.0,Valid
+ID,Idaho,2023,7,Q3,337970.0,Updated,Y,,337970.0,Valid
+ID,Idaho,2023,8,Q3,320498.0,Updated,Y,,320498.0,Valid
+ID,Idaho,2023,9,Q3,293225.0,Updated,Y,,293225.0,Valid
+ID,Idaho,2023,10,Q4,297242.0,Updated,Y,,297242.0,Valid
+ID,Idaho,2023,11,Q4,314172.0,Updated,Y,,314172.0,Valid
+ID,Idaho,2023,12,Q4,315498.0,Updated,Y,,315498.0,Valid
+ID,Idaho,2024,1,Q1,316175.0,Updated,Y,,316175.0,Valid
+ID,Idaho,2024,2,Q1,313131.0,Updated,Y,,313131.0,Valid
+ID,Idaho,2024,3,Q1,312265.0,Updated,Y,,312265.0,Valid
+ID,Idaho,2024,4,Q2,311829.0,Updated,Y,,311829.0,Valid
+ID,Idaho,2024,5,Q2,309716.0,Updated,Y,,309716.0,Valid
+ID,Idaho,2024,6,Q2,304590.0,Updated,Y,,304590.0,Valid
+ID,Idaho,2024,7,Q3,300833.0,Updated,Y,,300833.0,Valid
+ID,Idaho,2024,8,Q3,297155.0,Updated,Y,,297155.0,Valid
+ID,Idaho,2024,9,Q3,295685.0,Updated,Y,,295685.0,Valid
+ID,Idaho,2024,10,Q4,296693.0,Updated,Y,,296693.0,Valid
+ID,Idaho,2024,11,Q4,297950.0,Updated,Y,,297950.0,Valid
+ID,Idaho,2024,12,Q4,299426.0,Updated,Y,,299426.0,Valid
+ID,Idaho,2025,1,Q1,300476.0,Updated,Y,,300476.0,Valid
+ID,Idaho,2025,2,Q1,299878.0,Updated,Y,,299878.0,Valid
+ID,Idaho,2025,3,Q1,301261.0,Updated,Y,,301261.0,Valid
+ID,Idaho,2025,4,Q2,300434.0,Updated,Y,,300434.0,Valid
+ID,Idaho,2025,5,Q2,298932.0,Updated,Y,,298932.0,Valid
+ID,Idaho,2025,6,Q2,296251.0,Updated,Y,,296251.0,Valid
+ID,Idaho,2025,7,Q3,296661.0,Updated,Y,,296661.0,Valid
+ID,Idaho,2025,8,Q3,295855.0,Updated,Y,,295855.0,Valid
+ID,Idaho,2025,9,Q3,295732.0,Updated,Y,,295732.0,Valid
+ID,Idaho,2025,10,Q4,295134.0,Updated,Y,,295134.0,Valid
+ID,Idaho,2025,11,Q4,293777.0,Updated,Y,,293777.0,Valid
+ID,Idaho,2025,12,Q4,294104.0,Updated,Y,,294104.0,Valid
+IL,Illinois,2023,1,Q1,3463814.0,Updated,Y,,3463814.0,Valid
+IL,Illinois,2023,2,Q1,3472883.0,Updated,Y,,3472883.0,Valid
+IL,Illinois,2023,3,Q1,3479696.0,Updated,Y,,3479696.0,Valid
+IL,Illinois,2023,4,Q2,3492850.0,Updated,Y,,3492850.0,Valid
+IL,Illinois,2023,5,Q2,3505416.0,Updated,Y,,3505416.0,Valid
+IL,Illinois,2023,6,Q2,3518864.0,Updated,Y,,3518864.0,Valid
+IL,Illinois,2023,7,Q3,3521298.0,Updated,Y,,3521298.0,Valid
+IL,Illinois,2023,8,Q3,3490346.0,Updated,Y,,3490346.0,Valid
+IL,Illinois,2023,9,Q3,3477798.0,Updated,Y,,3477798.0,Valid
+IL,Illinois,2023,10,Q4,3383694.0,Updated,Y,,3383694.0,Valid
+IL,Illinois,2023,11,Q4,3344512.0,Updated,Y,,3344512.0,Valid
+IL,Illinois,2023,12,Q4,3313240.0,Updated,Y,,3313240.0,Valid
+IL,Illinois,2024,1,Q1,3284014.0,Updated,Y,,3284014.0,Valid
+IL,Illinois,2024,2,Q1,3254491.0,Updated,Y,,3254491.0,Valid
+IL,Illinois,2024,3,Q1,3208917.0,Updated,Y,,3208917.0,Valid
+IL,Illinois,2024,4,Q2,3151868.0,Updated,Y,,3151868.0,Valid
+IL,Illinois,2024,5,Q2,3095755.0,Updated,Y,,3095755.0,Valid
+IL,Illinois,2024,6,Q2,3040669.0,Updated,Y,,3040669.0,Valid
+IL,Illinois,2024,7,Q3,2997607.0,Updated,Y,,2997607.0,Valid
+IL,Illinois,2024,8,Q3,2989341.0,Updated,Y,,2989341.0,Valid
+IL,Illinois,2024,9,Q3,2984941.0,Updated,Y,,2984941.0,Valid
+IL,Illinois,2024,10,Q4,2971009.0,Updated,Y,,2971009.0,Valid
+IL,Illinois,2024,11,Q4,2954294.0,Updated,Y,,2954294.0,Valid
+IL,Illinois,2024,12,Q4,2940111.0,Updated,Y,,2940111.0,Valid
+IL,Illinois,2025,1,Q1,2918728.0,Updated,Y,,2918728.0,Valid
+IL,Illinois,2025,2,Q1,2908569.0,Updated,Y,,2908569.0,Valid
+IL,Illinois,2025,3,Q1,2894353.0,Updated,Y,,2894353.0,Valid
+IL,Illinois,2025,4,Q2,2868482.0,Updated,Y,,2868482.0,Valid
+IL,Illinois,2025,5,Q2,2843834.0,Updated,Y,,2843834.0,Valid
+IL,Illinois,2025,6,Q2,2820385.0,Updated,Y,,2820385.0,Valid
+IL,Illinois,2025,7,Q3,2809169.0,Updated,Y,,2809169.0,Valid
+IL,Illinois,2025,8,Q3,2797602.0,Updated,Y,,2797602.0,Valid
+IL,Illinois,2025,9,Q3,2773141.0,Updated,Y,,2773141.0,Valid
+IL,Illinois,2025,10,Q4,2743539.0,Updated,Y,,2743539.0,Valid
+IL,Illinois,2025,11,Q4,2719408.0,Updated,Y,,2719408.0,Valid
+IL,Illinois,2025,12,Q4,2700951.0,Updated,Y,,2700951.0,Valid
+IN,Indiana,2023,1,Q1,1889722.0,Updated,Y,,1889722.0,Valid
+IN,Indiana,2023,2,Q1,1899807.0,Updated,Y,,1899807.0,Valid
+IN,Indiana,2023,3,Q1,1911455.0,Updated,Y,,1911455.0,Valid
+IN,Indiana,2023,4,Q2,1922745.0,Updated,Y,,1922745.0,Valid
+IN,Indiana,2023,5,Q2,1919881.0,Updated,Y,,1919881.0,Valid
+IN,Indiana,2023,6,Q2,1877444.0,Updated,Y,,1877444.0,Valid
+IN,Indiana,2023,7,Q3,1844121.0,Updated,Y,,1844121.0,Valid
+IN,Indiana,2023,8,Q3,1815252.0,Updated,Y,,1815252.0,Valid
+IN,Indiana,2023,9,Q3,1788261.0,Updated,Y,,1788261.0,Valid
+IN,Indiana,2023,10,Q4,1768949.0,Updated,Y,,1768949.0,Valid
+IN,Indiana,2023,11,Q4,1743799.0,Updated,Y,,1743799.0,Valid
+IN,Indiana,2023,12,Q4,1722587.0,Updated,Y,,1722587.0,Valid
+IN,Indiana,2024,1,Q1,1710356.0,Updated,Y,,1710356.0,Valid
+IN,Indiana,2024,2,Q1,1695952.0,Updated,Y,,1695952.0,Valid
+IN,Indiana,2024,3,Q1,1693064.0,Updated,Y,,1693064.0,Valid
+IN,Indiana,2024,4,Q2,1676590.0,Updated,Y,,1676590.0,Valid
+IN,Indiana,2024,5,Q2,1663712.0,Updated,Y,,1663712.0,Valid
+IN,Indiana,2024,6,Q2,1672142.0,Updated,Y,,1672142.0,Valid
+IN,Indiana,2024,7,Q3,1650334.0,Updated,Y,,1650334.0,Valid
+IN,Indiana,2024,8,Q3,1649176.0,Updated,Y,,1649176.0,Valid
+IN,Indiana,2024,9,Q3,1650722.0,Updated,Y,,1650722.0,Valid
+IN,Indiana,2024,10,Q4,1644667.0,Updated,Y,,1644667.0,Valid
+IN,Indiana,2024,11,Q4,1640114.0,Updated,Y,,1640114.0,Valid
+IN,Indiana,2024,12,Q4,1642176.0,Updated,Y,,1642176.0,Valid
+IN,Indiana,2025,1,Q1,1637502.0,Updated,Y,,1637502.0,Valid
+IN,Indiana,2025,2,Q1,1634823.0,Updated,Y,,1634823.0,Valid
+IN,Indiana,2025,3,Q1,1633331.0,Updated,Y,,1633331.0,Valid
+IN,Indiana,2025,4,Q2,1608177.0,Updated,Y,,1608177.0,Valid
+IN,Indiana,2025,5,Q2,1580144.0,Updated,Y,,1580144.0,Valid
+IN,Indiana,2025,6,Q2,1546043.0,Updated,Y,,1546043.0,Valid
+IN,Indiana,2025,7,Q3,1523457.0,Updated,Y,,1523457.0,Valid
+IN,Indiana,2025,8,Q3,1494002.0,Updated,Y,,1494002.0,Valid
+IN,Indiana,2025,9,Q3,1472252.0,Updated,Y,,1472252.0,Valid
+IN,Indiana,2025,10,Q4,1460721.0,Updated,Y,,1460721.0,Valid
+IN,Indiana,2025,11,Q4,1431868.0,Updated,Y,,1431868.0,Valid
+IN,Indiana,2025,12,Q4,1412073.0,Updated,Y,,1412073.0,Valid
+KS,Kansas,2023,1,Q1,434716.0,Updated,Y,,434716.0,Valid
+KS,Kansas,2023,2,Q1,441226.0,Updated,Y,,441226.0,Valid
+KS,Kansas,2023,3,Q1,442442.0,Updated,Y,,442442.0,Valid
+KS,Kansas,2023,4,Q2,443940.0,Updated,Y,,443940.0,Valid
+KS,Kansas,2023,5,Q2,421124.0,Updated,Y,,421124.0,Valid
+KS,Kansas,2023,6,Q2,420467.0,Updated,Y,,420467.0,Valid
+KS,Kansas,2023,7,Q3,408697.0,Updated,Y,,408697.0,Valid
+KS,Kansas,2023,8,Q3,407230.0,Updated,Y,,407230.0,Valid
+KS,Kansas,2023,9,Q3,425754.0,Updated,Y,,425754.0,Valid
+KS,Kansas,2023,10,Q4,403941.0,Updated,Y,,403941.0,Valid
+KS,Kansas,2023,11,Q4,392054.0,Updated,Y,,392054.0,Valid
+KS,Kansas,2023,12,Q4,378188.0,Updated,Y,,378188.0,Valid
+KS,Kansas,2024,1,Q1,374875.0,Updated,Y,,374875.0,Valid
+KS,Kansas,2024,2,Q1,373382.0,Updated,Y,,373382.0,Valid
+KS,Kansas,2024,3,Q1,369715.0,Updated,Y,,369715.0,Valid
+KS,Kansas,2024,4,Q2,367434.0,Updated,Y,,367434.0,Valid
+KS,Kansas,2024,5,Q2,359780.0,Updated,Y,,359780.0,Valid
+KS,Kansas,2024,6,Q2,335509.0,Updated,Y,,335509.0,Valid
+KS,Kansas,2024,7,Q3,343922.0,Updated,Y,,343922.0,Valid
+KS,Kansas,2024,8,Q3,343046.0,Updated,Y,,343046.0,Valid
+KS,Kansas,2024,9,Q3,341137.0,Updated,Y,,341137.0,Valid
+KS,Kansas,2024,10,Q4,342021.0,Updated,Y,,342021.0,Valid
+KS,Kansas,2024,11,Q4,335093.0,Updated,Y,,335093.0,Valid
+KS,Kansas,2024,12,Q4,335902.0,Updated,Y,,335902.0,Valid
+KS,Kansas,2025,1,Q1,344329.0,Updated,Y,,344329.0,Valid
+KS,Kansas,2025,2,Q1,344365.0,Updated,Y,,344365.0,Valid
+KS,Kansas,2025,3,Q1,343671.0,Updated,Y,,343671.0,Valid
+KS,Kansas,2025,4,Q2,343628.0,Updated,Y,,343628.0,Valid
+KS,Kansas,2025,5,Q2,339887.0,Updated,Y,,339887.0,Valid
+KS,Kansas,2025,6,Q2,339002.0,Updated,Y,,339002.0,Valid
+KS,Kansas,2025,7,Q3,336575.0,Updated,Y,,336575.0,Valid
+KS,Kansas,2025,8,Q3,327782.0,Updated,Y,,327782.0,Valid
+KS,Kansas,2025,9,Q3,334795.0,Updated,Y,,334795.0,Valid
+KS,Kansas,2025,10,Q4,335844.0,Updated,Y,,335844.0,Valid
+KS,Kansas,2025,11,Q4,335135.0,Updated,Y,,335135.0,Valid
+KS,Kansas,2025,12,Q4,333442.0,Updated,Y,,333442.0,Valid
+KY,Kentucky,2023,1,Q1,1487786.0,Updated,Y,,1487786.0,Valid
+KY,Kentucky,2023,2,Q1,1492948.0,Updated,Y,,1492948.0,Valid
+KY,Kentucky,2023,3,Q1,1496500.0,Updated,Y,,1496500.0,Valid
+KY,Kentucky,2023,4,Q2,1517350.0,Updated,Y,,1517350.0,Valid
+KY,Kentucky,2023,5,Q2,1517225.0,Updated,Y,,1517225.0,Valid
+KY,Kentucky,2023,6,Q2,1493057.0,Updated,Y,,1493057.0,Valid
+KY,Kentucky,2023,7,Q3,1453921.0,Updated,Y,,1453921.0,Valid
+KY,Kentucky,2023,8,Q3,1438721.0,Updated,Y,,1438721.0,Valid
+KY,Kentucky,2023,9,Q3,1425673.0,Updated,Y,,1425673.0,Valid
+KY,Kentucky,2023,10,Q4,1417710.0,Updated,Y,,1417710.0,Valid
+KY,Kentucky,2023,11,Q4,1392099.0,Updated,Y,,1392099.0,Valid
+KY,Kentucky,2023,12,Q4,1372098.0,Updated,Y,,1372098.0,Valid
+KY,Kentucky,2024,1,Q1,1369341.0,Updated,Y,,1369341.0,Valid
+KY,Kentucky,2024,2,Q1,1364464.0,Updated,Y,,1364464.0,Valid
+KY,Kentucky,2024,3,Q1,1381453.0,Updated,Y,,1381453.0,Valid
+KY,Kentucky,2024,4,Q2,1364183.0,Updated,Y,,1364183.0,Valid
+KY,Kentucky,2024,5,Q2,1338316.0,Updated,Y,,1338316.0,Valid
+KY,Kentucky,2024,6,Q2,1293666.0,Updated,Y,,1293666.0,Valid
+KY,Kentucky,2024,7,Q3,1270885.0,Updated,Y,,1270885.0,Valid
+KY,Kentucky,2024,8,Q3,1267994.0,Updated,Y,,1267994.0,Valid
+KY,Kentucky,2024,9,Q3,1262404.0,Updated,Y,,1262404.0,Valid
+KY,Kentucky,2024,10,Q4,1259543.0,Updated,Y,,1259543.0,Valid
+KY,Kentucky,2024,11,Q4,1256538.0,Updated,Y,,1256538.0,Valid
+KY,Kentucky,2024,12,Q4,1252745.0,Updated,Y,,1252745.0,Valid
+KY,Kentucky,2025,1,Q1,1249299.0,Updated,Y,,1249299.0,Valid
+KY,Kentucky,2025,2,Q1,1247786.0,Updated,Y,,1247786.0,Valid
+KY,Kentucky,2025,3,Q1,1243884.0,Updated,Y,,1243884.0,Valid
+KY,Kentucky,2025,4,Q2,1249062.0,Updated,Y,,1249062.0,Valid
+KY,Kentucky,2025,5,Q2,1244849.0,Updated,Y,,1244849.0,Valid
+KY,Kentucky,2025,6,Q2,1237894.0,Updated,Y,,1237894.0,Valid
+KY,Kentucky,2025,7,Q3,1236124.0,Updated,Y,,1236124.0,Valid
+KY,Kentucky,2025,8,Q3,1230861.0,Updated,Y,,1230861.0,Valid
+KY,Kentucky,2025,9,Q3,1227929.0,Updated,Y,,1227929.0,Valid
+KY,Kentucky,2025,10,Q4,1217122.0,Updated,Y,,1217122.0,Valid
+KY,Kentucky,2025,11,Q4,1200890.0,Updated,Y,,1200890.0,Valid
+KY,Kentucky,2025,12,Q4,1194495.0,Updated,Y,,1194495.0,Valid
+LA,Louisiana,2023,1,Q1,1721098.0,Updated,Y,,1721098.0,Valid
+LA,Louisiana,2023,2,Q1,1723344.0,Updated,Y,,1723344.0,Valid
+LA,Louisiana,2023,3,Q1,1727474.0,Updated,Y,,1727474.0,Valid
+LA,Louisiana,2023,4,Q2,1731535.0,Updated,Y,,1731535.0,Valid
+LA,Louisiana,2023,5,Q2,1736994.0,Updated,Y,,1736994.0,Valid
+LA,Louisiana,2023,6,Q2,1734758.0,Updated,Y,,1734758.0,Valid
+LA,Louisiana,2023,7,Q3,1709068.0,Updated,Y,,1709068.0,Valid
+LA,Louisiana,2023,8,Q3,1681735.0,Updated,Y,,1681735.0,Valid
+LA,Louisiana,2023,9,Q3,1651013.0,Updated,Y,,1651013.0,Valid
+LA,Louisiana,2023,10,Q4,1621441.0,Updated,Y,,1621441.0,Valid
+LA,Louisiana,2023,11,Q4,1603001.0,Updated,Y,,1603001.0,Valid
+LA,Louisiana,2023,12,Q4,1579955.0,Updated,Y,,1579955.0,Valid
+LA,Louisiana,2024,1,Q1,1556121.0,Updated,Y,,1556121.0,Valid
+LA,Louisiana,2024,2,Q1,1531636.0,Updated,Y,,1531636.0,Valid
+LA,Louisiana,2024,3,Q1,1508454.0,Updated,Y,,1508454.0,Valid
+LA,Louisiana,2024,4,Q2,1479168.0,Updated,Y,,1479168.0,Valid
+LA,Louisiana,2024,5,Q2,1444834.0,Updated,Y,,1444834.0,Valid
+LA,Louisiana,2024,6,Q2,1411760.0,Updated,Y,,1411760.0,Valid
+LA,Louisiana,2024,7,Q3,1387094.0,Updated,Y,,1387094.0,Valid
+LA,Louisiana,2024,8,Q3,1386575.0,Updated,Y,,1386575.0,Valid
+LA,Louisiana,2024,9,Q3,1386943.0,Updated,Y,,1386943.0,Valid
+LA,Louisiana,2024,10,Q4,1371651.0,Updated,Y,,1371651.0,Valid
+LA,Louisiana,2024,11,Q4,1381860.0,Updated,Y,,1381860.0,Valid
+LA,Louisiana,2024,12,Q4,1385970.0,Updated,Y,,1385970.0,Valid
+LA,Louisiana,2025,1,Q1,1379725.0,Updated,Y,,1379725.0,Valid
+LA,Louisiana,2025,2,Q1,1378667.0,Updated,Y,,1378667.0,Valid
+LA,Louisiana,2025,3,Q1,1372332.0,Updated,Y,,1372332.0,Valid
+LA,Louisiana,2025,4,Q2,1359775.0,Updated,Y,,1359775.0,Valid
+LA,Louisiana,2025,5,Q2,1349845.0,Updated,Y,,1349845.0,Valid
+LA,Louisiana,2025,6,Q2,1337888.0,Updated,Y,,1337888.0,Valid
+LA,Louisiana,2025,7,Q3,1320698.0,Updated,Y,,1320698.0,Valid
+LA,Louisiana,2025,8,Q3,1313190.0,Updated,Y,,1313190.0,Valid
+LA,Louisiana,2025,9,Q3,1310796.0,Updated,Y,,1310796.0,Valid
+LA,Louisiana,2025,10,Q4,1288804.0,Updated,Y,,1288804.0,Valid
+LA,Louisiana,2025,11,Q4,1274536.0,Updated,Y,,1274536.0,Valid
+LA,Louisiana,2025,12,Q4,1265315.0,Updated,Y,,1265315.0,Valid
+MA,Massachusetts,2023,1,Q1,1782290.0,Updated,Y,,1782290.0,Valid
+MA,Massachusetts,2023,2,Q1,1801889.0,Updated,Y,,1801889.0,Valid
+MA,Massachusetts,2023,3,Q1,1812393.0,Updated,Y,,1812393.0,Valid
+MA,Massachusetts,2023,4,Q2,1820269.0,Updated,Y,,1820269.0,Valid
+MA,Massachusetts,2023,5,Q2,1824491.0,Updated,Y,,1824491.0,Valid
+MA,Massachusetts,2023,6,Q2,1817447.0,Updated,Y,,1817447.0,Valid
+MA,Massachusetts,2023,7,Q3,1807675.0,Updated,Y,,1807675.0,Valid
+MA,Massachusetts,2023,8,Q3,1745647.0,Updated,Y,,1745647.0,Valid
+MA,Massachusetts,2023,9,Q3,1743931.0,Updated,Y,,1743931.0,Valid
+MA,Massachusetts,2023,10,Q4,1714843.0,Updated,Y,,1714843.0,Valid
+MA,Massachusetts,2023,11,Q4,1663268.0,Updated,Y,,1663268.0,Valid
+MA,Massachusetts,2023,12,Q4,1631110.0,Updated,Y,,1631110.0,Valid
+MA,Massachusetts,2024,1,Q1,1600604.0,Updated,Y,,1600604.0,Valid
+MA,Massachusetts,2024,2,Q1,1551590.0,Updated,Y,,1551590.0,Valid
+MA,Massachusetts,2024,3,Q1,1525104.0,Updated,Y,,1525104.0,Valid
+MA,Massachusetts,2024,4,Q2,1520510.0,Updated,Y,,1520510.0,Valid
+MA,Massachusetts,2024,5,Q2,1510530.0,Updated,Y,,1510530.0,Valid
+MA,Massachusetts,2024,6,Q2,1489376.0,Updated,Y,,1489376.0,Valid
+MA,Massachusetts,2024,7,Q3,1499826.0,Updated,Y,,1499826.0,Valid
+MA,Massachusetts,2024,8,Q3,1486427.0,Updated,Y,,1486427.0,Valid
+MA,Massachusetts,2024,9,Q3,1479058.0,Updated,Y,,1479058.0,Valid
+MA,Massachusetts,2024,10,Q4,1475014.0,Updated,Y,,1475014.0,Valid
+MA,Massachusetts,2024,11,Q4,1467749.0,Updated,Y,,1467749.0,Valid
+MA,Massachusetts,2024,12,Q4,1469251.0,Updated,Y,,1469251.0,Valid
+MA,Massachusetts,2025,1,Q1,1458215.0,Updated,Y,,1458215.0,Valid
+MA,Massachusetts,2025,2,Q1,1449743.0,Updated,Y,,1449743.0,Valid
+MA,Massachusetts,2025,3,Q1,1447002.0,Updated,Y,,1447002.0,Valid
+MA,Massachusetts,2025,4,Q2,1437219.0,Updated,Y,,1437219.0,Valid
+MA,Massachusetts,2025,5,Q2,1428803.0,Updated,Y,,1428803.0,Valid
+MA,Massachusetts,2025,6,Q2,1423645.0,Updated,Y,,1423645.0,Valid
+MA,Massachusetts,2025,7,Q3,1420646.0,Updated,Y,,1420646.0,Valid
+MA,Massachusetts,2025,8,Q3,1413708.0,Updated,Y,,1413708.0,Valid
+MA,Massachusetts,2025,9,Q3,1411397.0,Updated,Y,,1411397.0,Valid
+MA,Massachusetts,2025,10,Q4,1409698.0,Updated,Y,,1409698.0,Valid
+MA,Massachusetts,2025,11,Q4,1405793.0,Updated,Y,,1405793.0,Valid
+MA,Massachusetts,2025,12,Q4,1396994.0,Updated,Y,,1396994.0,Valid
+MD,Maryland,2023,1,Q1,1529076.0,Updated,Y,,1529076.0,Valid
+MD,Maryland,2023,2,Q1,1534299.0,Updated,Y,,1534299.0,Valid
+MD,Maryland,2023,3,Q1,1541682.0,Updated,Y,,1541682.0,Valid
+MD,Maryland,2023,4,Q2,1547213.0,Updated,Y,,1547213.0,Valid
+MD,Maryland,2023,5,Q2,1553328.0,Updated,Y,,1553328.0,Valid
+MD,Maryland,2023,6,Q2,1545094.0,Updated,Y,,1545094.0,Valid
+MD,Maryland,2023,7,Q3,1534219.0,Updated,Y,,1534219.0,Valid
+MD,Maryland,2023,8,Q3,1517416.0,Updated,Y,,1517416.0,Valid
+MD,Maryland,2023,9,Q3,1511384.0,Updated,Y,,1511384.0,Valid
+MD,Maryland,2023,10,Q4,1511687.0,Updated,Y,,1511687.0,Valid
+MD,Maryland,2023,11,Q4,1520083.0,Updated,Y,,1520083.0,Valid
+MD,Maryland,2023,12,Q4,1492813.0,Updated,Y,,1492813.0,Valid
+MD,Maryland,2024,1,Q1,1463108.0,Updated,Y,,1463108.0,Valid
+MD,Maryland,2024,2,Q1,1449595.0,Updated,Y,,1449595.0,Valid
+MD,Maryland,2024,3,Q1,1446533.0,Updated,Y,,1446533.0,Valid
+MD,Maryland,2024,4,Q2,1440297.0,Updated,Y,,1440297.0,Valid
+MD,Maryland,2024,5,Q2,1430086.0,Updated,Y,,1430086.0,Valid
+MD,Maryland,2024,6,Q2,1412262.0,Updated,Y,,1412262.0,Valid
+MD,Maryland,2024,7,Q3,1386286.0,Updated,Y,,1386286.0,Valid
+MD,Maryland,2024,8,Q3,1367750.0,Updated,Y,,1367750.0,Valid
+MD,Maryland,2024,9,Q3,1353587.0,Updated,Y,,1353587.0,Valid
+MD,Maryland,2024,10,Q4,1333688.0,Updated,Y,,1333688.0,Valid
+MD,Maryland,2024,11,Q4,1320230.0,Updated,Y,,1320230.0,Valid
+MD,Maryland,2024,12,Q4,1291976.0,Updated,Y,,1291976.0,Valid
+MD,Maryland,2025,1,Q1,1277393.0,Updated,Y,,1277393.0,Valid
+MD,Maryland,2025,2,Q1,1258976.0,Updated,Y,,1258976.0,Valid
+MD,Maryland,2025,3,Q1,1248720.0,Updated,Y,,1248720.0,Valid
+MD,Maryland,2025,4,Q2,1238876.0,Updated,Y,,1238876.0,Valid
+MD,Maryland,2025,5,Q2,1228521.0,Updated,Y,,1228521.0,Valid
+MD,Maryland,2025,6,Q2,1228932.0,Updated,Y,,1228932.0,Valid
+MD,Maryland,2025,7,Q3,1221209.0,Updated,Y,,1221209.0,Valid
+MD,Maryland,2025,8,Q3,1219178.0,Updated,Y,,1219178.0,Valid
+MD,Maryland,2025,9,Q3,1218641.0,Updated,Y,,1218641.0,Valid
+MD,Maryland,2025,10,Q4,1212370.0,Updated,Y,,1212370.0,Valid
+MD,Maryland,2025,11,Q4,1209670.0,Updated,Y,,1209670.0,Valid
+MD,Maryland,2025,12,Q4,1208676.0,Updated,Y,,1208676.0,Valid
+ME,Maine,2023,1,Q1,356742.0,Updated,Y,,356742.0,Valid
+ME,Maine,2023,2,Q1,358379.0,Updated,Y,,358379.0,Valid
+ME,Maine,2023,3,Q1,358879.0,Updated,Y,,358879.0,Valid
+ME,Maine,2023,4,Q2,362297.0,Updated,Y,,362297.0,Valid
+ME,Maine,2023,5,Q2,364010.0,Updated,Y,,364010.0,Valid
+ME,Maine,2023,6,Q2,363875.0,Updated,Y,,363875.0,Valid
+ME,Maine,2023,7,Q3,362067.0,Updated,Y,,362067.0,Valid
+ME,Maine,2023,8,Q3,360229.0,Updated,Y,,360229.0,Valid
+ME,Maine,2023,9,Q3,354090.0,Updated,Y,,354090.0,Valid
+ME,Maine,2023,10,Q4,355173.0,Updated,Y,,355173.0,Valid
+ME,Maine,2023,11,Q4,357086.0,Updated,Y,,357086.0,Valid
+ME,Maine,2023,12,Q4,358976.0,Updated,Y,,358976.0,Valid
+ME,Maine,2024,1,Q1,353710.0,Updated,Y,,353710.0,Valid
+ME,Maine,2024,2,Q1,352405.0,Updated,Y,,352405.0,Valid
+ME,Maine,2024,3,Q1,349388.0,Updated,Y,,349388.0,Valid
+ME,Maine,2024,4,Q2,346276.0,Updated,Y,,346276.0,Valid
+ME,Maine,2024,5,Q2,344554.0,Updated,Y,,344554.0,Valid
+ME,Maine,2024,6,Q2,343644.0,Updated,Y,,343644.0,Valid
+ME,Maine,2024,7,Q3,344585.0,Updated,Y,,344585.0,Valid
+ME,Maine,2024,8,Q3,343758.0,Updated,Y,,343758.0,Valid
+ME,Maine,2024,9,Q3,341741.0,Updated,Y,,341741.0,Valid
+ME,Maine,2024,10,Q4,327971.0,Updated,Y,,327971.0,Valid
+ME,Maine,2024,11,Q4,327693.0,Updated,Y,,327693.0,Valid
+ME,Maine,2024,12,Q4,317702.0,Updated,Y,,317702.0,Valid
+ME,Maine,2025,1,Q1,317587.0,Updated,Y,,317587.0,Valid
+ME,Maine,2025,2,Q1,318229.0,Updated,Y,,318229.0,Valid
+ME,Maine,2025,3,Q1,318636.0,Updated,Y,,318636.0,Valid
+ME,Maine,2025,4,Q2,318177.0,Updated,Y,,318177.0,Valid
+ME,Maine,2025,5,Q2,317135.0,Updated,Y,,317135.0,Valid
+ME,Maine,2025,6,Q2,315919.0,Updated,Y,,315919.0,Valid
+ME,Maine,2025,7,Q3,315529.0,Updated,Y,,315529.0,Valid
+ME,Maine,2025,8,Q3,315678.0,Updated,Y,,315678.0,Valid
+ME,Maine,2025,9,Q3,315226.0,Updated,Y,,315226.0,Valid
+ME,Maine,2025,10,Q4,313956.0,Updated,Y,,313956.0,Valid
+ME,Maine,2025,11,Q4,314237.0,Updated,Y,,314237.0,Valid
+ME,Maine,2025,12,Q4,312572.0,Updated,Y,,312572.0,Valid
+MI,Michigan,2023,1,Q1,2924598.0,Updated,Y,,2924598.0,Valid
+MI,Michigan,2023,2,Q1,2930802.0,Updated,Y,,2930802.0,Valid
+MI,Michigan,2023,3,Q1,2939330.0,Updated,Y,,2939330.0,Valid
+MI,Michigan,2023,4,Q2,2947667.0,Updated,Y,,2947667.0,Valid
+MI,Michigan,2023,5,Q2,2960370.0,Updated,Y,,2960370.0,Valid
+MI,Michigan,2023,6,Q2,2969566.0,Updated,Y,,2969566.0,Valid
+MI,Michigan,2023,7,Q3,2977514.0,Updated,Y,,2977514.0,Valid
+MI,Michigan,2023,8,Q3,2917610.0,Updated,Y,,2917610.0,Valid
+MI,Michigan,2023,9,Q3,2847366.0,Updated,Y,,2847366.0,Valid
+MI,Michigan,2023,10,Q4,2765108.0,Updated,Y,,2765108.0,Valid
+MI,Michigan,2023,11,Q4,2680893.0,Updated,Y,,2680893.0,Valid
+MI,Michigan,2023,12,Q4,2623327.0,Updated,Y,,2623327.0,Valid
+MI,Michigan,2024,1,Q1,2568790.0,Updated,Y,,2568790.0,Valid
+MI,Michigan,2024,2,Q1,2511218.0,Updated,Y,,2511218.0,Valid
+MI,Michigan,2024,3,Q1,2460791.0,Updated,Y,,2460791.0,Valid
+MI,Michigan,2024,4,Q2,2397123.0,Updated,Y,,2397123.0,Valid
+MI,Michigan,2024,5,Q2,2318292.0,Updated,Y,,2318292.0,Valid
+MI,Michigan,2024,6,Q2,2252419.0,Updated,Y,,2252419.0,Valid
+MI,Michigan,2024,7,Q3,2213997.0,Updated,Y,,2213997.0,Valid
+MI,Michigan,2024,8,Q3,2223535.0,Updated,Y,,2223535.0,Valid
+MI,Michigan,2024,9,Q3,2222773.0,Updated,Y,,2222773.0,Valid
+MI,Michigan,2024,10,Q4,2217219.0,Updated,Y,,2217219.0,Valid
+MI,Michigan,2024,11,Q4,2212397.0,Updated,Y,,2212397.0,Valid
+MI,Michigan,2024,12,Q4,2222494.0,Updated,Y,,2222494.0,Valid
+MI,Michigan,2025,1,Q1,2229690.0,Updated,Y,,2229690.0,Valid
+MI,Michigan,2025,2,Q1,2226546.0,Updated,Y,,2226546.0,Valid
+MI,Michigan,2025,3,Q1,2220841.0,Updated,Y,,2220841.0,Valid
+MI,Michigan,2025,4,Q2,2208236.0,Updated,Y,,2208236.0,Valid
+MI,Michigan,2025,5,Q2,2194757.0,Updated,Y,,2194757.0,Valid
+MI,Michigan,2025,6,Q2,2184986.0,Updated,Y,,2184986.0,Valid
+MI,Michigan,2025,7,Q3,2178393.0,Updated,Y,,2178393.0,Valid
+MI,Michigan,2025,8,Q3,2178293.0,Updated,Y,,2178293.0,Valid
+MI,Michigan,2025,9,Q3,2174909.0,Updated,Y,,2174909.0,Valid
+MI,Michigan,2025,10,Q4,2141597.0,Updated,Y,,2141597.0,Valid
+MI,Michigan,2025,11,Q4,2131207.0,Updated,Y,,2131207.0,Valid
+MI,Michigan,2025,12,Q4,2132117.0,Updated,Y,,2132117.0,Valid
+MN,Minnesota,2023,1,Q1,1385954.0,Updated,Y,,1385954.0,Valid
+MN,Minnesota,2023,2,Q1,1391938.0,Updated,Y,,1391938.0,Valid
+MN,Minnesota,2023,3,Q1,1398501.0,Updated,Y,,1398501.0,Valid
+MN,Minnesota,2023,4,Q2,1403919.0,Updated,Y,,1403919.0,Valid
+MN,Minnesota,2023,5,Q2,1409823.0,Updated,Y,,1409823.0,Valid
+MN,Minnesota,2023,6,Q2,1415709.0,Updated,Y,,1415709.0,Valid
+MN,Minnesota,2023,7,Q3,1404793.0,Updated,Y,,1404793.0,Valid
+MN,Minnesota,2023,8,Q3,1384284.0,Updated,Y,,1384284.0,Valid
+MN,Minnesota,2023,9,Q3,1357871.0,Updated,Y,,1357871.0,Valid
+MN,Minnesota,2023,10,Q4,1346874.0,Updated,Y,,1346874.0,Valid
+MN,Minnesota,2023,11,Q4,1349961.0,Updated,Y,,1349961.0,Valid
+MN,Minnesota,2023,12,Q4,1353834.0,Updated,Y,,1353834.0,Valid
+MN,Minnesota,2024,1,Q1,1324796.0,Updated,Y,,1324796.0,Valid
+MN,Minnesota,2024,2,Q1,1255277.0,Updated,Y,,1255277.0,Valid
+MN,Minnesota,2024,3,Q1,1209905.0,Updated,Y,,1209905.0,Valid
+MN,Minnesota,2024,4,Q2,1197017.0,Updated,Y,,1197017.0,Valid
+MN,Minnesota,2024,5,Q2,1185850.0,Updated,Y,,1185850.0,Valid
+MN,Minnesota,2024,6,Q2,1171509.0,Updated,Y,,1171509.0,Valid
+MN,Minnesota,2024,7,Q3,1180899.0,Updated,Y,,1180899.0,Valid
+MN,Minnesota,2024,8,Q3,1181085.0,Updated,Y,,1181085.0,Valid
+MN,Minnesota,2024,9,Q3,1181935.0,Updated,Y,,1181935.0,Valid
+MN,Minnesota,2024,10,Q4,1174458.0,Updated,Y,,1174458.0,Valid
+MN,Minnesota,2024,11,Q4,1168119.0,Updated,Y,,1168119.0,Valid
+MN,Minnesota,2024,12,Q4,1164706.0,Updated,Y,,1164706.0,Valid
+MN,Minnesota,2025,1,Q1,1164178.0,Updated,Y,,1164178.0,Valid
+MN,Minnesota,2025,2,Q1,1163560.0,Updated,Y,,1163560.0,Valid
+MN,Minnesota,2025,3,Q1,1160699.0,Updated,Y,,1160699.0,Valid
+MN,Minnesota,2025,4,Q2,1158273.0,Updated,Y,,1158273.0,Valid
+MN,Minnesota,2025,5,Q2,1156765.0,Updated,Y,,1156765.0,Valid
+MN,Minnesota,2025,6,Q2,1155354.0,Updated,Y,,1155354.0,Valid
+MN,Minnesota,2025,7,Q3,1163530.0,Updated,Y,,1163530.0,Valid
+MN,Minnesota,2025,8,Q3,1165002.0,Updated,Y,,1165002.0,Valid
+MN,Minnesota,2025,9,Q3,1167709.0,Updated,Y,,1167709.0,Valid
+MN,Minnesota,2025,10,Q4,1164216.0,Updated,Y,,1164216.0,Valid
+MN,Minnesota,2025,11,Q4,1158706.0,Updated,Y,,1158706.0,Valid
+MN,Minnesota,2025,12,Q4,1154038.0,Updated,Y,,1154038.0,Valid
+MO,Missouri,2023,1,Q1,1444966.0,Updated,Y,,1444966.0,Valid
+MO,Missouri,2023,2,Q1,1453052.0,Updated,Y,,1453052.0,Valid
+MO,Missouri,2023,3,Q1,1464197.0,Updated,Y,,1464197.0,Valid
+MO,Missouri,2023,4,Q2,1473552.0,Updated,Y,,1473552.0,Valid
+MO,Missouri,2023,5,Q2,1477415.0,Updated,Y,,1477415.0,Valid
+MO,Missouri,2023,6,Q2,1475538.0,Updated,Y,,1475538.0,Valid
+MO,Missouri,2023,7,Q3,1455492.0,Updated,Y,,1455492.0,Valid
+MO,Missouri,2023,8,Q3,1439025.0,Updated,Y,,1439025.0,Valid
+MO,Missouri,2023,9,Q3,1411391.0,Updated,Y,,1411391.0,Valid
+MO,Missouri,2023,10,Q4,1388845.0,Updated,Y,,1388845.0,Valid
+MO,Missouri,2023,11,Q4,1364586.0,Updated,Y,,1364586.0,Valid
+MO,Missouri,2023,12,Q4,1341442.0,Updated,Y,,1341442.0,Valid
+MO,Missouri,2024,1,Q1,1310346.0,Updated,Y,,1310346.0,Valid
+MO,Missouri,2024,2,Q1,1290208.0,Updated,Y,,1290208.0,Valid
+MO,Missouri,2024,3,Q1,1259649.0,Updated,Y,,1259649.0,Valid
+MO,Missouri,2024,4,Q2,1228081.0,Updated,Y,,1228081.0,Valid
+MO,Missouri,2024,5,Q2,1200973.0,Updated,Y,,1200973.0,Valid
+MO,Missouri,2024,6,Q2,1153072.0,Updated,Y,,1153072.0,Valid
+MO,Missouri,2024,7,Q3,1158700.0,Updated,Y,,1158700.0,Valid
+MO,Missouri,2024,8,Q3,1156663.0,Updated,Y,,1156663.0,Valid
+MO,Missouri,2024,9,Q3,1152146.0,Updated,Y,,1152146.0,Valid
+MO,Missouri,2024,10,Q4,1150310.0,Updated,Y,,1150310.0,Valid
+MO,Missouri,2024,11,Q4,1144000.0,Updated,Y,,1144000.0,Valid
+MO,Missouri,2024,12,Q4,1143560.0,Updated,Y,,1143560.0,Valid
+MO,Missouri,2025,1,Q1,1145686.0,Updated,Y,,1145686.0,Valid
+MO,Missouri,2025,2,Q1,1182723.0,Updated,Y,,1182723.0,Valid
+MO,Missouri,2025,3,Q1,1133825.0,Updated,Y,,1133825.0,Valid
+MO,Missouri,2025,4,Q2,1127289.0,Updated,Y,,1127289.0,Valid
+MO,Missouri,2025,5,Q2,1120662.0,Updated,Y,,1120662.0,Valid
+MO,Missouri,2025,6,Q2,1120340.0,Updated,Y,,1120340.0,Valid
+MO,Missouri,2025,7,Q3,1127404.0,Updated,Y,,1127404.0,Valid
+MO,Missouri,2025,8,Q3,1133484.0,Updated,Y,,1133484.0,Valid
+MO,Missouri,2025,9,Q3,1133687.0,Updated,Y,,1133687.0,Valid
+MO,Missouri,2025,10,Q4,1133330.0,Updated,Y,,1133330.0,Valid
+MO,Missouri,2025,11,Q4,1133140.0,Updated,Y,,1133140.0,Valid
+MO,Missouri,2025,12,Q4,1131455.0,Updated,Y,,1131455.0,Valid
+MS,Mississippi,2023,1,Q1,698366.0,Updated,Y,,698366.0,Valid
+MS,Mississippi,2023,2,Q1,701478.0,Updated,Y,,701478.0,Valid
+MS,Mississippi,2023,3,Q1,709170.0,Updated,Y,,709170.0,Valid
+MS,Mississippi,2023,4,Q2,713300.0,Updated,Y,,713300.0,Valid
+MS,Mississippi,2023,5,Q2,716376.0,Updated,Y,,716376.0,Valid
+MS,Mississippi,2023,6,Q2,718702.0,Updated,Y,,718702.0,Valid
+MS,Mississippi,2023,7,Q3,694451.0,Updated,Y,,694451.0,Valid
+MS,Mississippi,2023,8,Q3,677325.0,Updated,Y,,677325.0,Valid
+MS,Mississippi,2023,9,Q3,659166.0,Updated,Y,,659166.0,Valid
+MS,Mississippi,2023,10,Q4,643895.0,Updated,Y,,643895.0,Valid
+MS,Mississippi,2023,11,Q4,633606.0,Updated,Y,,633606.0,Valid
+MS,Mississippi,2023,12,Q4,619981.0,Updated,Y,,619981.0,Valid
+MS,Mississippi,2024,1,Q1,616319.0,Updated,Y,,616319.0,Valid
+MS,Mississippi,2024,2,Q1,615467.0,Updated,Y,,615467.0,Valid
+MS,Mississippi,2024,3,Q1,602414.0,Updated,Y,,602414.0,Valid
+MS,Mississippi,2024,4,Q2,567913.0,Updated,Y,,567913.0,Valid
+MS,Mississippi,2024,5,Q2,549417.0,Updated,Y,,549417.0,Valid
+MS,Mississippi,2024,6,Q2,534531.0,Updated,Y,,534531.0,Valid
+MS,Mississippi,2024,7,Q3,525418.0,Updated,Y,,525418.0,Valid
+MS,Mississippi,2024,8,Q3,526036.0,Updated,Y,,526036.0,Valid
+MS,Mississippi,2024,9,Q3,525454.0,Updated,Y,,525454.0,Valid
+MS,Mississippi,2024,10,Q4,524044.0,Updated,Y,,524044.0,Valid
+MS,Mississippi,2024,11,Q4,522445.0,Updated,Y,,522445.0,Valid
+MS,Mississippi,2024,12,Q4,520938.0,Updated,Y,,520938.0,Valid
+MS,Mississippi,2025,1,Q1,521165.0,Updated,Y,,521165.0,Valid
+MS,Mississippi,2025,2,Q1,520124.0,Updated,Y,,520124.0,Valid
+MS,Mississippi,2025,3,Q1,519398.0,Updated,Y,,519398.0,Valid
+MS,Mississippi,2025,4,Q2,517051.0,Updated,Y,,517051.0,Valid
+MS,Mississippi,2025,5,Q2,515498.0,Updated,Y,,515498.0,Valid
+MS,Mississippi,2025,6,Q2,514646.0,Updated,Y,,514646.0,Valid
+MS,Mississippi,2025,7,Q3,514528.0,Updated,Y,,514528.0,Valid
+MS,Mississippi,2025,8,Q3,514133.0,Updated,Y,,514133.0,Valid
+MS,Mississippi,2025,9,Q3,512797.0,Updated,Y,,512797.0,Valid
+MS,Mississippi,2025,10,Q4,510814.0,Updated,Y,,510814.0,Valid
+MS,Mississippi,2025,11,Q4,509631.0,Updated,Y,,509631.0,Valid
+MS,Mississippi,2025,12,Q4,509186.0,Updated,Y,,509186.0,Valid
+MT,Montana,2023,1,Q1,298346.0,Updated,Y,,298346.0,Valid
+MT,Montana,2023,2,Q1,299630.0,Updated,Y,,299630.0,Valid
+MT,Montana,2023,3,Q1,300888.0,Updated,Y,,300888.0,Valid
+MT,Montana,2023,4,Q2,301785.0,Updated,Y,,301785.0,Valid
+MT,Montana,2023,5,Q2,301776.0,Updated,Y,,301776.0,Valid
+MT,Montana,2023,6,Q2,287819.0,Updated,Y,,287819.0,Valid
+MT,Montana,2023,7,Q3,271577.0,Updated,Y,,271577.0,Valid
+MT,Montana,2023,8,Q3,257612.0,Updated,Y,,257612.0,Valid
+MT,Montana,2023,9,Q3,243804.0,Updated,Y,,243804.0,Valid
+MT,Montana,2023,10,Q4,231523.0,Updated,Y,,231523.0,Valid
+MT,Montana,2023,11,Q4,226633.0,Updated,Y,,226633.0,Valid
+MT,Montana,2023,12,Q4,221077.0,Updated,Y,,221077.0,Valid
+MT,Montana,2024,1,Q1,218316.0,Updated,Y,,218316.0,Valid
+MT,Montana,2024,2,Q1,217001.0,Updated,Y,,217001.0,Valid
+MT,Montana,2024,3,Q1,214580.0,Updated,Y,,214580.0,Valid
+MT,Montana,2024,4,Q2,213089.0,Updated,Y,,213089.0,Valid
+MT,Montana,2024,5,Q2,212111.0,Updated,Y,,212111.0,Valid
+MT,Montana,2024,6,Q2,209438.0,Updated,Y,,209438.0,Valid
+MT,Montana,2024,7,Q3,205343.0,Updated,Y,,205343.0,Valid
+MT,Montana,2024,8,Q3,204066.0,Updated,Y,,204066.0,Valid
+MT,Montana,2024,9,Q3,207459.0,Updated,Y,,207459.0,Valid
+MT,Montana,2024,10,Q4,200339.0,Updated,Y,,200339.0,Valid
+MT,Montana,2024,11,Q4,199026.0,Updated,Y,,199026.0,Valid
+MT,Montana,2024,12,Q4,196958.0,Updated,Y,,196958.0,Valid
+MT,Montana,2025,1,Q1,194027.0,Updated,Y,,194027.0,Valid
+MT,Montana,2025,2,Q1,193632.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),193632.0,Valid
+MT,Montana,2025,3,Q1,194674.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),194674.0,Valid
+MT,Montana,2025,4,Q2,196817.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),196817.0,Valid
+MT,Montana,2025,5,Q2,197553.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),197553.0,Valid
+MT,Montana,2025,6,Q2,197661.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),197661.0,Valid
+MT,Montana,2025,7,Q3,196605.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),196605.0,Valid
+MT,Montana,2025,8,Q3,194504.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),194504.0,Valid
+MT,Montana,2025,9,Q3,193524.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),193524.0,Valid
+MT,Montana,2025,10,Q4,192428.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),192428.0,Valid
+MT,Montana,2025,11,Q4,192806.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),192806.0,Valid
+MT,Montana,2025,12,Q4,193114.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),193114.0,Valid
+NC,North Carolina,2023,1,Q1,2116889.0,Updated,Y,,2116889.0,Valid
+NC,North Carolina,2023,2,Q1,2127133.0,Updated,Y,,2127133.0,Valid
+NC,North Carolina,2023,3,Q1,2137561.0,Updated,Y,,2137561.0,Valid
+NC,North Carolina,2023,4,Q2,2142263.0,Updated,Y,,2142263.0,Valid
+NC,North Carolina,2023,5,Q2,2152456.0,Updated,Y,,2152456.0,Valid
+NC,North Carolina,2023,6,Q2,2101920.0,Updated,Y,,2101920.0,Valid
+NC,North Carolina,2023,7,Q3,2081414.0,Updated,Y,,2081414.0,Valid
+NC,North Carolina,2023,8,Q3,2066472.0,Updated,Y,,2066472.0,Valid
+NC,North Carolina,2023,9,Q3,2047795.0,Updated,Y,,2047795.0,Valid
+NC,North Carolina,2023,10,Q4,2032410.0,Updated,Y,,2032410.0,Valid
+NC,North Carolina,2023,11,Q4,2014562.0,Updated,Y,,2014562.0,Valid
+NC,North Carolina,2023,12,Q4,2327223.0,Updated,Y,,2327223.0,Valid
+NC,North Carolina,2024,1,Q1,2345550.0,Updated,Y,,2345550.0,Valid
+NC,North Carolina,2024,2,Q1,2357133.0,Updated,Y,,2357133.0,Valid
+NC,North Carolina,2024,3,Q1,2367915.0,Updated,Y,,2367915.0,Valid
+NC,North Carolina,2024,4,Q2,2385695.0,Updated,Y,,2385695.0,Valid
+NC,North Carolina,2024,5,Q2,2394062.0,Updated,Y,,2394062.0,Valid
+NC,North Carolina,2024,6,Q2,2394470.0,Updated,Y,,2394470.0,Valid
+NC,North Carolina,2024,7,Q3,2400807.0,Updated,Y,,2400807.0,Valid
+NC,North Carolina,2024,8,Q3,2422122.0,Updated,Y,,2422122.0,Valid
+NC,North Carolina,2024,9,Q3,2435363.0,Updated,Y,,2435363.0,Valid
+NC,North Carolina,2024,10,Q4,2446590.0,Updated,Y,,2446590.0,Valid
+NC,North Carolina,2024,11,Q4,2468712.0,Updated,Y,,2468712.0,Valid
+NC,North Carolina,2024,12,Q4,2497522.0,Updated,Y,,2497522.0,Valid
+NC,North Carolina,2025,1,Q1,2514937.0,Updated,Y,,2514937.0,Valid
+NC,North Carolina,2025,2,Q1,2515649.0,Updated,Y,,2515649.0,Valid
+NC,North Carolina,2025,3,Q1,2522468.0,Updated,Y,,2522468.0,Valid
+NC,North Carolina,2025,4,Q2,2530876.0,Updated,Y,,2530876.0,Valid
+NC,North Carolina,2025,5,Q2,2534269.0,Updated,Y,,2534269.0,Valid
+NC,North Carolina,2025,6,Q2,2536796.0,Updated,Y,,2536796.0,Valid
+NC,North Carolina,2025,7,Q3,2540321.0,Updated,Y,,2540321.0,Valid
+NC,North Carolina,2025,8,Q3,2537907.0,Updated,Y,,2537907.0,Valid
+NC,North Carolina,2025,9,Q3,2535360.0,Updated,Y,,2535360.0,Valid
+NC,North Carolina,2025,10,Q4,2529637.0,Updated,Y,,2529637.0,Valid
+NC,North Carolina,2025,11,Q4,2527040.0,Updated,Y,,2527040.0,Valid
+NC,North Carolina,2025,12,Q4,2535205.0,Updated,Y,,2535205.0,Valid
+ND,North Dakota,2023,1,Q1,128079.0,Updated,Y,,128079.0,Valid
+ND,North Dakota,2023,2,Q1,129573.0,Updated,Y,,129573.0,Valid
+ND,North Dakota,2023,3,Q1,130551.0,Updated,Y,,130551.0,Valid
+ND,North Dakota,2023,4,Q2,131684.0,Updated,Y,,131684.0,Valid
+ND,North Dakota,2023,5,Q2,132372.0,Updated,Y,,132372.0,Valid
+ND,North Dakota,2023,6,Q2,128519.0,Updated,Y,,128519.0,Valid
+ND,North Dakota,2023,7,Q3,117102.0,Updated,Y,,117102.0,Valid
+ND,North Dakota,2023,8,Q3,118875.0,Updated,Y,,118875.0,Valid
+ND,North Dakota,2023,9,Q3,118790.0,Updated,Y,,118790.0,Valid
+ND,North Dakota,2023,10,Q4,116571.0,Updated,Y,,116571.0,Valid
+ND,North Dakota,2023,11,Q4,113312.0,Updated,Y,,113312.0,Valid
+ND,North Dakota,2023,12,Q4,111643.0,Updated,Y,,111643.0,Valid
+ND,North Dakota,2024,1,Q1,109564.0,Updated,Y,,109564.0,Valid
+ND,North Dakota,2024,2,Q1,107465.0,Updated,Y,,107465.0,Valid
+ND,North Dakota,2024,3,Q1,105433.0,Updated,Y,,105433.0,Valid
+ND,North Dakota,2024,4,Q2,102322.0,Updated,Y,,102322.0,Valid
+ND,North Dakota,2024,5,Q2,100607.0,Updated,Y,,100607.0,Valid
+ND,North Dakota,2024,6,Q2,100358.0,Updated,Y,,100358.0,Valid
+ND,North Dakota,2024,7,Q3,100953.0,Updated,Y,,100953.0,Valid
+ND,North Dakota,2024,8,Q3,101443.0,Updated,Y,,101443.0,Valid
+ND,North Dakota,2024,9,Q3,101488.0,Updated,Y,,101488.0,Valid
+ND,North Dakota,2024,10,Q4,101901.0,Updated,Y,,101901.0,Valid
+ND,North Dakota,2024,11,Q4,102312.0,Updated,Y,,102312.0,Valid
+ND,North Dakota,2024,12,Q4,103397.0,Updated,Y,,103397.0,Valid
+ND,North Dakota,2025,1,Q1,104033.0,Updated,Y,,104033.0,Valid
+ND,North Dakota,2025,2,Q1,102755.0,Updated,Y,,102755.0,Valid
+ND,North Dakota,2025,3,Q1,102882.0,Updated,Y,,102882.0,Valid
+ND,North Dakota,2025,4,Q2,102310.0,Updated,Y,,102310.0,Valid
+ND,North Dakota,2025,5,Q2,102168.0,Updated,Y,,102168.0,Valid
+ND,North Dakota,2025,6,Q2,102075.0,Updated,Y,,102075.0,Valid
+ND,North Dakota,2025,7,Q3,102034.0,Updated,Y,,102034.0,Valid
+ND,North Dakota,2025,8,Q3,102041.0,Updated,Y,,102041.0,Valid
+ND,North Dakota,2025,9,Q3,102021.0,Updated,Y,,102021.0,Valid
+ND,North Dakota,2025,10,Q4,101607.0,Updated,Y,,101607.0,Valid
+ND,North Dakota,2025,11,Q4,100854.0,Updated,Y,,100854.0,Valid
+ND,North Dakota,2025,12,Q4,100706.0,Updated,Y,,100706.0,Valid
+NE,Nebraska,2023,1,Q1,350625.0,Updated,Y,,350625.0,Valid
+NE,Nebraska,2023,2,Q1,352272.0,Updated,Y,,352272.0,Valid
+NE,Nebraska,2023,3,Q1,354594.0,Updated,Y,,354594.0,Valid
+NE,Nebraska,2023,4,Q2,356238.0,Updated,Y,,356238.0,Valid
+NE,Nebraska,2023,5,Q2,357537.0,Updated,Y,,357537.0,Valid
+NE,Nebraska,2023,6,Q2,357071.0,Updated,Y,,357071.0,Valid
+NE,Nebraska,2023,7,Q3,355320.0,Updated,Y,,355320.0,Valid
+NE,Nebraska,2023,8,Q3,350632.0,Updated,Y,,350632.0,Valid
+NE,Nebraska,2023,9,Q3,345073.0,Updated,Y,,345073.0,Valid
+NE,Nebraska,2023,10,Q4,339231.0,Updated,Y,,339231.0,Valid
+NE,Nebraska,2023,11,Q4,334330.0,Updated,Y,,334330.0,Valid
+NE,Nebraska,2023,12,Q4,330857.0,Updated,Y,,330857.0,Valid
+NE,Nebraska,2024,1,Q1,326832.0,Updated,Y,,326832.0,Valid
+NE,Nebraska,2024,2,Q1,323556.0,Updated,Y,,323556.0,Valid
+NE,Nebraska,2024,3,Q1,322856.0,Updated,Y,,322856.0,Valid
+NE,Nebraska,2024,4,Q2,319673.0,Updated,Y,,319673.0,Valid
+NE,Nebraska,2024,5,Q2,315861.0,Updated,Y,,315861.0,Valid
+NE,Nebraska,2024,6,Q2,313375.0,Updated,Y,,313375.0,Valid
+NE,Nebraska,2024,7,Q3,313040.0,Updated,Y,,313040.0,Valid
+NE,Nebraska,2024,8,Q3,313753.0,Updated,Y,,313753.0,Valid
+NE,Nebraska,2024,9,Q3,310887.0,Updated,Y,,310887.0,Valid
+NE,Nebraska,2024,10,Q4,309060.0,Updated,Y,,309060.0,Valid
+NE,Nebraska,2024,11,Q4,308616.0,Updated,Y,,308616.0,Valid
+NE,Nebraska,2024,12,Q4,309152.0,Updated,Y,,309152.0,Valid
+NE,Nebraska,2025,1,Q1,309233.0,Updated,Y,,309233.0,Valid
+NE,Nebraska,2025,2,Q1,309542.0,Updated,Y,,309542.0,Valid
+NE,Nebraska,2025,3,Q1,310047.0,Updated,Y,,310047.0,Valid
+NE,Nebraska,2025,4,Q2,308538.0,Updated,Y,,308538.0,Valid
+NE,Nebraska,2025,5,Q2,306738.0,Updated,Y,,306738.0,Valid
+NE,Nebraska,2025,6,Q2,304276.0,Updated,Y,,304276.0,Valid
+NE,Nebraska,2025,7,Q3,303625.0,Updated,Y,,303625.0,Valid
+NE,Nebraska,2025,8,Q3,303085.0,Updated,Y,,303085.0,Valid
+NE,Nebraska,2025,9,Q3,301632.0,Updated,Y,,301632.0,Valid
+NE,Nebraska,2025,10,Q4,300013.0,Updated,Y,,300013.0,Valid
+NE,Nebraska,2025,11,Q4,299026.0,Updated,Y,,299026.0,Valid
+NE,Nebraska,2025,12,Q4,299325.0,Updated,Y,,299325.0,Valid
+NH,New Hampshire,2023,1,Q1,226410.0,Updated,Y,,226410.0,Valid
+NH,New Hampshire,2023,2,Q1,226574.0,Updated,Y,,226574.0,Valid
+NH,New Hampshire,2023,3,Q1,229437.0,Updated,Y,,229437.0,Valid
+NH,New Hampshire,2023,4,Q2,204645.0,Updated,Y,,204645.0,Valid
+NH,New Hampshire,2023,5,Q2,192790.0,Updated,Y,,192790.0,Valid
+NH,New Hampshire,2023,6,Q2,183007.0,Updated,Y,,183007.0,Valid
+NH,New Hampshire,2023,7,Q3,175844.0,Updated,Y,,175844.0,Valid
+NH,New Hampshire,2023,8,Q3,173411.0,Updated,Y,,173411.0,Valid
+NH,New Hampshire,2023,9,Q3,169224.0,Updated,Y,,169224.0,Valid
+NH,New Hampshire,2023,10,Q4,166639.0,Updated,Y,,166639.0,Valid
+NH,New Hampshire,2023,11,Q4,166274.0,Updated,Y,,166274.0,Valid
+NH,New Hampshire,2023,12,Q4,166949.0,Updated,Y,,166949.0,Valid
+NH,New Hampshire,2024,1,Q1,167427.0,Updated,Y,,167427.0,Valid
+NH,New Hampshire,2024,2,Q1,167509.0,Updated,Y,,167509.0,Valid
+NH,New Hampshire,2024,3,Q1,167997.0,Updated,Y,,167997.0,Valid
+NH,New Hampshire,2024,4,Q2,167987.0,Updated,Y,,167987.0,Valid
+NH,New Hampshire,2024,5,Q2,167605.0,Updated,Y,,167605.0,Valid
+NH,New Hampshire,2024,6,Q2,167649.0,Updated,Y,,167649.0,Valid
+NH,New Hampshire,2024,7,Q3,167852.0,Updated,Y,,167852.0,Valid
+NH,New Hampshire,2024,8,Q3,167603.0,Updated,Y,,167603.0,Valid
+NH,New Hampshire,2024,9,Q3,166940.0,Updated,Y,,166940.0,Valid
+NH,New Hampshire,2024,10,Q4,166932.0,Updated,Y,,166932.0,Valid
+NH,New Hampshire,2024,11,Q4,167951.0,Updated,Y,,167951.0,Valid
+NH,New Hampshire,2024,12,Q4,168870.0,Updated,Y,Includes Retroactive Enrollments,168870.0,Valid
+NH,New Hampshire,2025,1,Q1,169413.0,Updated,Y,Includes Retroactive Enrollments,169413.0,Valid
+NH,New Hampshire,2025,2,Q1,169349.0,Updated,Y,Includes Retroactive Enrollments,169349.0,Valid
+NH,New Hampshire,2025,3,Q1,168922.0,Updated,Y,Includes Retroactive Enrollments,168922.0,Valid
+NH,New Hampshire,2025,4,Q2,168488.0,Updated,Y,Includes Retroactive Enrollments,168488.0,Valid
+NH,New Hampshire,2025,5,Q2,167632.0,Updated,Y,Includes Retroactive Enrollments,167632.0,Valid
+NH,New Hampshire,2025,6,Q2,166937.0,Updated,Y,Includes Retroactive Enrollments,166937.0,Valid
+NH,New Hampshire,2025,7,Q3,166903.0,Updated,Y,Includes Retroactive Enrollments,166903.0,Valid
+NH,New Hampshire,2025,8,Q3,164820.0,Updated,Y,Includes Retroactive Enrollments,164820.0,Valid
+NH,New Hampshire,2025,9,Q3,162604.0,Updated,Y,Includes Retroactive Enrollments,162604.0,Valid
+NH,New Hampshire,2025,10,Q4,160893.0,Updated,Y,Includes Retroactive Enrollments,160893.0,Valid
+NH,New Hampshire,2025,11,Q4,159398.0,Updated,Y,Includes Retroactive Enrollments,159398.0,Valid
+NH,New Hampshire,2025,12,Q4,158237.0,Updated,Y,Includes Retroactive Enrollments,158237.0,Valid
+NJ,New Jersey,2023,1,Q1,1955692.0,Updated,Y,,1955692.0,Valid
+NJ,New Jersey,2023,2,Q1,1981801.0,Updated,Y,,1981801.0,Valid
+NJ,New Jersey,2023,3,Q1,1970497.0,Updated,Y,,1970497.0,Valid
+NJ,New Jersey,2023,4,Q2,1981656.0,Updated,Y,,1981656.0,Valid
+NJ,New Jersey,2023,5,Q2,1987920.0,Updated,Y,,1987920.0,Valid
+NJ,New Jersey,2023,6,Q2,1996107.0,Updated,Y,,1996107.0,Valid
+NJ,New Jersey,2023,7,Q3,2000724.0,Updated,Y,,2000724.0,Valid
+NJ,New Jersey,2023,8,Q3,1974352.0,Updated,Y,,1974352.0,Valid
+NJ,New Jersey,2023,9,Q3,1927640.0,Updated,Y,,1927640.0,Valid
+NJ,New Jersey,2023,10,Q4,1889839.0,Updated,Y,,1889839.0,Valid
+NJ,New Jersey,2023,11,Q4,1847295.0,Updated,Y,,1847295.0,Valid
+NJ,New Jersey,2023,12,Q4,1807082.0,Updated,Y,,1807082.0,Valid
+NJ,New Jersey,2024,1,Q1,1778415.0,Updated,Y,,1778415.0,Valid
+NJ,New Jersey,2024,2,Q1,1748215.0,Updated,Y,,1748215.0,Valid
+NJ,New Jersey,2024,3,Q1,1717076.0,Updated,Y,,1717076.0,Valid
+NJ,New Jersey,2024,4,Q2,1685053.0,Updated,Y,,1685053.0,Valid
+NJ,New Jersey,2024,5,Q2,1646768.0,Updated,Y,,1646768.0,Valid
+NJ,New Jersey,2024,6,Q2,1605581.0,Updated,Y,,1605581.0,Valid
+NJ,New Jersey,2024,7,Q3,1565180.0,Updated,Y,,1565180.0,Valid
+NJ,New Jersey,2024,8,Q3,1537064.0,Updated,Y,,1537064.0,Valid
+NJ,New Jersey,2024,9,Q3,1537308.0,Updated,Y,,1537308.0,Valid
+NJ,New Jersey,2024,10,Q4,1538437.0,Updated,Y,,1538437.0,Valid
+NJ,New Jersey,2024,11,Q4,1540209.0,Updated,Y,,1540209.0,Valid
+NJ,New Jersey,2024,12,Q4,1543150.0,Updated,Y,,1543150.0,Valid
+NJ,New Jersey,2025,1,Q1,1542980.0,Updated,Y,,1542980.0,Valid
+NJ,New Jersey,2025,2,Q1,1546343.0,Updated,Y,,1546343.0,Valid
+NJ,New Jersey,2025,3,Q1,1551755.0,Updated,Y,,1551755.0,Valid
+NJ,New Jersey,2025,4,Q2,1551352.0,Updated,Y,,1551352.0,Valid
+NJ,New Jersey,2025,5,Q2,1547512.0,Updated,Y,,1547512.0,Valid
+NJ,New Jersey,2025,6,Q2,1525454.0,Updated,Y,,1525454.0,Valid
+NJ,New Jersey,2025,7,Q3,1509832.0,Updated,Y,,1509832.0,Valid
+NJ,New Jersey,2025,8,Q3,1507519.0,Updated,Y,,1507519.0,Valid
+NJ,New Jersey,2025,9,Q3,1511726.0,Updated,Y,,1511726.0,Valid
+NJ,New Jersey,2025,10,Q4,1511559.0,Updated,Y,,1511559.0,Valid
+NJ,New Jersey,2025,11,Q4,1514284.0,Updated,Y,,1514284.0,Valid
+NJ,New Jersey,2025,12,Q4,1507882.0,Updated,Y,,1507882.0,Valid
+NM,New Mexico,2023,1,Q1,835044.0,Updated,Y,,835044.0,Valid
+NM,New Mexico,2023,2,Q1,836389.0,Updated,Y,,836389.0,Valid
+NM,New Mexico,2023,3,Q1,836594.0,Updated,Y,,836594.0,Valid
+NM,New Mexico,2023,4,Q2,838937.0,Updated,Y,,838937.0,Valid
+NM,New Mexico,2023,5,Q2,830099.0,Updated,Y,,830099.0,Valid
+NM,New Mexico,2023,6,Q2,830865.0,Updated,Y,,830865.0,Valid
+NM,New Mexico,2023,7,Q3,780434.0,Updated,Y,,780434.0,Valid
+NM,New Mexico,2023,8,Q3,760044.0,Updated,Y,,760044.0,Valid
+NM,New Mexico,2023,9,Q3,734135.0,Updated,Y,,734135.0,Valid
+NM,New Mexico,2023,10,Q4,762500.0,Updated,Y,,762500.0,Valid
+NM,New Mexico,2023,11,Q4,749085.0,Updated,Y,,749085.0,Valid
+NM,New Mexico,2023,12,Q4,741291.0,Updated,Y,,741291.0,Valid
+NM,New Mexico,2024,1,Q1,740937.0,Updated,Y,,740937.0,Valid
+NM,New Mexico,2024,2,Q1,744231.0,Updated,Y,,744231.0,Valid
+NM,New Mexico,2024,3,Q1,743112.0,Updated,Y,,743112.0,Valid
+NM,New Mexico,2024,4,Q2,744028.0,Updated,Y,,744028.0,Valid
+NM,New Mexico,2024,5,Q2,736111.0,Updated,Y,,736111.0,Valid
+NM,New Mexico,2024,6,Q2,727534.0,Updated,Y,,727534.0,Valid
+NM,New Mexico,2024,7,Q3,733128.0,Updated,Y,,733128.0,Valid
+NM,New Mexico,2024,8,Q3,732268.0,Updated,Y,,732268.0,Valid
+NM,New Mexico,2024,9,Q3,721315.0,Updated,Y,,721315.0,Valid
+NM,New Mexico,2024,10,Q4,714422.0,Updated,Y,,714422.0,Valid
+NM,New Mexico,2024,11,Q4,699086.0,Updated,Y,,699086.0,Valid
+NM,New Mexico,2024,12,Q4,686825.0,Updated,Y,,686825.0,Valid
+NM,New Mexico,2025,1,Q1,682897.0,Updated,Y,,682897.0,Valid
+NM,New Mexico,2025,2,Q1,678229.0,Updated,Y,,678229.0,Valid
+NM,New Mexico,2025,3,Q1,669441.0,Updated,Y,,669441.0,Valid
+NM,New Mexico,2025,4,Q2,668838.0,Updated,Y,,668838.0,Valid
+NM,New Mexico,2025,5,Q2,660228.0,Updated,Y,,660228.0,Valid
+NM,New Mexico,2025,6,Q2,655866.0,Updated,Y,,655866.0,Valid
+NM,New Mexico,2025,7,Q3,652578.0,Updated,Y,,652578.0,Valid
+NM,New Mexico,2025,8,Q3,648150.0,Updated,Y,,648150.0,Valid
+NM,New Mexico,2025,9,Q3,646450.0,Updated,Y,,646450.0,Valid
+NM,New Mexico,2025,10,Q4,644329.0,Updated,Y,,644329.0,Valid
+NM,New Mexico,2025,11,Q4,640061.0,Updated,Y,,640061.0,Valid
+NM,New Mexico,2025,12,Q4,638988.0,Updated,Y,,638988.0,Valid
+NV,Nevada,2023,1,Q1,823792.0,Updated,Y,,823792.0,Valid
+NV,Nevada,2023,2,Q1,834871.0,Updated,Y,,834871.0,Valid
+NV,Nevada,2023,3,Q1,840149.0,Updated,Y,,840149.0,Valid
+NV,Nevada,2023,4,Q2,845504.0,Updated,Y,,845504.0,Valid
+NV,Nevada,2023,5,Q2,850829.0,Updated,Y,,850829.0,Valid
+NV,Nevada,2023,6,Q2,821385.0,Updated,Y,,821385.0,Valid
+NV,Nevada,2023,7,Q3,788439.0,Updated,Y,,788439.0,Valid
+NV,Nevada,2023,8,Q3,764296.0,Updated,Y,,764296.0,Valid
+NV,Nevada,2023,9,Q3,832457.0,Updated,Y,,832457.0,Valid
+NV,Nevada,2023,10,Q4,831848.0,Updated,Y,,831848.0,Valid
+NV,Nevada,2023,11,Q4,812305.0,Updated,Y,,812305.0,Valid
+NV,Nevada,2023,12,Q4,804992.0,Updated,Y,,804992.0,Valid
+NV,Nevada,2024,1,Q1,803677.0,Updated,Y,,803677.0,Valid
+NV,Nevada,2024,2,Q1,803466.0,Updated,Y,,803466.0,Valid
+NV,Nevada,2024,3,Q1,798325.0,Updated,Y,,798325.0,Valid
+NV,Nevada,2024,4,Q2,755681.0,Updated,Y,,755681.0,Valid
+NV,Nevada,2024,5,Q2,743787.0,Updated,Y,,743787.0,Valid
+NV,Nevada,2024,6,Q2,735094.0,Updated,Y,,735094.0,Valid
+NV,Nevada,2024,7,Q3,714632.0,Updated,Y,,714632.0,Valid
+NV,Nevada,2024,8,Q3,709305.0,Updated,Y,,709305.0,Valid
+NV,Nevada,2024,9,Q3,705825.0,Updated,Y,,705825.0,Valid
+NV,Nevada,2024,10,Q4,710466.0,Updated,Y,,710466.0,Valid
+NV,Nevada,2024,11,Q4,710223.0,Updated,Y,,710223.0,Valid
+NV,Nevada,2024,12,Q4,713936.0,Updated,Y,,713936.0,Valid
+NV,Nevada,2025,1,Q1,717293.0,Updated,Y,,717293.0,Valid
+NV,Nevada,2025,2,Q1,719414.0,Updated,Y,,719414.0,Valid
+NV,Nevada,2025,3,Q1,719195.0,Updated,Y,,719195.0,Valid
+NV,Nevada,2025,4,Q2,718076.0,Updated,Y,,718076.0,Valid
+NV,Nevada,2025,5,Q2,714910.0,Updated,Y,,714910.0,Valid
+NV,Nevada,2025,6,Q2,704584.0,Updated,Y,,704584.0,Valid
+NV,Nevada,2025,7,Q3,699556.0,Updated,Y,,699556.0,Valid
+NV,Nevada,2025,8,Q3,693668.0,Updated,Y,,693668.0,Valid
+NV,Nevada,2025,9,Q3,689962.0,Updated,Y,,689962.0,Valid
+NV,Nevada,2025,10,Q4,694145.0,Updated,Y,,694145.0,Valid
+NV,Nevada,2025,11,Q4,679632.0,Updated,Y,,679632.0,Valid
+NV,Nevada,2025,12,Q4,679311.0,Updated,Y,,679311.0,Valid
+NY,New York,2023,1,Q1,6905552.0,Updated,Y,,6905552.0,Valid
+NY,New York,2023,2,Q1,6935401.0,Updated,Y,,6935401.0,Valid
+NY,New York,2023,3,Q1,6988923.0,Updated,Y,,6988923.0,Valid
+NY,New York,2023,4,Q2,7024976.0,Updated,Y,,7024976.0,Valid
+NY,New York,2023,5,Q2,7054259.0,Updated,Y,,7054259.0,Valid
+NY,New York,2023,6,Q2,7098089.0,Updated,Y,,7098089.0,Valid
+NY,New York,2023,7,Q3,7039076.0,Updated,Y,,7039076.0,Valid
+NY,New York,2023,8,Q3,6941131.0,Updated,Y,,6941131.0,Valid
+NY,New York,2023,9,Q3,6857526.0,Updated,Y,,6857526.0,Valid
+NY,New York,2023,10,Q4,6782491.0,Updated,Y,,6782491.0,Valid
+NY,New York,2023,11,Q4,6693191.0,Updated,Y,,6693191.0,Valid
+NY,New York,2023,12,Q4,6585728.0,Updated,Y,,6585728.0,Valid
+NY,New York,2024,1,Q1,6515957.0,Updated,Y,,6515957.0,Valid
+NY,New York,2024,2,Q1,6442445.0,Updated,Y,,6442445.0,Valid
+NY,New York,2024,3,Q1,6373667.0,Updated,Y,,6373667.0,Valid
+NY,New York,2024,4,Q2,6262790.0,Updated,Y,,6262790.0,Valid
+NY,New York,2024,5,Q2,6160220.0,Updated,Y,,6160220.0,Valid
+NY,New York,2024,6,Q2,6071030.0,Updated,Y,,6071030.0,Valid
+NY,New York,2024,7,Q3,6049040.0,Updated,Y,,6049040.0,Valid
+NY,New York,2024,8,Q3,6030938.0,Updated,Y,,6030938.0,Valid
+NY,New York,2024,9,Q3,6019223.0,Updated,Y,,6019223.0,Valid
+NY,New York,2024,10,Q4,6010788.0,Updated,Y,,6010788.0,Valid
+NY,New York,2024,11,Q4,5985977.0,Updated,Y,,5985977.0,Valid
+NY,New York,2024,12,Q4,5974991.0,Updated,Y,,5974991.0,Valid
+NY,New York,2025,1,Q1,5945383.0,Updated,Y,,5945383.0,Valid
+NY,New York,2025,2,Q1,5930375.0,Updated,Y,,5930375.0,Valid
+NY,New York,2025,3,Q1,5929535.0,Updated,Y,,5929535.0,Valid
+NY,New York,2025,4,Q2,5935321.0,Updated,Y,,5935321.0,Valid
+NY,New York,2025,5,Q2,5928101.0,Updated,Y,,5928101.0,Valid
+NY,New York,2025,6,Q2,5912933.0,Updated,Y,,5912933.0,Valid
+NY,New York,2025,7,Q3,5875131.0,Updated,Y,,5875131.0,Valid
+NY,New York,2025,8,Q3,5883536.0,Updated,Y,,5883536.0,Valid
+NY,New York,2025,9,Q3,5873147.0,Updated,Y,,5873147.0,Valid
+NY,New York,2025,10,Q4,5868490.0,Updated,Y,,5868490.0,Valid
+NY,New York,2025,11,Q4,5894332.0,Updated,Y,,5894332.0,Valid
+NY,New York,2025,12,Q4,5887318.0,Updated,Y,,5887318.0,Valid
+OH,Ohio,2023,1,Q1,3134287.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),3134287.0,Valid
+OH,Ohio,2023,2,Q1,3147752.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),3147752.0,Valid
+OH,Ohio,2023,3,Q1,3167340.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),3167340.0,Valid
+OH,Ohio,2023,4,Q2,3192670.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),3192670.0,Valid
+OH,Ohio,2023,5,Q2,3155383.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),3155383.0,Valid
+OH,Ohio,2023,6,Q2,3114808.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),3114808.0,Valid
+OH,Ohio,2023,7,Q3,3054616.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),3054616.0,Valid
+OH,Ohio,2023,8,Q3,2999080.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),2999080.0,Valid
+OH,Ohio,2023,9,Q3,2948123.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),2948123.0,Valid
+OH,Ohio,2023,10,Q4,2916227.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),2916227.0,Valid
+OH,Ohio,2023,11,Q4,2874057.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),2874057.0,Valid
+OH,Ohio,2023,12,Q4,2827506.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),2827506.0,Valid
+OH,Ohio,2024,1,Q1,2798776.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),2798776.0,Valid
+OH,Ohio,2024,2,Q1,2775199.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),2775199.0,Valid
+OH,Ohio,2024,3,Q1,2747657.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),2747657.0,Valid
+OH,Ohio,2024,4,Q2,2705889.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),2705889.0,Valid
+OH,Ohio,2024,5,Q2,2680906.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),2680906.0,Valid
+OH,Ohio,2024,6,Q2,2661974.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),2661974.0,Valid
+OH,Ohio,2024,7,Q3,2650284.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),2650284.0,Valid
+OH,Ohio,2024,8,Q3,2643258.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),2643258.0,Valid
+OH,Ohio,2024,9,Q3,2636354.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),2636354.0,Valid
+OH,Ohio,2024,10,Q4,2637875.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),2637875.0,Valid
+OH,Ohio,2024,11,Q4,2606956.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),2606956.0,Valid
+OH,Ohio,2024,12,Q4,2596879.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),2596879.0,Valid
+OH,Ohio,2025,1,Q1,2579924.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),2579924.0,Valid
+OH,Ohio,2025,2,Q1,2573593.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),2573593.0,Valid
+OH,Ohio,2025,3,Q1,2571272.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),2571272.0,Valid
+OH,Ohio,2025,4,Q2,2561911.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),2561911.0,Valid
+OH,Ohio,2025,5,Q2,2557516.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),2557516.0,Valid
+OH,Ohio,2025,6,Q2,2550678.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),2550678.0,Valid
+OH,Ohio,2025,7,Q3,2538501.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),2538501.0,Valid
+OH,Ohio,2025,8,Q3,2541724.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),2541724.0,Valid
+OH,Ohio,2025,9,Q3,2534444.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),2534444.0,Valid
+OH,Ohio,2025,10,Q4,2525747.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),2525747.0,Valid
+OH,Ohio,2025,11,Q4,2508352.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),2508352.0,Valid
+OH,Ohio,2025,12,Q4,2486762.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),2486762.0,Valid
+OK,Oklahoma,2023,1,Q1,1168858.0,Updated,Y,,1168858.0,Valid
+OK,Oklahoma,2023,2,Q1,1178605.0,Updated,Y,,1178605.0,Valid
+OK,Oklahoma,2023,3,Q1,1183657.0,Updated,Y,,1183657.0,Valid
+OK,Oklahoma,2023,4,Q2,1195564.0,Updated,Y,,1195564.0,Valid
+OK,Oklahoma,2023,5,Q2,1167701.0,Updated,Y,,1167701.0,Valid
+OK,Oklahoma,2023,6,Q2,1143233.0,Updated,Y,,1143233.0,Valid
+OK,Oklahoma,2023,7,Q3,1125364.0,Updated,Y,,1125364.0,Valid
+OK,Oklahoma,2023,8,Q3,1069861.0,Updated,Y,,1069861.0,Valid
+OK,Oklahoma,2023,9,Q3,1007984.0,Updated,Y,,1007984.0,Valid
+OK,Oklahoma,2023,10,Q4,958472.0,Updated,Y,,958472.0,Valid
+OK,Oklahoma,2023,11,Q4,911914.0,Updated,Y,,911914.0,Valid
+OK,Oklahoma,2023,12,Q4,919466.0,Updated,Y,,919466.0,Valid
+OK,Oklahoma,2024,1,Q1,926325.0,Updated,Y,,926325.0,Valid
+OK,Oklahoma,2024,2,Q1,914975.0,Updated,Y,,914975.0,Valid
+OK,Oklahoma,2024,3,Q1,900463.0,Updated,Y,,900463.0,Valid
+OK,Oklahoma,2024,4,Q2,908492.0,Updated,Y,,908492.0,Valid
+OK,Oklahoma,2024,5,Q2,917746.0,Updated,Y,,917746.0,Valid
+OK,Oklahoma,2024,6,Q2,915806.0,Updated,Y,,915806.0,Valid
+OK,Oklahoma,2024,7,Q3,915310.0,Updated,Y,,915310.0,Valid
+OK,Oklahoma,2024,8,Q3,914461.0,Updated,Y,,914461.0,Valid
+OK,Oklahoma,2024,9,Q3,908621.0,Updated,Y,,908621.0,Valid
+OK,Oklahoma,2024,10,Q4,915469.0,Updated,Y,,915469.0,Valid
+OK,Oklahoma,2024,11,Q4,910345.0,Updated,Y,,910345.0,Valid
+OK,Oklahoma,2024,12,Q4,904950.0,Updated,Y,,904950.0,Valid
+OK,Oklahoma,2025,1,Q1,913858.0,Updated,Y,,913858.0,Valid
+OK,Oklahoma,2025,2,Q1,898961.0,Updated,Y,,898961.0,Valid
+OK,Oklahoma,2025,3,Q1,896265.0,Updated,Y,,896265.0,Valid
+OK,Oklahoma,2025,4,Q2,912502.0,Updated,Y,,912502.0,Valid
+OK,Oklahoma,2025,5,Q2,929813.0,Updated,Y,,929813.0,Valid
+OK,Oklahoma,2025,6,Q2,933812.0,Updated,Y,,933812.0,Valid
+OK,Oklahoma,2025,7,Q3,929044.0,Updated,Y,,929044.0,Valid
+OK,Oklahoma,2025,8,Q3,917491.0,Updated,Y,,917491.0,Valid
+OK,Oklahoma,2025,9,Q3,910072.0,Updated,Y,,910072.0,Valid
+OK,Oklahoma,2025,10,Q4,919727.0,Updated,Y,,919727.0,Valid
+OK,Oklahoma,2025,11,Q4,913130.0,Updated,Y,,913130.0,Valid
+OK,Oklahoma,2025,12,Q4,889045.0,Updated,Y,,889045.0,Valid
+OR,Oregon,2023,1,Q1,1201394.0,Updated,Y,,1201394.0,Valid
+OR,Oregon,2023,2,Q1,1207313.0,Updated,Y,,1207313.0,Valid
+OR,Oregon,2023,3,Q1,1215714.0,Updated,Y,,1215714.0,Valid
+OR,Oregon,2023,4,Q2,1224253.0,Updated,Y,,1224253.0,Valid
+OR,Oregon,2023,5,Q2,1231725.0,Updated,Y,,1231725.0,Valid
+OR,Oregon,2023,6,Q2,1237366.0,Updated,Y,,1237366.0,Valid
+OR,Oregon,2023,7,Q3,1275854.0,Updated,Y,,1275854.0,Valid
+OR,Oregon,2023,8,Q3,1275279.0,Updated,Y,,1275279.0,Valid
+OR,Oregon,2023,9,Q3,1279595.0,Updated,Y,,1279595.0,Valid
+OR,Oregon,2023,10,Q4,1271357.0,Updated,Y,,1271357.0,Valid
+OR,Oregon,2023,11,Q4,1274545.0,Updated,Y,,1274545.0,Valid
+OR,Oregon,2023,12,Q4,1272486.0,Updated,Y,,1272486.0,Valid
+OR,Oregon,2024,1,Q1,1190055.0,Updated,Y,,1190055.0,Valid
+OR,Oregon,2024,2,Q1,1187577.0,Updated,Y,,1187577.0,Valid
+OR,Oregon,2024,3,Q1,1177987.0,Updated,Y,,1177987.0,Valid
+OR,Oregon,2024,4,Q2,1165360.0,Updated,Y,,1165360.0,Valid
+OR,Oregon,2024,5,Q2,1150632.0,Updated,Y,,1150632.0,Valid
+OR,Oregon,2024,6,Q2,1136366.0,Updated,Y,,1136366.0,Valid
+OR,Oregon,2024,7,Q3,1106100.0,Updated,Y,,1106100.0,Valid
+OR,Oregon,2024,8,Q3,1111089.0,Updated,Y,,1111089.0,Valid
+OR,Oregon,2024,9,Q3,1115511.0,Updated,Y,,1115511.0,Valid
+OR,Oregon,2024,10,Q4,1118626.0,Updated,Y,,1118626.0,Valid
+OR,Oregon,2024,11,Q4,1125216.0,Updated,Y,,1125216.0,Valid
+OR,Oregon,2024,12,Q4,1128359.0,Updated,Y,,1128359.0,Valid
+OR,Oregon,2025,1,Q1,1126652.0,Updated,Y,,1126652.0,Valid
+OR,Oregon,2025,2,Q1,1127670.0,Updated,Y,,1127670.0,Valid
+OR,Oregon,2025,3,Q1,1120280.0,Updated,Y,,1120280.0,Valid
+OR,Oregon,2025,4,Q2,1126114.0,Updated,Y,,1126114.0,Valid
+OR,Oregon,2025,5,Q2,1130366.0,Updated,Y,,1130366.0,Valid
+OR,Oregon,2025,6,Q2,1135009.0,Updated,Y,,1135009.0,Valid
+OR,Oregon,2025,7,Q3,1130081.0,Updated,Y,,1130081.0,Valid
+OR,Oregon,2025,8,Q3,1125335.0,Updated,Y,,1125335.0,Valid
+OR,Oregon,2025,9,Q3,1125025.0,Updated,Y,,1125025.0,Valid
+OR,Oregon,2025,10,Q4,1124118.0,Updated,Y,,1124118.0,Valid
+OR,Oregon,2025,11,Q4,1124039.0,Updated,Y,,1124039.0,Valid
+OR,Oregon,2025,12,Q4,1123951.0,Updated,Y,,1123951.0,Valid
+PA,Pennsylvania,2023,1,Q1,3441065.0,Updated,Y,,3441065.0,Valid
+PA,Pennsylvania,2023,2,Q1,3458336.0,Updated,Y,,3458336.0,Valid
+PA,Pennsylvania,2023,3,Q1,3479427.0,Updated,Y,,3479427.0,Valid
+PA,Pennsylvania,2023,4,Q2,3490269.0,Updated,Y,,3490269.0,Valid
+PA,Pennsylvania,2023,5,Q2,3487594.0,Updated,Y,,3487594.0,Valid
+PA,Pennsylvania,2023,6,Q2,3439685.0,Updated,Y,,3439685.0,Valid
+PA,Pennsylvania,2023,7,Q3,3388164.0,Updated,Y,,3388164.0,Valid
+PA,Pennsylvania,2023,8,Q3,3336669.0,Updated,Y,,3336669.0,Valid
+PA,Pennsylvania,2023,9,Q3,3264766.0,Updated,Y,,3264766.0,Valid
+PA,Pennsylvania,2023,10,Q4,3207239.0,Updated,Y,,3207239.0,Valid
+PA,Pennsylvania,2023,11,Q4,3157738.0,Updated,Y,,3157738.0,Valid
+PA,Pennsylvania,2023,12,Q4,3102062.0,Updated,Y,,3102062.0,Valid
+PA,Pennsylvania,2024,1,Q1,3065228.0,Updated,Y,,3065228.0,Valid
+PA,Pennsylvania,2024,2,Q1,3038372.0,Updated,Y,,3038372.0,Valid
+PA,Pennsylvania,2024,3,Q1,2987158.0,Updated,Y,,2987158.0,Valid
+PA,Pennsylvania,2024,4,Q2,2917052.0,Updated,Y,,2917052.0,Valid
+PA,Pennsylvania,2024,5,Q2,2861048.0,Updated,Y,,2861048.0,Valid
+PA,Pennsylvania,2024,6,Q2,2825529.0,Updated,Y,,2825529.0,Valid
+PA,Pennsylvania,2024,7,Q3,2833381.0,Updated,Y,,2833381.0,Valid
+PA,Pennsylvania,2024,8,Q3,2835343.0,Updated,Y,,2835343.0,Valid
+PA,Pennsylvania,2024,9,Q3,2828955.0,Updated,Y,,2828955.0,Valid
+PA,Pennsylvania,2024,10,Q4,2839051.0,Updated,Y,,2839051.0,Valid
+PA,Pennsylvania,2024,11,Q4,2801579.0,Updated,Y,,2801579.0,Valid
+PA,Pennsylvania,2024,12,Q4,2800122.0,Updated,Y,,2800122.0,Valid
+PA,Pennsylvania,2025,1,Q1,2814521.0,Updated,Y,,2814521.0,Valid
+PA,Pennsylvania,2025,2,Q1,2813682.0,Updated,Y,,2813682.0,Valid
+PA,Pennsylvania,2025,3,Q1,2808943.0,Updated,Y,,2808943.0,Valid
+PA,Pennsylvania,2025,4,Q2,2807525.0,Updated,Y,,2807525.0,Valid
+PA,Pennsylvania,2025,5,Q2,2788645.0,Updated,Y,,2788645.0,Valid
+PA,Pennsylvania,2025,6,Q2,2771907.0,Updated,Y,,2771907.0,Valid
+PA,Pennsylvania,2025,7,Q3,2774744.0,Updated,Y,,2774744.0,Valid
+PA,Pennsylvania,2025,8,Q3,2762788.0,Updated,Y,,2762788.0,Valid
+PA,Pennsylvania,2025,9,Q3,2757077.0,Updated,Y,,2757077.0,Valid
+PA,Pennsylvania,2025,10,Q4,2750634.0,Updated,Y,,2750634.0,Valid
+PA,Pennsylvania,2025,11,Q4,2732233.0,Updated,Y,,2732233.0,Valid
+PA,Pennsylvania,2025,12,Q4,2724282.0,Updated,Y,,2724282.0,Valid
+RI,Rhode Island,2023,1,Q1,328374.0,Updated,Y,,328374.0,Valid
+RI,Rhode Island,2023,2,Q1,331336.0,Updated,Y,,331336.0,Valid
+RI,Rhode Island,2023,3,Q1,333040.0,Updated,Y,,333040.0,Valid
+RI,Rhode Island,2023,4,Q2,335828.0,Updated,Y,,335828.0,Valid
+RI,Rhode Island,2023,5,Q2,337476.0,Updated,Y,,337476.0,Valid
+RI,Rhode Island,2023,6,Q2,336336.0,Updated,Y,,336336.0,Valid
+RI,Rhode Island,2023,7,Q3,336281.0,Updated,Y,,336281.0,Valid
+RI,Rhode Island,2023,8,Q3,334700.0,Updated,Y,,334700.0,Valid
+RI,Rhode Island,2023,9,Q3,331292.0,Updated,Y,,331292.0,Valid
+RI,Rhode Island,2023,10,Q4,326004.0,Updated,Y,,326004.0,Valid
+RI,Rhode Island,2023,11,Q4,319399.0,Updated,Y,,319399.0,Valid
+RI,Rhode Island,2023,12,Q4,314477.0,Updated,Y,,314477.0,Valid
+RI,Rhode Island,2024,1,Q1,311650.0,Updated,Y,,311650.0,Valid
+RI,Rhode Island,2024,2,Q1,304272.0,Updated,Y,,304272.0,Valid
+RI,Rhode Island,2024,3,Q1,300695.0,Updated,Y,,300695.0,Valid
+RI,Rhode Island,2024,4,Q2,297128.0,Updated,Y,,297128.0,Valid
+RI,Rhode Island,2024,5,Q2,287667.0,Updated,Y,,287667.0,Valid
+RI,Rhode Island,2024,6,Q2,286020.0,Updated,Y,,286020.0,Valid
+RI,Rhode Island,2024,7,Q3,286470.0,Updated,Y,,286470.0,Valid
+RI,Rhode Island,2024,8,Q3,287248.0,Updated,Y,,287248.0,Valid
+RI,Rhode Island,2024,9,Q3,286863.0,Updated,Y,,286863.0,Valid
+RI,Rhode Island,2024,10,Q4,273810.0,Updated,Y,,273810.0,Valid
+RI,Rhode Island,2024,11,Q4,273400.0,Updated,Y,,273400.0,Valid
+RI,Rhode Island,2024,12,Q4,,Updated,Y,Unable to Provide Data due to System Limitations,0.0,Missing or nonpositive source enrollment
+RI,Rhode Island,2025,1,Q1,279404.0,Updated,Y,,279404.0,Valid
+RI,Rhode Island,2025,2,Q1,283813.0,Updated,Y,,283813.0,Valid
+RI,Rhode Island,2025,3,Q1,284846.0,Updated,Y,,284846.0,Valid
+RI,Rhode Island,2025,4,Q2,285386.0,Updated,Y,,285386.0,Valid
+RI,Rhode Island,2025,5,Q2,285523.0,Updated,Y,,285523.0,Valid
+RI,Rhode Island,2025,6,Q2,281007.0,Updated,Y,,281007.0,Valid
+RI,Rhode Island,2025,7,Q3,273694.0,Updated,Y,,273694.0,Valid
+RI,Rhode Island,2025,8,Q3,272057.0,Updated,Y,,272057.0,Valid
+RI,Rhode Island,2025,9,Q3,271469.0,Updated,Y,,271469.0,Valid
+RI,Rhode Island,2025,10,Q4,271087.0,Updated,Y,,271087.0,Valid
+RI,Rhode Island,2025,11,Q4,263719.0,Updated,Y,,263719.0,Valid
+RI,Rhode Island,2025,12,Q4,264836.0,Updated,Y,,264836.0,Valid
+SC,South Carolina,2023,1,Q1,1197790.0,Updated,Y,Includes Retroactive Enrollments,1197790.0,Valid
+SC,South Carolina,2023,2,Q1,1203614.0,Updated,Y,Includes Retroactive Enrollments,1203614.0,Valid
+SC,South Carolina,2023,3,Q1,1211431.0,Updated,Y,Includes Retroactive Enrollments,1211431.0,Valid
+SC,South Carolina,2023,4,Q2,1216687.0,Updated,Y,Includes Retroactive Enrollments,1216687.0,Valid
+SC,South Carolina,2023,5,Q2,1222915.0,Updated,Y,Includes Retroactive Enrollments,1222915.0,Valid
+SC,South Carolina,2023,6,Q2,1165030.0,Updated,Y,Includes Retroactive Enrollments,1165030.0,Valid
+SC,South Carolina,2023,7,Q3,1166656.0,Updated,Y,Includes Retroactive Enrollments,1166656.0,Valid
+SC,South Carolina,2023,8,Q3,1164885.0,Updated,Y,Includes Retroactive Enrollments,1164885.0,Valid
+SC,South Carolina,2023,9,Q3,1164659.0,Updated,Y,Includes Retroactive Enrollments,1164659.0,Valid
+SC,South Carolina,2023,10,Q4,1145095.0,Updated,Y,Includes Retroactive Enrollments,1145095.0,Valid
+SC,South Carolina,2023,11,Q4,1113680.0,Updated,Y,Includes Retroactive Enrollments,1113680.0,Valid
+SC,South Carolina,2023,12,Q4,1107511.0,Updated,Y,Includes Retroactive Enrollments,1107511.0,Valid
+SC,South Carolina,2024,1,Q1,1102671.0,Updated,Y,Includes Retroactive Enrollments,1102671.0,Valid
+SC,South Carolina,2024,2,Q1,1088865.0,Updated,Y,Includes Retroactive Enrollments,1088865.0,Valid
+SC,South Carolina,2024,3,Q1,1077481.0,Updated,Y,Includes Retroactive Enrollments,1077481.0,Valid
+SC,South Carolina,2024,4,Q2,1068048.0,Updated,Y,Includes Retroactive Enrollments,1068048.0,Valid
+SC,South Carolina,2024,5,Q2,1046543.0,Updated,Y,Includes Retroactive Enrollments,1046543.0,Valid
+SC,South Carolina,2024,6,Q2,1021062.0,Updated,Y,Includes Retroactive Enrollments,1021062.0,Valid
+SC,South Carolina,2024,7,Q3,992635.0,Updated,Y,Includes Retroactive Enrollments,992635.0,Valid
+SC,South Carolina,2024,8,Q3,974297.0,Updated,Y,Includes Retroactive Enrollments,974297.0,Valid
+SC,South Carolina,2024,9,Q3,969414.0,Updated,Y,Includes Retroactive Enrollments,969414.0,Valid
+SC,South Carolina,2024,10,Q4,962600.0,Updated,Y,Includes Retroactive Enrollments,962600.0,Valid
+SC,South Carolina,2024,11,Q4,961376.0,Updated,Y,Includes Retroactive Enrollments,961376.0,Valid
+SC,South Carolina,2024,12,Q4,958795.0,Updated,Y,Includes Retroactive Enrollments,958795.0,Valid
+SC,South Carolina,2025,1,Q1,957276.0,Updated,Y,Includes Retroactive Enrollments,957276.0,Valid
+SC,South Carolina,2025,2,Q1,955566.0,Updated,Y,Includes Retroactive Enrollments,955566.0,Valid
+SC,South Carolina,2025,3,Q1,951171.0,Updated,Y,Includes Retroactive Enrollments,951171.0,Valid
+SC,South Carolina,2025,4,Q2,949739.0,Updated,Y,Includes Retroactive Enrollments,949739.0,Valid
+SC,South Carolina,2025,5,Q2,934119.0,Updated,Y,Includes Retroactive Enrollments,934119.0,Valid
+SC,South Carolina,2025,6,Q2,927687.0,Updated,Y,Includes Retroactive Enrollments,927687.0,Valid
+SC,South Carolina,2025,7,Q3,924280.0,Updated,Y,Includes Retroactive Enrollments,924280.0,Valid
+SC,South Carolina,2025,8,Q3,918535.0,Updated,Y,Includes Retroactive Enrollments,918535.0,Valid
+SC,South Carolina,2025,9,Q3,909458.0,Updated,Y,Includes Retroactive Enrollments,909458.0,Valid
+SC,South Carolina,2025,10,Q4,901217.0,Updated,Y,Includes Retroactive Enrollments,901217.0,Valid
+SC,South Carolina,2025,11,Q4,894171.0,Updated,Y,Includes Retroactive Enrollments,894171.0,Valid
+SC,South Carolina,2025,12,Q4,886368.0,Updated,Y,Includes Retroactive Enrollments,886368.0,Valid
+SD,South Dakota,2023,1,Q1,126352.0,Updated,Y,,126352.0,Valid
+SD,South Dakota,2023,2,Q1,126826.0,Updated,Y,,126826.0,Valid
+SD,South Dakota,2023,3,Q1,127505.0,Updated,Y,,127505.0,Valid
+SD,South Dakota,2023,4,Q2,115732.0,Updated,Y,,115732.0,Valid
+SD,South Dakota,2023,5,Q2,108620.0,Updated,Y,,108620.0,Valid
+SD,South Dakota,2023,6,Q2,101772.0,Updated,Y,,101772.0,Valid
+SD,South Dakota,2023,7,Q3,100641.0,Updated,Y,,100641.0,Valid
+SD,South Dakota,2023,8,Q3,100765.0,Updated,Y,,100765.0,Valid
+SD,South Dakota,2023,9,Q3,100930.0,Updated,Y,,100930.0,Valid
+SD,South Dakota,2023,10,Q4,102057.0,Updated,Y,,102057.0,Valid
+SD,South Dakota,2023,11,Q4,103478.0,Updated,Y,,103478.0,Valid
+SD,South Dakota,2023,12,Q4,105607.0,Updated,Y,,105607.0,Valid
+SD,South Dakota,2024,1,Q1,107906.0,Updated,Y,,107906.0,Valid
+SD,South Dakota,2024,2,Q1,110468.0,Updated,Y,,110468.0,Valid
+SD,South Dakota,2024,3,Q1,109758.0,Updated,Y,,109758.0,Valid
+SD,South Dakota,2024,4,Q2,112599.0,Updated,Y,,112599.0,Valid
+SD,South Dakota,2024,5,Q2,114569.0,Updated,Y,,114569.0,Valid
+SD,South Dakota,2024,6,Q2,116987.0,Updated,Y,,116987.0,Valid
+SD,South Dakota,2024,7,Q3,119670.0,Updated,Y,,119670.0,Valid
+SD,South Dakota,2024,8,Q3,121976.0,Updated,Y,,121976.0,Valid
+SD,South Dakota,2024,9,Q3,123878.0,Updated,Y,,123878.0,Valid
+SD,South Dakota,2024,10,Q4,125474.0,Updated,Y,,125474.0,Valid
+SD,South Dakota,2024,11,Q4,126747.0,Updated,Y,,126747.0,Valid
+SD,South Dakota,2024,12,Q4,126952.0,Updated,Y,,126952.0,Valid
+SD,South Dakota,2025,1,Q1,128008.0,Updated,Y,,128008.0,Valid
+SD,South Dakota,2025,2,Q1,128684.0,Updated,Y,,128684.0,Valid
+SD,South Dakota,2025,3,Q1,128040.0,Updated,Y,,128040.0,Valid
+SD,South Dakota,2025,4,Q2,126750.0,Updated,Y,,126750.0,Valid
+SD,South Dakota,2025,5,Q2,125478.0,Updated,Y,,125478.0,Valid
+SD,South Dakota,2025,6,Q2,124650.0,Updated,Y,,124650.0,Valid
+SD,South Dakota,2025,7,Q3,124421.0,Updated,Y,,124421.0,Valid
+SD,South Dakota,2025,8,Q3,122863.0,Updated,Y,,122863.0,Valid
+SD,South Dakota,2025,9,Q3,122307.0,Updated,Y,,122307.0,Valid
+SD,South Dakota,2025,10,Q4,122794.0,Updated,Y,,122794.0,Valid
+SD,South Dakota,2025,11,Q4,122031.0,Updated,Y,,122031.0,Valid
+SD,South Dakota,2025,12,Q4,122091.0,Updated,Y,,122091.0,Valid
+TN,Tennessee,2023,1,Q1,1633583.0,Updated,Y,,1633583.0,Valid
+TN,Tennessee,2023,2,Q1,1640446.0,Updated,Y,,1640446.0,Valid
+TN,Tennessee,2023,3,Q1,1653118.0,Updated,Y,,1653118.0,Valid
+TN,Tennessee,2023,4,Q2,1659589.0,Updated,Y,,1659589.0,Valid
+TN,Tennessee,2023,5,Q2,1662895.0,Updated,Y,,1662895.0,Valid
+TN,Tennessee,2023,6,Q2,1646977.0,Updated,Y,,1646977.0,Valid
+TN,Tennessee,2023,7,Q3,1633331.0,Updated,Y,,1633331.0,Valid
+TN,Tennessee,2023,8,Q3,1608357.0,Updated,Y,,1608357.0,Valid
+TN,Tennessee,2023,9,Q3,1587635.0,Updated,Y,,1587635.0,Valid
+TN,Tennessee,2023,10,Q4,1543827.0,Updated,Y,,1543827.0,Valid
+TN,Tennessee,2023,11,Q4,1518206.0,Updated,Y,,1518206.0,Valid
+TN,Tennessee,2023,12,Q4,1486640.0,Updated,Y,,1486640.0,Valid
+TN,Tennessee,2024,1,Q1,1454651.0,Updated,Y,,1454651.0,Valid
+TN,Tennessee,2024,2,Q1,1410820.0,Updated,Y,,1410820.0,Valid
+TN,Tennessee,2024,3,Q1,1386876.0,Updated,Y,,1386876.0,Valid
+TN,Tennessee,2024,4,Q2,1354855.0,Updated,Y,,1354855.0,Valid
+TN,Tennessee,2024,5,Q2,1308253.0,Updated,Y,,1308253.0,Valid
+TN,Tennessee,2024,6,Q2,1302537.0,Updated,Y,,1302537.0,Valid
+TN,Tennessee,2024,7,Q3,1303080.0,Updated,Y,,1303080.0,Valid
+TN,Tennessee,2024,8,Q3,1289643.0,Updated,Y,,1289643.0,Valid
+TN,Tennessee,2024,9,Q3,1286545.0,Updated,Y,,1286545.0,Valid
+TN,Tennessee,2024,10,Q4,1276724.0,Updated,Y,,1276724.0,Valid
+TN,Tennessee,2024,11,Q4,1274916.0,Updated,Y,,1274916.0,Valid
+TN,Tennessee,2024,12,Q4,1274882.0,Updated,Y,,1274882.0,Valid
+TN,Tennessee,2025,1,Q1,1267680.0,Updated,Y,,1267680.0,Valid
+TN,Tennessee,2025,2,Q1,1269186.0,Updated,Y,,1269186.0,Valid
+TN,Tennessee,2025,3,Q1,1270089.0,Updated,Y,,1270089.0,Valid
+TN,Tennessee,2025,4,Q2,1265926.0,Updated,Y,,1265926.0,Valid
+TN,Tennessee,2025,5,Q2,1262471.0,Updated,Y,,1262471.0,Valid
+TN,Tennessee,2025,6,Q2,1258067.0,Updated,Y,,1258067.0,Valid
+TN,Tennessee,2025,7,Q3,1258608.0,Updated,Y,,1258608.0,Valid
+TN,Tennessee,2025,8,Q3,1254112.0,Updated,Y,,1254112.0,Valid
+TN,Tennessee,2025,9,Q3,1251458.0,Updated,Y,,1251458.0,Valid
+TN,Tennessee,2025,10,Q4,1241101.0,Updated,Y,,1241101.0,Valid
+TN,Tennessee,2025,11,Q4,1233717.0,Updated,Y,,1233717.0,Valid
+TN,Tennessee,2025,12,Q4,1226436.0,Updated,Y,,1226436.0,Valid
+TX,Texas,2023,1,Q1,5562674.0,Updated,Y,,5562674.0,Valid
+TX,Texas,2023,2,Q1,5589126.0,Updated,Y,,5589126.0,Valid
+TX,Texas,2023,3,Q1,5640998.0,Updated,Y,,5640998.0,Valid
+TX,Texas,2023,4,Q2,5495807.0,Updated,Y,,5495807.0,Valid
+TX,Texas,2023,5,Q2,5535862.0,Updated,Y,,5535862.0,Valid
+TX,Texas,2023,6,Q2,5233229.0,Updated,Y,,5233229.0,Valid
+TX,Texas,2023,7,Q3,5207036.0,Updated,Y,,5207036.0,Valid
+TX,Texas,2023,8,Q3,5116659.0,Updated,Y,,5116659.0,Valid
+TX,Texas,2023,9,Q3,4797948.0,Updated,Y,,4797948.0,Valid
+TX,Texas,2023,10,Q4,4512799.0,Updated,Y,,4512799.0,Valid
+TX,Texas,2023,11,Q4,4269976.0,Updated,Y,,4269976.0,Valid
+TX,Texas,2023,12,Q4,4073468.0,Updated,Y,,4073468.0,Valid
+TX,Texas,2024,1,Q1,3915667.0,Updated,Y,,3915667.0,Valid
+TX,Texas,2024,2,Q1,3916813.0,Updated,Y,,3916813.0,Valid
+TX,Texas,2024,3,Q1,4002417.0,Updated,Y,,4002417.0,Valid
+TX,Texas,2024,4,Q2,4016919.0,Updated,Y,,4016919.0,Valid
+TX,Texas,2024,5,Q2,3991229.0,Updated,Y,,3991229.0,Valid
+TX,Texas,2024,6,Q2,3953490.0,Updated,Y,,3953490.0,Valid
+TX,Texas,2024,7,Q3,3957595.0,Updated,Y,,3957595.0,Valid
+TX,Texas,2024,8,Q3,3963801.0,Updated,Y,,3963801.0,Valid
+TX,Texas,2024,9,Q3,3942578.0,Updated,Y,,3942578.0,Valid
+TX,Texas,2024,10,Q4,3892132.0,Updated,Y,,3892132.0,Valid
+TX,Texas,2024,11,Q4,3865266.0,Updated,Y,,3865266.0,Valid
+TX,Texas,2024,12,Q4,3858767.0,Updated,Y,,3858767.0,Valid
+TX,Texas,2025,1,Q1,3842314.0,Updated,Y,,3842314.0,Valid
+TX,Texas,2025,2,Q1,3829932.0,Updated,Y,,3829932.0,Valid
+TX,Texas,2025,3,Q1,3855585.0,Updated,Y,,3855585.0,Valid
+TX,Texas,2025,4,Q2,3862541.0,Updated,Y,,3862541.0,Valid
+TX,Texas,2025,5,Q2,3856349.0,Updated,Y,,3856349.0,Valid
+TX,Texas,2025,6,Q2,3845473.0,Updated,Y,,3845473.0,Valid
+TX,Texas,2025,7,Q3,3854537.0,Updated,Y,,3854537.0,Valid
+TX,Texas,2025,8,Q3,3847392.0,Updated,Y,,3847392.0,Valid
+TX,Texas,2025,9,Q3,3851991.0,Updated,Y,,3851991.0,Valid
+TX,Texas,2025,10,Q4,3821947.0,Updated,Y,,3821947.0,Valid
+TX,Texas,2025,11,Q4,3776984.0,Updated,Y,,3776984.0,Valid
+TX,Texas,2025,12,Q4,3764587.0,Updated,Y,,3764587.0,Valid
+UT,Utah,2023,1,Q1,448412.0,Updated,Y,Includes Enrollees in Other Financial Assistance Programs Not Enrolled in Medicaid or CHIP,448412.0,Valid
+UT,Utah,2023,2,Q1,452451.0,Updated,Y,Includes Enrollees in Other Financial Assistance Programs Not Enrolled in Medicaid or CHIP,452451.0,Valid
+UT,Utah,2023,3,Q1,448327.0,Updated,Y,Includes Enrollees in Other Financial Assistance Programs Not Enrolled in Medicaid or CHIP,448327.0,Valid
+UT,Utah,2023,4,Q2,450946.0,Updated,Y,Includes Enrollees in Other Financial Assistance Programs Not Enrolled in Medicaid or CHIP,450946.0,Valid
+UT,Utah,2023,5,Q2,432303.0,Updated,Y,Includes Enrollees in Other Financial Assistance Programs Not Enrolled in Medicaid or CHIP,432303.0,Valid
+UT,Utah,2023,6,Q2,413751.0,Updated,Y,,413751.0,Valid
+UT,Utah,2023,7,Q3,398769.0,Updated,Y,,398769.0,Valid
+UT,Utah,2023,8,Q3,384590.0,Updated,Y,,384590.0,Valid
+UT,Utah,2023,9,Q3,372437.0,Updated,Y,,372437.0,Valid
+UT,Utah,2023,10,Q4,358164.0,Updated,Y,,358164.0,Valid
+UT,Utah,2023,11,Q4,346850.0,Updated,Y,,346850.0,Valid
+UT,Utah,2023,12,Q4,335484.0,Updated,Y,,335484.0,Valid
+UT,Utah,2024,1,Q1,327097.0,Updated,Y,,327097.0,Valid
+UT,Utah,2024,2,Q1,320533.0,Updated,Y,,320533.0,Valid
+UT,Utah,2024,3,Q1,309509.0,Updated,Y,,309509.0,Valid
+UT,Utah,2024,4,Q2,304888.0,Updated,Y,,304888.0,Valid
+UT,Utah,2024,5,Q2,305393.0,Updated,Y,,305393.0,Valid
+UT,Utah,2024,6,Q2,304932.0,Updated,Y,,304932.0,Valid
+UT,Utah,2024,7,Q3,305127.0,Updated,Y,,305127.0,Valid
+UT,Utah,2024,8,Q3,306112.0,Updated,Y,,306112.0,Valid
+UT,Utah,2024,9,Q3,307123.0,Updated,Y,,307123.0,Valid
+UT,Utah,2024,10,Q4,306354.0,Updated,Y,,306354.0,Valid
+UT,Utah,2024,11,Q4,306892.0,Updated,Y,,306892.0,Valid
+UT,Utah,2024,12,Q4,306547.0,Updated,Y,,306547.0,Valid
+UT,Utah,2025,1,Q1,306602.0,Updated,Y,,306602.0,Valid
+UT,Utah,2025,2,Q1,307241.0,Updated,Y,,307241.0,Valid
+UT,Utah,2025,3,Q1,308052.0,Updated,Y,,308052.0,Valid
+UT,Utah,2025,4,Q2,305958.0,Updated,Y,,305958.0,Valid
+UT,Utah,2025,5,Q2,304927.0,Updated,Y,,304927.0,Valid
+UT,Utah,2025,6,Q2,303645.0,Updated,Y,,303645.0,Valid
+UT,Utah,2025,7,Q3,303265.0,Updated,Y,,303265.0,Valid
+UT,Utah,2025,8,Q3,303173.0,Updated,Y,,303173.0,Valid
+UT,Utah,2025,9,Q3,302064.0,Updated,Y,,302064.0,Valid
+UT,Utah,2025,10,Q4,300108.0,Updated,Y,,300108.0,Valid
+UT,Utah,2025,11,Q4,298758.0,Updated,Y,,298758.0,Valid
+UT,Utah,2025,12,Q4,297414.0,Updated,Y,,297414.0,Valid
+VA,Virginia,2023,1,Q1,1827769.0,Updated,Y,,1827769.0,Valid
+VA,Virginia,2023,2,Q1,1837662.0,Updated,Y,,1837662.0,Valid
+VA,Virginia,2023,3,Q1,1844629.0,Updated,Y,,1844629.0,Valid
+VA,Virginia,2023,4,Q2,1853314.0,Updated,Y,,1853314.0,Valid
+VA,Virginia,2023,5,Q2,1857261.0,Updated,Y,,1857261.0,Valid
+VA,Virginia,2023,6,Q2,1843589.0,Updated,Y,,1843589.0,Valid
+VA,Virginia,2023,7,Q3,1816642.0,Updated,Y,,1816642.0,Valid
+VA,Virginia,2023,8,Q3,1831102.0,Updated,Y,,1831102.0,Valid
+VA,Virginia,2023,9,Q3,1806736.0,Updated,Y,,1806736.0,Valid
+VA,Virginia,2023,10,Q4,1808711.0,Updated,Y,,1808711.0,Valid
+VA,Virginia,2023,11,Q4,1778475.0,Updated,Y,,1778475.0,Valid
+VA,Virginia,2023,12,Q4,1770156.0,Updated,Y,,1770156.0,Valid
+VA,Virginia,2024,1,Q1,1768194.0,Updated,Y,,1768194.0,Valid
+VA,Virginia,2024,2,Q1,1759075.0,Updated,Y,,1759075.0,Valid
+VA,Virginia,2024,3,Q1,1737658.0,Updated,Y,,1737658.0,Valid
+VA,Virginia,2024,4,Q2,1684915.0,Updated,Y,,1684915.0,Valid
+VA,Virginia,2024,5,Q2,1659038.0,Updated,Y,,1659038.0,Valid
+VA,Virginia,2024,6,Q2,1646496.0,Updated,Y,,1646496.0,Valid
+VA,Virginia,2024,7,Q3,1641193.0,Updated,Y,,1641193.0,Valid
+VA,Virginia,2024,8,Q3,1638680.0,Updated,Y,,1638680.0,Valid
+VA,Virginia,2024,9,Q3,1633541.0,Updated,Y,,1633541.0,Valid
+VA,Virginia,2024,10,Q4,1623895.0,Updated,Y,,1623895.0,Valid
+VA,Virginia,2024,11,Q4,1616746.0,Updated,Y,,1616746.0,Valid
+VA,Virginia,2024,12,Q4,1609622.0,Updated,Y,,1609622.0,Valid
+VA,Virginia,2025,1,Q1,1605665.0,Updated,Y,,1605665.0,Valid
+VA,Virginia,2025,2,Q1,1597298.0,Updated,Y,,1597298.0,Valid
+VA,Virginia,2025,3,Q1,1590758.0,Updated,Y,,1590758.0,Valid
+VA,Virginia,2025,4,Q2,1579352.0,Updated,Y,,1579352.0,Valid
+VA,Virginia,2025,5,Q2,1555890.0,Updated,Y,,1555890.0,Valid
+VA,Virginia,2025,6,Q2,1539273.0,Updated,Y,,1539273.0,Valid
+VA,Virginia,2025,7,Q3,1526616.0,Updated,Y,,1526616.0,Valid
+VA,Virginia,2025,8,Q3,1517188.0,Updated,Y,,1517188.0,Valid
+VA,Virginia,2025,9,Q3,1512223.0,Updated,Y,,1512223.0,Valid
+VA,Virginia,2025,10,Q4,1503428.0,Updated,Y,,1503428.0,Valid
+VA,Virginia,2025,11,Q4,1503054.0,Updated,Y,,1503054.0,Valid
+VA,Virginia,2025,12,Q4,1495172.0,Updated,Y,,1495172.0,Valid
+VT,Vermont,2023,1,Q1,188673.0,Updated,Y,,188673.0,Valid
+VT,Vermont,2023,2,Q1,189066.0,Updated,Y,,189066.0,Valid
+VT,Vermont,2023,3,Q1,189355.0,Updated,Y,,189355.0,Valid
+VT,Vermont,2023,4,Q2,189945.0,Updated,Y,,189945.0,Valid
+VT,Vermont,2023,5,Q2,190155.0,Updated,Y,,190155.0,Valid
+VT,Vermont,2023,6,Q2,184044.0,Updated,Y,,184044.0,Valid
+VT,Vermont,2023,7,Q3,178797.0,Updated,Y,,178797.0,Valid
+VT,Vermont,2023,8,Q3,178913.0,Updated,Y,,178913.0,Valid
+VT,Vermont,2023,9,Q3,175519.0,Updated,Y,,175519.0,Valid
+VT,Vermont,2023,10,Q4,170544.0,Updated,Y,,170544.0,Valid
+VT,Vermont,2023,11,Q4,168698.0,Updated,Y,,168698.0,Valid
+VT,Vermont,2023,12,Q4,167192.0,Updated,Y,,167192.0,Valid
+VT,Vermont,2024,1,Q1,166418.0,Updated,Y,,166418.0,Valid
+VT,Vermont,2024,2,Q1,164909.0,Updated,Y,,164909.0,Valid
+VT,Vermont,2024,3,Q1,162058.0,Updated,Y,,162058.0,Valid
+VT,Vermont,2024,4,Q2,159835.0,Updated,Y,,159835.0,Valid
+VT,Vermont,2024,5,Q2,158363.0,Updated,Y,,158363.0,Valid
+VT,Vermont,2024,6,Q2,155849.0,Updated,Y,,155849.0,Valid
+VT,Vermont,2024,7,Q3,155423.0,Updated,Y,,155423.0,Valid
+VT,Vermont,2024,8,Q3,155116.0,Updated,Y,,155116.0,Valid
+VT,Vermont,2024,9,Q3,153671.0,Updated,Y,,153671.0,Valid
+VT,Vermont,2024,10,Q4,153044.0,Updated,Y,,153044.0,Valid
+VT,Vermont,2024,11,Q4,152058.0,Updated,Y,,152058.0,Valid
+VT,Vermont,2024,12,Q4,152450.0,Updated,Y,,152450.0,Valid
+VT,Vermont,2025,1,Q1,153193.0,Updated,Y,,153193.0,Valid
+VT,Vermont,2025,2,Q1,152610.0,Updated,Y,,152610.0,Valid
+VT,Vermont,2025,3,Q1,152101.0,Updated,Y,,152101.0,Valid
+VT,Vermont,2025,4,Q2,151766.0,Updated,Y,,151766.0,Valid
+VT,Vermont,2025,5,Q2,150737.0,Updated,Y,,150737.0,Valid
+VT,Vermont,2025,6,Q2,149943.0,Updated,Y,,149943.0,Valid
+VT,Vermont,2025,7,Q3,149450.0,Updated,Y,,149450.0,Valid
+VT,Vermont,2025,8,Q3,149044.0,Updated,Y,,149044.0,Valid
+VT,Vermont,2025,9,Q3,148404.0,Updated,Y,,148404.0,Valid
+VT,Vermont,2025,10,Q4,147321.0,Updated,Y,,147321.0,Valid
+VT,Vermont,2025,11,Q4,146362.0,Updated,Y,,146362.0,Valid
+VT,Vermont,2025,12,Q4,145876.0,Updated,Y,,145876.0,Valid
+WA,Washington,2023,1,Q1,2095795.0,Updated,Y,,2095795.0,Valid
+WA,Washington,2023,2,Q1,2102022.0,Updated,Y,,2102022.0,Valid
+WA,Washington,2023,3,Q1,2112292.0,Updated,Y,,2112292.0,Valid
+WA,Washington,2023,4,Q2,2131825.0,Updated,Y,,2131825.0,Valid
+WA,Washington,2023,5,Q2,2131955.0,Updated,Y,,2131955.0,Valid
+WA,Washington,2023,6,Q2,2056457.0,Updated,Y,,2056457.0,Valid
+WA,Washington,2023,7,Q3,1985487.0,Updated,Y,,1985487.0,Valid
+WA,Washington,2023,8,Q3,1920191.0,Updated,Y,,1920191.0,Valid
+WA,Washington,2023,9,Q3,1906199.0,Updated,Y,,1906199.0,Valid
+WA,Washington,2023,10,Q4,1897577.0,Updated,Y,,1897577.0,Valid
+WA,Washington,2023,11,Q4,1889917.0,Updated,Y,,1889917.0,Valid
+WA,Washington,2023,12,Q4,1874866.0,Updated,Y,,1874866.0,Valid
+WA,Washington,2024,1,Q1,1857870.0,Updated,Y,,1857870.0,Valid
+WA,Washington,2024,2,Q1,1838369.0,Updated,Y,,1838369.0,Valid
+WA,Washington,2024,3,Q1,1819294.0,Updated,Y,,1819294.0,Valid
+WA,Washington,2024,4,Q2,1822397.0,Updated,Y,,1822397.0,Valid
+WA,Washington,2024,5,Q2,1807508.0,Updated,Y,,1807508.0,Valid
+WA,Washington,2024,6,Q2,1793822.0,Updated,Y,,1793822.0,Valid
+WA,Washington,2024,7,Q3,1790895.0,Updated,Y,,1790895.0,Valid
+WA,Washington,2024,8,Q3,1784074.0,Updated,Y,,1784074.0,Valid
+WA,Washington,2024,9,Q3,1780512.0,Updated,Y,,1780512.0,Valid
+WA,Washington,2024,10,Q4,1784761.0,Updated,Y,,1784761.0,Valid
+WA,Washington,2024,11,Q4,1782577.0,Updated,Y,,1782577.0,Valid
+WA,Washington,2024,12,Q4,1781871.0,Updated,Y,,1781871.0,Valid
+WA,Washington,2025,1,Q1,1778763.0,Updated,Y,,1778763.0,Valid
+WA,Washington,2025,2,Q1,1769021.0,Updated,Y,,1769021.0,Valid
+WA,Washington,2025,3,Q1,1764731.0,Updated,Y,,1764731.0,Valid
+WA,Washington,2025,4,Q2,1763606.0,Updated,Y,,1763606.0,Valid
+WA,Washington,2025,5,Q2,1748509.0,Updated,Y,,1748509.0,Valid
+WA,Washington,2025,6,Q2,1738190.0,Updated,Y,,1738190.0,Valid
+WA,Washington,2025,7,Q3,1738846.0,Updated,Y,,1738846.0,Valid
+WA,Washington,2025,8,Q3,1731787.0,Updated,Y,,1731787.0,Valid
+WA,Washington,2025,9,Q3,1730508.0,Updated,Y,,1730508.0,Valid
+WA,Washington,2025,10,Q4,1729143.0,Updated,Y,,1729143.0,Valid
+WA,Washington,2025,11,Q4,1722640.0,Updated,Y,,1722640.0,Valid
+WA,Washington,2025,12,Q4,1726702.0,Updated,Y,,1726702.0,Valid
+WI,Wisconsin,2023,1,Q1,1341922.0,Updated,Y,,1341922.0,Valid
+WI,Wisconsin,2023,2,Q1,1348501.0,Updated,Y,,1348501.0,Valid
+WI,Wisconsin,2023,3,Q1,1363102.0,Updated,Y,,1363102.0,Valid
+WI,Wisconsin,2023,4,Q2,1368990.0,Updated,Y,,1368990.0,Valid
+WI,Wisconsin,2023,5,Q2,1375766.0,Updated,Y,,1375766.0,Valid
+WI,Wisconsin,2023,6,Q2,1376245.0,Updated,Y,,1376245.0,Valid
+WI,Wisconsin,2023,7,Q3,1359157.0,Updated,Y,,1359157.0,Valid
+WI,Wisconsin,2023,8,Q3,1340202.0,Updated,Y,,1340202.0,Valid
+WI,Wisconsin,2023,9,Q3,1318231.0,Updated,Y,,1318231.0,Valid
+WI,Wisconsin,2023,10,Q4,1302456.0,Updated,Y,,1302456.0,Valid
+WI,Wisconsin,2023,11,Q4,1287988.0,Updated,Y,,1287988.0,Valid
+WI,Wisconsin,2023,12,Q4,1270188.0,Updated,Y,,1270188.0,Valid
+WI,Wisconsin,2024,1,Q1,1256611.0,Updated,Y,,1256611.0,Valid
+WI,Wisconsin,2024,2,Q1,1233892.0,Updated,Y,,1233892.0,Valid
+WI,Wisconsin,2024,3,Q1,1203722.0,Updated,Y,,1203722.0,Valid
+WI,Wisconsin,2024,4,Q2,1177234.0,Updated,Y,,1177234.0,Valid
+WI,Wisconsin,2024,5,Q2,1154564.0,Updated,Y,,1154564.0,Valid
+WI,Wisconsin,2024,6,Q2,1137536.0,Updated,Y,,1137536.0,Valid
+WI,Wisconsin,2024,7,Q3,1125237.0,Updated,Y,,1125237.0,Valid
+WI,Wisconsin,2024,8,Q3,1124142.0,Updated,Y,,1124142.0,Valid
+WI,Wisconsin,2024,9,Q3,1121753.0,Updated,Y,,1121753.0,Valid
+WI,Wisconsin,2024,10,Q4,1118936.0,Updated,Y,,1118936.0,Valid
+WI,Wisconsin,2024,11,Q4,1117746.0,Updated,Y,,1117746.0,Valid
+WI,Wisconsin,2024,12,Q4,1117012.0,Updated,Y,,1117012.0,Valid
+WI,Wisconsin,2025,1,Q1,1112962.0,Updated,Y,,1112962.0,Valid
+WI,Wisconsin,2025,2,Q1,1108523.0,Updated,Y,,1108523.0,Valid
+WI,Wisconsin,2025,3,Q1,1092952.0,Updated,Y,,1092952.0,Valid
+WI,Wisconsin,2025,4,Q2,1067716.0,Updated,Y,,1067716.0,Valid
+WI,Wisconsin,2025,5,Q2,1049086.0,Updated,Y,,1049086.0,Valid
+WI,Wisconsin,2025,6,Q2,1039498.0,Updated,Y,,1039498.0,Valid
+WI,Wisconsin,2025,7,Q3,1033465.0,Updated,Y,,1033465.0,Valid
+WI,Wisconsin,2025,8,Q3,1031752.0,Updated,Y,,1031752.0,Valid
+WI,Wisconsin,2025,9,Q3,1033372.0,Updated,Y,,1033372.0,Valid
+WI,Wisconsin,2025,10,Q4,1031259.0,Updated,Y,,1031259.0,Valid
+WI,Wisconsin,2025,11,Q4,1030040.0,Updated,Y,,1030040.0,Valid
+WI,Wisconsin,2025,12,Q4,1029554.0,Updated,Y,,1029554.0,Valid
+WV,West Virginia,2023,1,Q1,618629.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),618629.0,Valid
+WV,West Virginia,2023,2,Q1,620805.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),620805.0,Valid
+WV,West Virginia,2023,3,Q1,622863.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),622863.0,Valid
+WV,West Virginia,2023,4,Q2,628159.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),628159.0,Valid
+WV,West Virginia,2023,5,Q2,607908.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),607908.0,Valid
+WV,West Virginia,2023,6,Q2,583765.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),583765.0,Valid
+WV,West Virginia,2023,7,Q3,569248.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),569248.0,Valid
+WV,West Virginia,2023,8,Q3,555232.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),555232.0,Valid
+WV,West Virginia,2023,9,Q3,539663.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),539663.0,Valid
+WV,West Virginia,2023,10,Q4,528303.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),528303.0,Valid
+WV,West Virginia,2023,11,Q4,515901.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),515901.0,Valid
+WV,West Virginia,2023,12,Q4,503120.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),503120.0,Valid
+WV,West Virginia,2024,1,Q1,495518.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),495518.0,Valid
+WV,West Virginia,2024,2,Q1,487736.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),487736.0,Valid
+WV,West Virginia,2024,3,Q1,482338.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),482338.0,Valid
+WV,West Virginia,2024,4,Q2,481587.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),481587.0,Valid
+WV,West Virginia,2024,5,Q2,480113.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),480113.0,Valid
+WV,West Virginia,2024,6,Q2,478869.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),478869.0,Valid
+WV,West Virginia,2024,7,Q3,479452.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),479452.0,Valid
+WV,West Virginia,2024,8,Q3,478843.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),478843.0,Valid
+WV,West Virginia,2024,9,Q3,477191.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),477191.0,Valid
+WV,West Virginia,2024,10,Q4,475152.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),475152.0,Valid
+WV,West Virginia,2024,11,Q4,472647.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),472647.0,Valid
+WV,West Virginia,2024,12,Q4,471636.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),471636.0,Valid
+WV,West Virginia,2025,1,Q1,471010.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),471010.0,Valid
+WV,West Virginia,2025,2,Q1,469963.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),469963.0,Valid
+WV,West Virginia,2025,3,Q1,468941.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),468941.0,Valid
+WV,West Virginia,2025,4,Q2,463666.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),463666.0,Valid
+WV,West Virginia,2025,5,Q2,462965.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),462965.0,Valid
+WV,West Virginia,2025,6,Q2,461629.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),461629.0,Valid
+WV,West Virginia,2025,7,Q3,461142.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),461142.0,Valid
+WV,West Virginia,2025,8,Q3,459501.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),459501.0,Valid
+WV,West Virginia,2025,9,Q3,458947.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),458947.0,Valid
+WV,West Virginia,2025,10,Q4,458072.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),458072.0,Valid
+WV,West Virginia,2025,11,Q4,451904.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),451904.0,Valid
+WV,West Virginia,2025,12,Q4,450475.0,Updated,Y,Includes Individuals Enrolled At Any Time in Month (Not a Point-in-Time Count),450475.0,Valid
+WY,Wyoming,2023,1,Q1,78684.0,Updated,Y,,78684.0,Valid
+WY,Wyoming,2023,2,Q1,79438.0,Updated,Y,,79438.0,Valid
+WY,Wyoming,2023,3,Q1,79699.0,Updated,Y,,79699.0,Valid
+WY,Wyoming,2023,4,Q2,79999.0,Updated,Y,,79999.0,Valid
+WY,Wyoming,2023,5,Q2,79895.0,Updated,Y,,79895.0,Valid
+WY,Wyoming,2023,6,Q2,79517.0,Updated,Y,,79517.0,Valid
+WY,Wyoming,2023,7,Q3,79504.0,Updated,Y,,79504.0,Valid
+WY,Wyoming,2023,8,Q3,72144.0,Updated,Y,,72144.0,Valid
+WY,Wyoming,2023,9,Q3,71134.0,Updated,Y,,71134.0,Valid
+WY,Wyoming,2023,10,Q4,71244.0,Updated,Y,,71244.0,Valid
+WY,Wyoming,2023,11,Q4,70671.0,Updated,Y,,70671.0,Valid
+WY,Wyoming,2023,12,Q4,69693.0,Updated,Y,,69693.0,Valid
+WY,Wyoming,2024,1,Q1,69343.0,Updated,Y,,69343.0,Valid
+WY,Wyoming,2024,2,Q1,68904.0,Updated,Y,,68904.0,Valid
+WY,Wyoming,2024,3,Q1,68356.0,Updated,Y,,68356.0,Valid
+WY,Wyoming,2024,4,Q2,62985.0,Updated,Y,,62985.0,Valid
+WY,Wyoming,2024,5,Q2,62773.0,Updated,Y,,62773.0,Valid
+WY,Wyoming,2024,6,Q2,62330.0,Updated,Y,,62330.0,Valid
+WY,Wyoming,2024,7,Q3,61360.0,Updated,Y,,61360.0,Valid
+WY,Wyoming,2024,8,Q3,60255.0,Updated,Y,,60255.0,Valid
+WY,Wyoming,2024,9,Q3,58895.0,Updated,Y,,58895.0,Valid
+WY,Wyoming,2024,10,Q4,58368.0,Updated,Y,,58368.0,Valid
+WY,Wyoming,2024,11,Q4,58299.0,Updated,Y,,58299.0,Valid
+WY,Wyoming,2024,12,Q4,58080.0,Updated,Y,,58080.0,Valid
+WY,Wyoming,2025,1,Q1,58110.0,Updated,Y,,58110.0,Valid
+WY,Wyoming,2025,2,Q1,57698.0,Updated,Y,,57698.0,Valid
+WY,Wyoming,2025,3,Q1,57366.0,Updated,Y,,57366.0,Valid
+WY,Wyoming,2025,4,Q2,56972.0,Updated,Y,,56972.0,Valid
+WY,Wyoming,2025,5,Q2,56896.0,Updated,Y,,56896.0,Valid
+WY,Wyoming,2025,6,Q2,56293.0,Updated,Y,,56293.0,Valid
+WY,Wyoming,2025,7,Q3,56121.0,Updated,Y,,56121.0,Valid
+WY,Wyoming,2025,8,Q3,55597.0,Updated,Y,,55597.0,Valid
+WY,Wyoming,2025,9,Q3,54433.0,Updated,Y,,54433.0,Valid
+WY,Wyoming,2025,10,Q4,54504.0,Updated,Y,,54504.0,Valid
+WY,Wyoming,2025,11,Q4,54143.0,Updated,Y,,54143.0,Valid
+WY,Wyoming,2025,12,Q4,54505.0,Updated,Y,,54505.0,Valid
