@@ -1,7 +1,6 @@
 # Exploratory Model Diagnostics
 
-**IS 507 — GLP-1 Utilization & Health Needs Across U.S. States**  
-**Contributor:** Koyou Wu  
+**IS 507 — GLP-1 Utilization & Health Needs Across U.S. States**   
 **Status:** Preliminary real-data analysis
 
 ## Overview
