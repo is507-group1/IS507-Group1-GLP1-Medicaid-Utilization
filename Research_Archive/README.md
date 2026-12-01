@@ -2,14 +2,19 @@
 
 This directory preserves individual contributions, exploratory analyses, preliminary experiments, and earlier versions of the project workflow.
 
+## Directory Structure
+
 | Directory | Description |
 |---|---|
-| Code | Exploratory work conducted during the midterm stage |
-| Exploratory_Model_Diagnostics | Exploratory model diagnostics conducted by Koyou Wu |
-| Koyou | Individual research and development workspace |
-| Manpreet | Individual research and development workspace |
-| Wonyoung | Individual research and development workspace |
+| [Code](./Code) | Initial exploratory data analyses conducted during the midterm stage. |
+| [Koyou](./Koyou) | Medicaid enrollment data processing, exploratory regression, gap and trend analysis, and model diagnostics. |
+| [Manpreet](./Manpreet) | CMS drug utilization data processing, suppression imputation, exploratory data analysis, and sensitivity analysis. |
+| [Wonyoung](./Wonyoung) | BRFSS data processing and estimation of state-level obesity and diabetes prevalence. |
 
-These materials document the development of the project and individual contributions.
+## Purpose
 
-For the final integrated workflow and results presented in the final report, please refer to the [Final_Project](../Final_Project) directory.
+These materials document the development of the project, preserve individual contributions, and provide transparency into the exploratory analyses that informed the final integrated workflow.
+
+Some archived analyses represent preliminary experiments and may differ from the final methodology and results.
+
+For the final integrated workflow, processed datasets, model evaluation results, and project deliverables, please refer to the [Final_Project](../Final_Project) directory.
