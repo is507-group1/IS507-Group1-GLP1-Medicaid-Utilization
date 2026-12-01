@@ -80,3 +80,29 @@ combined.to_csv(
 
 print("\nIMPUTATION COMPLETE!")
 print("Saved cms_glp1_imputed_2023_2025.csv")
+
+# Validate imputation results
+print("\n--- VALIDATION ---")
+
+print("Total records:", len(combined))
+
+suppressed_all = (
+    combined["Suppression Used"]
+    .astype(str)
+    .str.lower()
+    .str.strip()
+    .eq("true")
+)
+
+print("Midpoint correct:",
+      (combined.loc[suppressed_all, "Prescriptions_5_5"] == 5.5).all())
+
+print("Lower bound correct:",
+      (combined.loc[suppressed_all, "Prescriptions_1"] == 1).all())
+
+print("Upper bound correct:",
+      (combined.loc[suppressed_all, "Prescriptions_10"] == 10).all())
+
+print("Original unsuppressed counts preserved:",
+      (combined.loc[~suppressed_all, "Prescriptions_5_5"] ==
+       combined.loc[~suppressed_all, "Original Prescriptions"]).all())

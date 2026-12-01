@@ -74,3 +74,12 @@ print(combined[prescription_cols].isna().sum())
 print("\nSaved:")
 print("- cms_glp1_state_quarter_combined.csv")
 print("- cms_glp1_state_quarter_by_type.csv")
+
+# Validate FFSU + MCOU aggregation
+check = separate.groupby(group_cols)[prescription_cols].sum()
+
+check = check.sort_index()
+combined_check = combined.set_index(group_cols)[prescription_cols].sort_index()
+
+print("\nFFSU + MCOU aggregation matches:",
+      check.equals(combined_check))
