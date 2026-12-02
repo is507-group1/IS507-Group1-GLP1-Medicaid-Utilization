@@ -60,21 +60,11 @@ These findings describe relative prescription utilization rather than unmet medi
 
 For detailed methods, results, visualizations, and reproducibility instructions, see the **[Final Project](./Final_Project/)**.
 
-## Repository Structure
-
-```
-IS507-Group1-GLP1-Medicaid-Utilization/
-├── Final_Project/
-├── Midterm_Report/
-├── Research_Archive/
-└── README.md
-```
-
 ## Team Members
 
 - Wonyoung Kim
 - Manpreet Dhillon
-- Koyou Wu (Cindy)
+- Koyou Wu
 
 This project represents a collaborative effort involving data acquisition, preprocessing, exploratory data analysis, research design, statistical modeling, model evaluation, visualization, and report development.
 
