@@ -1,46 +1,87 @@
+# Medicaid GLP-1 Utilization Across U.S. States
 
-# GLP-1 Utilization & Health Needs Across U.S. States
+**University of Illinois Urbana-Champaign**
+
 **IS 507: Data, Statistical Models, and Information | Fall 2026 | Group 1**
 
 ## Overview
 
-This project examines Medicaid GLP-1 prescription patterns across U.S. states in relation to obesity and diabetes prevalence. We aim to identify states with lower-than-predicted prescription rates and investigate whether these gaps narrowed during 2025.
+This repository documents our semester-long research project examining Medicaid GLP-1 utilization patterns across U.S. states using prescription, enrollment, and disease prevalence data from 2023 to 2025.
 
-## Research Question
+The project evolved from an initial regression-based investigation of utilization and health needs into a temporal classification analysis of relative utilization gap improvement.
 
-**Are U.S. states with Medicaid GLP-1 prescription rates below the levels predicted by their obesity and diabetes prevalence catching up during 2025?**
+This repository includes our midterm report, final analytical pipeline, processed datasets, experimental results, visualizations, and individual research contributions.
 
-Here, *catching up* refers to a reduction in the gap between actual and model-predicted prescription rates from Q1 to Q4 of 2025. These gaps do not directly measure unmet medical needs or barriers to access.
+## Project Navigation
 
-## Datasets
-
-| Dataset | Purpose |
+| Project | Description |
 |---|---|
-| [CMS Medicaid State Drug Utilization Data](https://data.medicaid.gov/dataset/158a1baa-5506-400a-8ec3-97756f0b0536) | Identify GLP-1 prescriptions and aggregate counts by state and quarter |
-| [CDC BRFSS 2025](https://www.cdc.gov/brfss/annual_data/annual_2025.html) | Estimate survey-weighted state-level obesity and diabetes prevalence |
-| [CMS Medicaid Enrollment](https://data.medicaid.gov/dataset/6165f45b-ca93-5bb5-9d06-db29c692a360) | Calculate quarterly Medicaid GLP-1 prescription rates using average enrollment |
+| **[Final Project](./Final_Project/)** | Final research design, data processing, machine learning models, robustness analysis, and results |
+| **[Midterm Project](./Midterm_Report/)** | Initial research question, exploratory data analysis, and midterm report |
+| **[Research Archive](./Research_Archive/)** | Individual contributions, preliminary experiments, and exploratory analyses |
 
-## Methodology
+## Research Evolution
 
-1. **Data Preparation:** Identify GLP-1 medications, address missing and suppressed records, and integrate prescription, enrollment, and health prevalence data.
-2. **Multiple Linear Regression:** Predict state-level Medicaid GLP-1 prescription rates using obesity prevalence, diabetes prevalence, and quarter.
-3. **Gap and Trend Analysis:** Identify states with negative utilization gaps in Q1 and track changes through Q4.
-4. **Model Evaluation:** Use state-grouped cross-validation and Mean Squared Error (MSE) to evaluate predictive performance.
-5. **Baseline Comparison:** Compare regression performance against the quarterly average prescription rate across training states.
+### Phase 1. Midterm Project
 
+**GLP-1 Utilization & Health Needs Across U.S. States**
 
-## Project Files
+**Research Question:** Are U.S. states with Medicaid GLP-1 prescription rates below the levels predicted by their obesity and diabetes prevalence catching up during 2025?
 
-- [Midterm Report (PDF)](Midterm_Report/%28Group%201%29%20GLP-1%20Utilization%20%26%20Health%20Needs%20Across%20U.S.%20States.pdf)
-- [Analysis Code](Midterm_Report/%28Group%201%29%20GLP-1%20Utilization%20%26%20Health%20Needs%20Across%20U.S.%20States%20EDA.ipynb)
-  
+The midterm project focused on exploratory data analysis, disease-based utilization estimates, and the development of an initial regression-based analytical framework.
 
-## Code Contributions
+### Phase 2. Final Project
 
-- **[Main EDA (Wonyoung Kim)](Code/%28Wonyoung_Kim%29%20GLP-1%20Utilization%20%26%20Health%20Needs%20Across%20U.S.%20States%20EDA.ipynb):** Consolidated EDA notebook incorporating exploratory analyses, findings, and contributions from team members.
-- **[Manpreet](Code/GLP1_3_datasets_exploration.py):** Individual exploratory analysis contributing to the team's understanding of the datasets.
-- **[Cindy (Koyou Wu)](Code/%28Koyou%20Wu%29%20GLP1_Data_Checks_Graphs.ipynb):** Individual exploratory analysis contributing to the team's understanding of the datasets.
+**Predicting Changes in Medicaid GLP-1 Utilization Gaps Across U.S. States: A Temporal Analysis, 2023–2025**
 
+**Research Question:** Can historical utilization patterns predict whether states with relatively low Medicaid GLP-1 prescription rates narrow their utilization gaps, and does state-level disease prevalence provide additional predictive value?
 
-Each team member explored the datasets and shared their findings. These contributions were reviewed and incorporated into the Main EDA notebook and informed our shared project report and analysis plan. Some analyses may overlap across notebooks.
-  
+The initial regression model failed to outperform a simple baseline, motivating a revised research design based on median-based utilization gaps, binary classification, and historical utilization patterns.
+
+The final project incorporates machine learning, forward-chaining cross-validation, model diagnostics, feature reduction, and robustness analysis.
+
+## Data Sources
+
+| Dataset | Source | Description |
+|---|---|---|
+| [State Drug Utilization Data (SDUD)](https://data.medicaid.gov/dataset/158a1baa-5506-400a-8ec3-97756f0b0536) | CMS | Quarterly Medicaid GLP-1 prescription counts |
+| [Medicaid Enrollment](https://data.medicaid.gov/dataset/6165f45b-ca93-5bb5-9d06-db29c692a360) | CMS | Monthly Medicaid enrollment |
+| BRFSS ([2023](https://www.cdc.gov/brfss/annual_data/annual_2023.html), [2024](https://www.cdc.gov/brfss/annual_data/annual_2024.html), [2025](https://www.cdc.gov/brfss/annual_data/annual_2025.html)) | CDC | Survey-weighted obesity and diabetes prevalence |
+
+## Key Findings
+
+- Disease prevalence alone showed limited predictive performance.
+- Historical utilization patterns provided more useful predictive information about relative gap improvement.
+- Previous gap change emerged as the most important predictor in exploratory model diagnostics.
+- A reduced Gradient Boosting model achieved promising overall performance using three historical predictors.
+- Temporal instability and statistical uncertainty limit the model's readiness for practical deployment.
+
+These findings describe relative prescription utilization rather than unmet medical needs, healthcare access, or clinical outcomes.
+
+For detailed methods, results, visualizations, and reproducibility instructions, see the **[Final Project](./Final_Project/)**.
+
+## Repository Structure
+
+```
+IS507-Group1-GLP1-Medicaid-Utilization/
+├── Final_Project/
+├── Midterm_Report/
+├── Research_Archive/
+└── README.md
+```
+
+## Team Members
+
+- Wonyoung Kim
+- Manpreet Dhillon
+- Koyou Wu (Cindy)
+
+This project represents a collaborative effort involving data acquisition, preprocessing, exploratory data analysis, research design, statistical modeling, model evaluation, visualization, and report development.
+
+Individual research contributions and preliminary experiments are documented in the [Research Archive](./Research_Archive/).
+
+## Academic Context
+
+This project was conducted as part of IS 507: Data, Statistical Models, and Information at the University of Illinois Urbana-Champaign during Fall 2026.
+
+The research is intended for academic exploration and hypothesis generation rather than clinical or operational decision-making.
