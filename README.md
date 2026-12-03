@@ -25,7 +25,7 @@ This repository includes our midterm report, final report, final presentation, a
 | Project | Description |
 |---|---|
 | **[Final Project](./Final_Project/)** | Final research design, data processing, machine learning models, robustness analysis, and results |
-| **[Midterm Project](./Midterm_Report/)** | Initial research question, exploratory data analysis, and midterm report |
+| **[Midterm Project](./Midterm_Project/)** | Initial research question, exploratory data analysis, and midterm report |
 | **[Research Archive](./Research_Archive/)** | Individual contributions, preliminary experiments, and exploratory analyses |
 
 ## Research Evolution
