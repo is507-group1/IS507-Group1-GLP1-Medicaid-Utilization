@@ -10,7 +10,15 @@ This repository documents our semester-long research project examining Medicaid 
 
 The project evolved from an initial regression-based investigation of utilization and health needs into a temporal classification analysis of relative utilization gap improvement.
 
-This repository includes our midterm report, final analytical pipeline, processed datasets, experimental results, visualizations, and individual research contributions.
+This repository includes our midterm report, final report, final presentation, analytical pipeline, processed datasets, experimental results, visualizations, and individual research contributions.
+
+## Final Deliverables
+
+| Deliverable | Description |
+|---|---|
+| **[Final Report](./Final_Project/%28Group%201%29%20Final%20Report_Medicaid%20GLP-1%20Utilization%20Gaps.pdf)** | Complete research report, including methodology, findings, limitations, and appendix figures |
+| **[Final Presentation](./Final_Project/%28Group%201%29%20Final%20Presentation_Medicaid%20GLP-1%20Utilization%20Gaps.pdf)** | Presentation slides summarizing the research design, main findings, robustness analysis, and recommendations |
+| **[Analytical Pipeline](./Final_Project/)** | Data processing, model analysis, visualization notebooks, and reproducibility instructions |
 
 ## Project Navigation
 
@@ -38,7 +46,7 @@ The midterm project focused on exploratory data analysis, disease-based utilizat
 
 The initial regression model failed to outperform a simple baseline, motivating a revised research design based on median-based utilization gaps, binary classification, and historical utilization patterns.
 
-The final project incorporates machine learning, forward-chaining cross-validation, model diagnostics, feature reduction, and robustness analysis.
+The final project incorporates machine learning, forward-chaining validation, model diagnostics, feature reduction, and robustness analysis.
 
 ## Data Sources
 
@@ -50,13 +58,15 @@ The final project incorporates machine learning, forward-chaining cross-validati
 
 ## Key Findings
 
-- Disease prevalence alone showed limited predictive performance.
-- Historical utilization patterns provided more useful predictive information about relative gap improvement.
-- Previous gap change emerged as the most important predictor in exploratory model diagnostics.
-- A reduced Gradient Boosting model achieved promising overall performance using three historical predictors.
-- Temporal instability and statistical uncertainty limit the model's readiness for practical deployment.
+- **Limited predictive value of disease prevalence:** The initial regression model produced a 2.51% higher MSE than the baseline.
+- **Predictive value of historical utilization:** Historical features outperformed disease-only features across all three classification models in the 2025 evaluation.
+- **Importance of gap dynamics:** Previous gap change emerged as the most informative historical predictor, with a mean permutation ROC-AUC decrease of 0.207.
+- **Promising performance through feature reduction:** The exploratory reduced Gradient Boosting model achieved a ROC-AUC of 0.7392, accuracy of 68.75%, and balanced accuracy of 70.11%.
+- **Limited temporal stability:** Quarterly ROC-AUC declined from 0.977 in Q1 to 0.507 in Q4, highlighting the need for independent temporal validation.
 
 These findings describe relative prescription utilization rather than unmet medical needs, healthcare access, or clinical outcomes.
+
+The results remain exploratory and do not support operational deployment without independent validation.
 
 For detailed methods, results, visualizations, and reproducibility instructions, see the **[Final Project](./Final_Project/)**.
 
